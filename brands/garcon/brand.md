@@ -11,7 +11,6 @@ paused: false
 
 runs:
   loop: false                 # on hold until Cloudflare lets our checker in and we can read the site repo
-  ai-weekly: false            # needs a DataForSEO login (not set up yet)
   ai-monthly: false           # needs a DataForSEO login (not set up yet)
 
 sources:
@@ -39,7 +38,7 @@ tracker:
 
 limits:
   jobs_per_run: 5
-  research_usd_per_run: 0     # no pay-per-call research yet (DataForSEO later)
+  research_usd_per_run: 1     # DataForSEO; the weekly AI check is $0.29 (30 questions)
   ahrefs_units_per_run: 50000 # Ahrefs API units one run may use (subscription: 2M)
   crawl_max_pages: 10000
   index_per_day: 2000
