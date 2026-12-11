@@ -10,6 +10,7 @@ mode: dry-run                 # new brands start in dry run
 paused: false
 
 runs:
+  loop: false                 # on hold until Cloudflare lets our checker in and we can read the site repo
   ai-weekly: false            # needs a DataForSEO login (not set up yet)
   ai-monthly: false           # needs a DataForSEO login (not set up yet)
 
