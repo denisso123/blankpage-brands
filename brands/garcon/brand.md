@@ -10,6 +10,7 @@ mode: dry-run                 # new brands start in dry run
 paused: false
 
 runs:
+  loop: false                 # on hold until Cloudflare lets our checker in and we can read the site repo
   ai-monthly: false           # needs a DataForSEO login (not set up yet)
 
 sources:
@@ -19,6 +20,7 @@ sources:
   posthog:
     host: https://eu.posthog.com
     project: 270067
+    conversions: [app_store_click]  # the App Store button; counts as a conversion
 
 secrets:
   google: SEO_GOOGLE_SERVICE_ACCOUNT_JSON
