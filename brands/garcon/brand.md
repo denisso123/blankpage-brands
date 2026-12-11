@@ -1,0 +1,51 @@
+---
+# Garçon: how the system runs it. Draft for denis, 11 Dec 2026.
+# Lines marked as a guess or question fail the brand file check until settled.
+
+key: garcon
+name: Garçon
+domain: fixmeadrinkapp.com
+country: USA
+mode: dry-run                 # new brands start in dry run
+paused: false
+
+runs:
+  ai-weekly: false            # needs a DataForSEO login (not set up yet)
+  ai-monthly: false           # needs a DataForSEO login (not set up yet)
+
+sources:
+  search_console: sc-domain:fixmeadrinkapp.com
+  bing: https://fixmeadrinkapp.com/
+  google_analytics: none      # Garçon has no Google Analytics
+  posthog:
+    host: https://eu.posthog.com
+    project: 270067
+
+secrets:
+  google: SEO_GOOGLE_SERVICE_ACCOUNT_JSON
+  bing: SEO_BING_API_KEY
+  posthog: POSTHOG_API_KEY
+  ahrefs: AHREFS_API_KEY
+
+routes:
+  default: code               # all Garçon pages ship by pull request
+  code:
+    repo: nicolaide-dev/fix-me-a-drink-web
+
+tracker:
+  kind: none                  # code route only, so no tickets
+
+limits:
+  jobs_per_run: 5
+  research_usd_per_run: 0     # no pay-per-call research yet (DataForSEO later)
+  ahrefs_units_per_run: 50000 # Ahrefs API units one run may use (subscription: 2M)
+  crawl_max_pages: 10000
+  index_per_day: 2000
+---
+
+# Garçon
+
+iPhone cocktail app with an AI bartender, plus fixmeadrinkapp.com:
+about 5,500 recipe pages, 237 ingredients, 115 glossary terms, 20 free
+tools and a blog. Also a Chrome extension (Garçon My Bar) and an MCP
+server (Ask Garçon, mcp.fixmeadrinkapp.com). Made by Blankpage Enterprise SRL.

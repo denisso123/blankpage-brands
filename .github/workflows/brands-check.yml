@@ -1,0 +1,37 @@
+# Brand file check for a company repo (blankpage-brands, primeinsights-brands).
+# Copy to .github/workflows/brands-check.yml there. Runs on every pull
+# request and push that touches brands/, and by hand. Fails when any brand
+# file has an error, so a broken or unfinished brand file never reaches a run.
+#
+# Needs one secret in the company repo: SEO_ENGINE_READ_TOKEN, a
+# fine-grained GitHub token with read-only "Contents" on denisso123/seo-engine.
+name: Brand file check
+
+on:
+  pull_request:
+    paths: [brands/**]
+  push:
+    branches: [main]
+    paths: [brands/**]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: denisso123/seo-engine
+          token: ${{ secrets.SEO_ENGINE_READ_TOKEN }}
+          path: .seo-engine
+          sparse-checkout: ours/brands
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check every brand folder
+        run: node .seo-engine/ours/brands/check.js brands/
