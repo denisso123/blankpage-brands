@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "brand": "garcon",
+  "job": "index",
+  "scheduledFor": "2026-12-12",
+  "trigger": "schedule",
+  "dryRun": true,
+  "runId": "48954639089",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/48954639089",
+  "startedAt": "2026-12-12T08:54:38.908Z",
+  "finishedAt": "2026-12-12T08:54:41.186Z",
+  "status": "partial",
+  "steps": [
+    {
+      "name": "restore-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 0
+      }
+    },
+    {
+      "name": "install-plugins",
+      "state": "off",
+      "reason": "index reads no plug-in sources"
+    },
+    {
+      "name": "index",
+      "state": "partial",
+      "covered": {
+        "urls": 0,
+        "knownUrls": 268
+      },
+      "leftOut": [
+        {
+          "what": "268 of 268 known URLs",
+          "reason": "URL Inspection quota used up"
+        }
+      ]
+    },
+    {
+      "name": "findings",
+      "state": "partial",
+      "leftOut": [
+        {
+          "what": "268 of 268 known pages",
+          "reason": "not asked about this run (stopped by the quota)"
+        }
+      ]
+    },
+    {
+      "name": "save-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 2
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "search-console",
+      "state": "ok"
+    }
+  ],
+  "covered": {
+    "urls": 0,
+    "knownUrls": 268
+  },
+  "leftOut": [
+    {
+      "what": "268 of 268 known URLs",
+      "reason": "URL Inspection quota used up"
+    },
+    {
+      "what": "268 of 268 known pages",
+      "reason": "not asked about this run (stopped by the quota)"
+    }
+  ],
+  "spendUsd": 0,
+  "spend": [],
+  "waiting": [],
+  "error": null,
+  "count": {
+    "in": 0,
+    "filed": 0,
+    "skipped": 0,
+    "known": 0
+  }
+}
