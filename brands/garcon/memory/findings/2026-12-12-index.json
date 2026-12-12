@@ -19,7 +19,7 @@
     "skipped": 0,
     "known": 0
   },
-  "first": true,
+  "first": false,
   "counts": {
     "dropped": 0,
     "new": 0,
