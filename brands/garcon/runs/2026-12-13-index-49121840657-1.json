@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "brand": "garcon",
+  "job": "index",
+  "scheduledFor": "2026-12-13",
+  "trigger": "schedule",
+  "dryRun": true,
+  "runId": "49121840657",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/49121840657",
+  "startedAt": "2026-12-13T14:32:15.677Z",
+  "finishedAt": "2026-12-13T14:33:56.778Z",
+  "status": "ok",
+  "steps": [
+    {
+      "name": "restore-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 2
+      }
+    },
+    {
+      "name": "install-plugins",
+      "state": "off",
+      "reason": "index reads no plug-in sources"
+    },
+    {
+      "name": "index",
+      "state": "ok",
+      "covered": {
+        "urls": 276,
+        "knownUrls": 276
+      }
+    },
+    {
+      "name": "findings",
+      "state": "ok"
+    },
+    {
+      "name": "save-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 2
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "search-console",
+      "state": "ok"
+    }
+  ],
+  "covered": {
+    "urls": 276,
+    "knownUrls": 276
+  },
+  "leftOut": [],
+  "spendUsd": 0,
+  "spend": [],
+  "waiting": [],
+  "error": null,
+  "count": {
+    "in": 276,
+    "filed": 276,
+    "skipped": 0,
+    "known": 0
+  }
+}
