@@ -19,13 +19,13 @@ sources:
   google_analytics: none      # the site uses PostHog only
   posthog:
     host: https://eu.posthog.com
-    project: 0                # [question: the Cutremur project number in PostHog]
+    project: 286971
     conversions: [alert_subscribed, affiliate_click]
 
 secrets:
   google: SEO_GOOGLE_SERVICE_ACCOUNT_JSON
   bing: SEO_BING_API_KEY
-  posthog: CUTREMUR_POSTHOG_API_KEY   # the Garçon key can't see this project
+  posthog: POSTHOG_API_KEY            # one key for all our PostHog projects
   ahrefs: AHREFS_API_KEY
   site_code: CUTREMUR_SITE_DEPLOY_KEY # read-only deploy key on denisso123/cutremur-romania
 
