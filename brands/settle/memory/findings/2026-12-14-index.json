@@ -1,0 +1,72 @@
+{
+  "check": "index",
+  "site": "sc-domain:settleyourgut.com",
+  "date": "2026-12-14",
+  "ran": true,
+  "complete": true,
+  "answered": 70,
+  "asked_now": 0,
+  "known": 70,
+  "left_out": [],
+  "count": {
+    "in": 70,
+    "filed": 70,
+    "skipped": 0,
+    "known": 0
+  },
+  "first": true,
+  "counts": {
+    "dropped": 0,
+    "new": 3,
+    "still_open": 0,
+    "fixed": 0
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 0,
+    "closed": 0,
+    "not_checked": 0,
+    "held_back": 0,
+    "open_jobs": 0,
+    "written": true
+  },
+  "dropped": [],
+  "new": [
+    {
+      "url": "http://settleyourgut.com/legal/subscription-terms.html",
+      "label": "check",
+      "reason": "Excluded by ‘noindex’ tag",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-14T12:26:57.662Z",
+      "status": 301,
+      "redirects_to": "http://settleyourgut.com/legal/subscription-terms",
+      "in_sitemap": false,
+      "first_problem": "2026-12-14T12:26:57.662Z",
+      "state": "new"
+    },
+    {
+      "url": "https://settleyourgut.com/guides/soluble-vs-insoluble-fiber/",
+      "label": "check",
+      "reason": "Discovered - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-14T12:26:58.063Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-14T12:26:58.063Z",
+      "state": "new"
+    },
+    {
+      "url": "https://settleyourgut.com/legal/subscription-terms",
+      "label": "check",
+      "reason": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-14T12:26:58.148Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-14T12:26:58.148Z",
+      "state": "new"
+    }
+  ]
+}
