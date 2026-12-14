@@ -9,8 +9,6 @@ mode: dry-run                 # new brands start in dry run
 paused: false
 
 runs:
-  index: false                # until the Search Console robot is added (DNS record)
-  report: false               # same: the report needs Search Console
   loop: false                 # thinker dry runs by hand first
   ai-weekly: false            # paid; Romanian AI questions need denis's yes first
   ai-monthly: false           # paid
