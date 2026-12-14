@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T07:11:22.777Z",
+ "updated_at": "2026-12-14T15:48:38.566Z",
  "pages": [
   {
    "url": "https://fixmeadrinkapp.com/",
@@ -341,6 +341,17 @@
    "status": 200,
    "redirects_to": null,
    "in_sitemap": false,
+   "first_problem": null
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/ingredients/grapes",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-14T15:47:40.166Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
    "first_problem": null
   },
   {
@@ -921,6 +932,17 @@
    "reason": "Submitted and indexed",
    "verdict": "PASS",
    "inspected_at": "2026-12-14T07:09:17.407Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/alberto-martini",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-14T15:47:42.098Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -2515,7 +2537,7 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-14T07:06:42.970Z",
+   "inspected_at": "2026-12-14T07:06:42.971Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -2610,6 +2632,17 @@
    "first_problem": null
   },
   {
+   "url": "https://fixmeadrinkapp.com/recipes/bellissimo",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-14T15:47:42.780Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
    "url": "https://fixmeadrinkapp.com/recipes/belmont",
    "label": "indexed",
    "reason": "Submitted and indexed",
@@ -2618,6 +2651,17 @@
    "status": 200,
    "redirects_to": null,
    "in_sitemap": false,
+   "first_problem": null
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/bensonhurst",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-14T15:47:42.972Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
    "first_problem": null
   },
   {
@@ -2647,7 +2691,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-14T07:09:33.056Z",
+   "inspected_at": "2026-12-14T07:09:33.057Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -4671,7 +4715,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-14T07:10:18.152Z",
+   "inspected_at": "2026-12-14T07:10:18.153Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -4847,7 +4891,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-14T07:02:16.202Z",
+   "inspected_at": "2026-12-14T07:02:16.203Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -7465,7 +7509,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-14T07:02:57.863Z",
+   "inspected_at": "2026-12-14T07:02:57.864Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -9214,7 +9258,7 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-14T07:03:18.351Z",
+   "inspected_at": "2026-12-14T07:03:18.352Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -9449,6 +9493,17 @@
    "status": 200,
    "redirects_to": null,
    "in_sitemap": false,
+   "first_problem": null
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/grappa-luca",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-14T15:47:40.804Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
    "first_problem": null
   },
   {
@@ -11278,6 +11333,17 @@
    "first_problem": "2026-12-13T14:32:31.522Z"
   },
   {
+   "url": "https://fixmeadrinkapp.com/recipes/kicker",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-14T15:47:45.763Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
    "url": "https://fixmeadrinkapp.com/recipes/killer-cocktail",
    "label": "indexed",
    "reason": "Submitted and indexed",
@@ -11749,6 +11815,17 @@
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-14T07:07:02.985Z"
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/le-latin",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-14T15:47:46.061Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/le-premier-word",
@@ -12673,6 +12750,17 @@
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-14T07:07:38.268Z"
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/mandarine-songbird",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-14T15:47:46.369Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/mandarintini",
@@ -17416,6 +17504,17 @@
    "first_problem": null
   },
   {
+   "url": "https://fixmeadrinkapp.com/recipes/safe-word",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-14T15:47:47.513Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
    "url": "https://fixmeadrinkapp.com/recipes/sage-cocktail",
    "label": "indexed",
    "reason": "Submitted and indexed",
@@ -17695,7 +17794,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-14T07:06:19.073Z",
+   "inspected_at": "2026-12-14T07:06:19.074Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -18355,7 +18454,7 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-14T07:05:04.787Z",
+   "inspected_at": "2026-12-14T07:05:04.788Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -19961,7 +20060,7 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-14T07:05:17.305Z",
+   "inspected_at": "2026-12-14T07:05:17.306Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -20401,7 +20500,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-14T07:08:42.346Z",
+   "inspected_at": "2026-12-14T07:08:42.347Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -21017,7 +21116,7 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-14T07:09:31.125Z",
+   "inspected_at": "2026-12-14T07:09:31.126Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -21094,7 +21193,7 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-14T07:05:14.480Z",
+   "inspected_at": "2026-12-14T07:05:14.481Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
