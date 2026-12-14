@@ -10,7 +10,7 @@ mode: dry-run                 # new brands start in dry run
 paused: false
 
 runs:
-  loop: false                 # on hold until Cloudflare lets our checker in and we can read the site repo
+  loop: false                 # thinker dry runs by hand first; on the clock once denis finds them useful
   ai-monthly: false           # needs a DataForSEO login (not set up yet)
 
 sources:
@@ -27,6 +27,7 @@ secrets:
   bing: SEO_BING_API_KEY
   posthog: POSTHOG_API_KEY
   ahrefs: AHREFS_API_KEY
+  site_code: GARCON_SITE_DEPLOY_KEY   # read-only deploy key on nicolaide-dev/fix-me-a-drink-web
 
 routes:
   default: code               # all Garçon pages ship by pull request
