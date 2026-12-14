@@ -40,6 +40,9 @@ routes:
 tracker:
   kind: none                  # code route only, so no tickets
 
+crawl:
+  ignore_links: [fdc.nal.usda.gov]  # USDA FoodData Central answers robots 404 but opens fine in a browser (checked 14 Dec)
+
 limits:
   jobs_per_run: 5
   research_usd_per_run: 0     # no paid research until denis turns it on
