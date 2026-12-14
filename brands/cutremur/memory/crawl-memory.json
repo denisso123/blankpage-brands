@@ -1,0 +1,1633 @@
+{
+ "version": 1,
+ "crawled_at": "2026-12-14T16:43:29.692Z",
+ "complete": false,
+ "pages": 10000,
+ "findings": [
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-aprilie-2008-ora-14-17-harghita",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-august-2008-ora-05-33-harghita",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-august-2008-ora-12-51-bihor",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-august-2010-ora-23-23-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-august-2021-ora-21-23-vaslui",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-decembrie-2007-ora-09-55-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-decembrie-2012-ora-18-08-ilfov",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-ianuarie-2015-ora-13-39-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-iunie-2011-ora-08-53-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-iunie-2011-ora-21-53-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-iunie-2025-ora-04-04-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-iunie-2025-ora-23-14-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-mai-2008-ora-23-32-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-martie-2015-ora-00-04-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-martie-2015-ora-11-44-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-martie-2015-ora-13-58-arges",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-martie-2017-ora-15-56-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-martie-2017-ora-17-16-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-noiembrie-2010-ora-14-39-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-noiembrie-2026-ora-02-26-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/1-octombrie-2007-ora-09-44-galati",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-aprilie-2007-ora-18-34-brasov",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-aprilie-2026-ora-16-43-suceava",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-decembrie-2011-ora-13-16-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-februarie-2017-ora-21-54-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-ianuarie-2018-ora-20-55-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-ianuarie-2020-ora-00-01-brasov",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-iulie-2010-ora-12-25-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-iulie-2011-ora-07-46-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-iulie-2012-ora-16-09-dambovita",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-iunie-2011-ora-02-32-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-iunie-2016-ora-16-26-galati",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-martie-2017-ora-06-10-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-noiembrie-2008-ora-15-12-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-noiembrie-2010-ora-22-45-maramures",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-noiembrie-2011-ora-03-22-hunedoara",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-octombrie-2008-ora-15-40-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-octombrie-2011-ora-14-37-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-septembrie-2006-ora-03-21-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/10-septembrie-2008-ora-19-18-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-aprilie-2007-ora-12-44-cluj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-aprilie-2008-ora-09-24-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-aprilie-2017-ora-22-45-prahova",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-aprilie-2026-ora-20-09-iasi",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-august-2010-ora-03-26-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-august-2010-ora-08-59-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-august-2010-ora-15-22-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-august-2010-ora-18-36-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-decembrie-2010-ora-09-27-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-decembrie-2012-ora-21-20-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-februarie-2011-ora-13-56-covasna",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-iulie-2008-ora-23-25-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-iulie-2013-ora-16-37-prahova",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-iunie-2023-ora-15-45-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-martie-2012-ora-22-10-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-noiembrie-2008-ora-00-16-teleorman",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-noiembrie-2010-ora-00-31-galati",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/11-noiembrie-2011-ora-10-48-prahova",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/12-aprilie-2024-ora-20-20-braila",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/12-aprilie-2026-ora-18-59-suceava",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/12-august-2010-ora-12-13-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/12-august-2016-ora-08-43-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/12-decembrie-2010-ora-11-08-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/12-iulie-2010-ora-06-39-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/12-iulie-2012-ora-18-36-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/12-iunie-2012-ora-05-11-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/12-mai-2008-ora-22-57-covasna",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/12-octombrie-2021-ora-17-48-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-aprilie-2009-ora-08-41-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-aprilie-2026-ora-02-38-galati",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-august-2010-ora-09-25-hunedoara",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-decembrie-2010-ora-17-49-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-februarie-2009-ora-03-46-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-februarie-2015-ora-01-21-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-februarie-2020-ora-09-15-vaslui",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-iulie-2007-ora-22-44-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-iulie-2009-ora-08-31-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-iulie-2011-ora-15-07-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-iunie-2010-ora-23-34-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-mai-2006-ora-13-34-constanta",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-octombrie-2011-ora-00-15-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-septembrie-2010-ora-05-42-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-septembrie-2012-ora-21-41-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-septembrie-2015-ora-14-52-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/13-septembrie-2026-ora-07-57-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-august-2007-ora-08-04-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-decembrie-2010-ora-04-11-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-februarie-2019-ora-01-13-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-ianuarie-2010-ora-05-27-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-iulie-2006-ora-15-25-hunedoara",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-iulie-2006-ora-18-04-tulcea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-iunie-2010-ora-12-24-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-iunie-2012-ora-13-36-dambovita",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-iunie-2024-ora-00-44-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-martie-2026-ora-16-59-vaslui",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-noiembrie-2011-ora-13-33-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-noiembrie-2021-ora-16-59-bacau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-octombrie-2006-ora-04-28-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-octombrie-2007-ora-14-14-suceava",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-octombrie-2018-ora-15-12-bacau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-septembrie-2012-ora-07-10-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/14-septembrie-2020-ora-00-32-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-aprilie-2005-ora-13-52-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-aprilie-2010-ora-22-03-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-august-2010-ora-15-43-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-august-2010-ora-23-18-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-august-2024-ora-14-21-galati",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-decembrie-2006-ora-04-25-valcea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-decembrie-2011-ora-12-25-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-ianuarie-2008-ora-17-05-covasna",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-ianuarie-2018-ora-22-00-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-iulie-2011-ora-03-05-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-iulie-2013-ora-16-00-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-mai-2010-ora-19-23-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-martie-2021-ora-10-39-iasi",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-noiembrie-2010-ora-09-46-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-noiembrie-2010-ora-13-31-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-noiembrie-2010-ora-18-54-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-noiembrie-2013-ora-01-28-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/15-septembrie-2023-ora-16-05-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-august-2019-ora-13-31-galati",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-decembrie-2009-ora-09-31-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-decembrie-2011-ora-22-07-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-decembrie-2020-ora-11-39-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-ianuarie-2009-ora-13-28-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-ianuarie-2017-ora-16-11-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-ianuarie-2017-ora-18-16-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-iulie-2009-ora-11-23-hunedoara",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-iulie-2012-ora-07-07-ialomita",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-mai-2005-ora-09-53-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-mai-2009-ora-13-26-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-mai-2011-ora-13-35-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-martie-2005-ora-03-48-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-noiembrie-2010-ora-13-06-covasna",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-noiembrie-2011-ora-04-21-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-noiembrie-2011-ora-17-40-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-septembrie-2011-ora-15-06-brasov",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/16-septembrie-2021-ora-22-36-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-aprilie-2007-ora-19-05-valcea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-aprilie-2009-ora-00-42-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-aprilie-2009-ora-15-39-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-august-2008-ora-07-11-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-august-2008-ora-19-24-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-august-2010-ora-10-39-hunedoara",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-decembrie-2008-ora-07-47-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-decembrie-2009-ora-14-23-valcea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-februarie-2012-ora-10-32-prahova",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-februarie-2013-ora-10-52-braila",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-februarie-2023-ora-07-08-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-iunie-2015-ora-12-01-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-mai-2011-ora-05-42-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-mai-2011-ora-08-08-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-martie-2008-ora-03-49-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-octombrie-2007-ora-16-30-mures",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-octombrie-2009-ora-13-32-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-octombrie-2011-ora-05-31-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-septembrie-2009-ora-16-45-maramures",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-septembrie-2010-ora-03-16-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-septembrie-2010-ora-06-09-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/17-septembrie-2012-ora-07-26-valcea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/18-august-2007-ora-04-07-suceava",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/18-februarie-2013-ora-06-17-brasov",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/18-ianuarie-2008-ora-16-56-dambovita",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/18-iunie-2011-ora-02-26-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/18-iunie-2011-ora-05-12-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/18-martie-2011-ora-11-42-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/18-martie-2023-ora-03-32-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/18-noiembrie-2010-ora-05-15-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/18-septembrie-2008-ora-14-57-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-aprilie-2010-ora-00-55-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-aprilie-2011-ora-10-41-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-august-2011-ora-02-31-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-decembrie-2011-ora-03-01-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-decembrie-2011-ora-18-51-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-decembrie-2011-ora-22-43-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-ianuarie-2008-ora-03-59-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-iulie-2007-ora-19-50-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-iulie-2023-ora-05-31-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-martie-2011-ora-20-48-neamt",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-martie-2012-ora-02-50-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-noiembrie-2008-ora-20-48-ialomita",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-noiembrie-2010-ora-21-44-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-noiembrie-2022-ora-07-24-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-octombrie-2026-ora-21-06-botosani",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/19-septembrie-2006-ora-14-02-alba",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-aprilie-2021-ora-22-28-vaslui",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-august-2022-ora-03-44-galati",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-decembrie-2007-ora-21-17-bacau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-decembrie-2009-ora-23-39-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-februarie-2010-ora-03-06-prahova",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-ianuarie-2011-ora-01-04-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-ianuarie-2012-ora-02-12-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-ianuarie-2013-ora-05-02-dambovita",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-ianuarie-2013-ora-09-12-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-iulie-2011-ora-22-39-brasov",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-iunie-2011-ora-03-16-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-mai-2008-ora-00-15-mehedinti",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-martie-2024-ora-09-21-botosani",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-martie-2024-ora-14-33-vaslui",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-noiembrie-2020-ora-03-32-vaslui",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-octombrie-2010-ora-02-06-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-octombrie-2010-ora-08-20-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/2-septembrie-2016-ora-23-26-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-aprilie-2011-ora-13-41-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-august-2010-ora-17-27-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-august-2021-ora-18-32-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-decembrie-2011-ora-01-23-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-ianuarie-2005-ora-23-42-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-iulie-2006-ora-17-17-cluj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-iulie-2010-ora-19-04-maramures",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-iulie-2024-ora-23-42-galati",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-iunie-2016-ora-05-38-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-iunie-2016-ora-08-04-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-martie-2018-ora-10-28-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-martie-2023-ora-19-39-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-noiembrie-2012-ora-05-18-valcea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-noiembrie-2026-ora-02-14-botosani",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-octombrie-2009-ora-19-08-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-octombrie-2010-ora-14-02-bihor",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/20-septembrie-2023-ora-02-04-vrancea",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/21-aprilie-2007-ora-22-35-timis",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/21-august-2009-ora-06-10-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/21-august-2009-ora-11-04-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/21-august-2012-ora-22-03-buzau",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/21-decembrie-2011-ora-04-33-caras-severin",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/21-decembrie-2025-ora-15-00-iasi",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://cutremurromania.ro/cutremur/21-februarie-2011-ora-10-55-gorj",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "title_duplicate",
+   "url": "https://cutremurromania.ro/cutremur/23-iunie-2014-ora-00-42-timis",
+   "severity": "medium",
+   "evidence": "Cutremur de 3,2 în Timiș, 23 iunie 2014, ora 00:42",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "title_duplicate",
+   "url": "https://cutremurromania.ro/cutremur/23-iunie-2014-ora-00-42-timis-2",
+   "severity": "medium",
+   "evidence": "Cutremur de 3,2 în Timiș, 23 iunie 2014, ora 00:42",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "title_duplicate",
+   "url": "https://cutremurromania.ro/cutremur/26-ianuarie-2014-ora-21-06-serbia",
+   "severity": "medium",
+   "evidence": "Cutremur de 4,1 în Serbia, 26 ianuarie 2014, ora 21:06",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  },
+  {
+   "rule": "title_duplicate",
+   "url": "https://cutremurromania.ro/cutremur/26-ianuarie-2014-ora-21-06-serbia-2",
+   "severity": "medium",
+   "evidence": "Cutremur de 4,1 în Serbia, 26 ianuarie 2014, ora 21:06",
+   "first_seen": "2026-12-14T16:43:29.692Z"
+  }
+ ],
+ "low_counts": {
+  "hsts_missing": 10000,
+  "query_coverage_missing": 1,
+  "slow_response": 1510,
+  "title_too_wide": 9,
+  "llms_txt_missing": 1,
+  "markdown_missing": 1
+ }
+}
