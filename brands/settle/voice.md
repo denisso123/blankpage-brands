@@ -44,7 +44,7 @@ Settle is a wellness and tracking tool, not a medical device, and gives no medic
 Fiber numbers come from USDA FoodData Central and the Danish Food Composition Database, each linked to its source (source: home page)
 Denis Roman is the named author and editor; there is no clinician or dietitian reviewer (source: settle/CLAUDE.md brand rules)
 The website uses cookieless PostHog analytics; the app ships no analytics (source: settle/CLAUDE.md brand rules)
-Made by Blankpage (source: [question: legal name for Settle, Blankpage Enterprise SRL as for Garçon?])
+Made by Blankpage Enterprise SRL (source: denis, 14 Dec 2026)
 
 ## Lint rules off
 None

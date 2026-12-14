@@ -6,16 +6,17 @@ Settle, an iPhone and iPad app (iOS 17 or later, not on Android): a private diar
 Free on the website: fiber numbers for foods from USDA FoodData Central and the Danish food database, each linked to its source, a fiber explorer, soluble and insoluble fiber lists, and guides.
 
 ## One sentence
-[question: positioning is under review. Draft: Settle is a private food and symptom diary for iPhone that helps people with a touchy gut see possible patterns between what they eat and how they feel.]
+Settle is a private food and symptom diary for iPhone that helps people with a touchy gut see possible patterns between what they eat and how they feel.
 
 ## Who buys it
-[question: positioning is under review. Draft from the June app plan: adults managing IBS, bloating or food sensitivities who want to spot trigger foods and keep their data on their own phone. The website also reaches people looking up fiber in foods.]
+Adults with bloating who are looking for their trigger foods, and want to keep their diary on their own phone. The website also reaches people looking up the fiber in foods.
 
 ## What counts as a conversion
 posthog: app_handoff_clicked
 
 ## Goals
-[question: the June plan said 1,000 users and 100 paying users within 90 days of launch, with no paid spend. Still the goal, and from which date?]
+App users from search, with no paid spend.
+Target: 1,000 users and 100 paying users within 90 days, counted from 5 January 2027 (so by 5 April 2027).
 What one subscriber is worth: not given.
 
 ## Conversion pages
@@ -25,7 +26,7 @@ What one subscriber is worth: not given.
 ## Brand names
 Settle
 settleyourgut (the domain as typed)
-[question: count "settle your gut" as a brand search? It is also a plain phrase people search, like "settle your stomach".]
+settle your gut (the domain as words; denis, 14 Dec)
 
 ## Competitors
 balloonguthealth.com Balloon
@@ -95,5 +96,5 @@ Fiber lists: /fiber/*
 Guides: /guides/*
 
 ## Notes
-Drafted 14 Dec 2026 from the live website, the App Store plan (app-store/app-marketing-context.md) and the November SEO audit, for denis to correct.
+Answers from denis, 14 Dec 2026: one sentence, buyer, goal date, brand names. Drafted 14 Dec 2026 from the live website, the App Store plan (app-store/app-marketing-context.md) and the November SEO audit, for denis to correct.
 Settle is a tracker and a reference. It never diagnoses, treats or gives medical advice, and no page claims a medical review.

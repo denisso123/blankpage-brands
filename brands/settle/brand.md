@@ -26,14 +26,16 @@ sources:
 secrets:
   google: SEO_GOOGLE_SERVICE_ACCOUNT_JSON
   bing: SEO_BING_API_KEY
-  posthog: POSTHOG_SETTLE_API_KEY  # [question: same PostHog key as Garçon, or a new one for project 283510?]
+  posthog: POSTHOG_SETTLE_API_KEY  # Settle's PostHog is in another org, so its own key
   ahrefs: AHREFS_API_KEY
   site_code: SETTLE_SITE_DEPLOY_KEY   # read-only deploy key on denisso123/settle-web
 
 routes:
-  default: code               # [question: do page changes ship by pull request on settle-web, or some through Payload?]
+  default: content            # page copy (titles, descriptions, intros, guides, home) lives in Payload
+  content:
+    cms: payload              # Payload CMS inside settle-web; denis approves each release
   code:
-    repo: denisso123/settle-web
+    repo: denisso123/settle-web   # templates and layout; the loop also reads the code from here
 
 tracker:
   kind: none                  # code route only, so no tickets
@@ -52,5 +54,7 @@ Gut-health brand of Blankpage: an iPhone and iPad food and symptom
 diary, plus settleyourgut.com, a fiber reference (about 70 pages on 14
 Dec 2026: 49 food pages, fiber lists, categories and guides).
 
+Page copy for every page type (foods, fiber lists, categories, guides,
+home, Get Settle, legal) is edited in Payload; templates are code.
 The live site runs the settle-web code (Next.js and Payload on a
 Cloudflare Worker). Every page release needs denis's yes.
