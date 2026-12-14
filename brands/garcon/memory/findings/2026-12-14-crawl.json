@@ -1,0 +1,31 @@
+{
+  "check": "crawl",
+  "site": "sc-domain:fixmeadrinkapp.com",
+  "date": "2026-12-14",
+  "ran": false,
+  "complete": false,
+  "first": true,
+  "pages": 6753,
+  "left_out": [
+    {
+      "what": "the whole crawl",
+      "reason": "the crawl ended as \"partial\""
+    }
+  ],
+  "count": {
+    "in": 8913,
+    "filed": 0,
+    "skipped": 8913,
+    "known": 0
+  },
+  "counts": {
+    "new": 0,
+    "still_open": 0,
+    "fixed": 0,
+    "not_checked": 0,
+    "capped": 0
+  },
+  "issues": null,
+  "new": [],
+  "fixed": []
+}
