@@ -1,6 +1,6 @@
 {
  "version": 1,
- "crawled_at": "2026-12-14T08:15:24.131Z",
+ "crawled_at": "2026-12-14T11:27:31.600Z",
  "complete": false,
  "pages": 6753,
  "findings": [
@@ -8,98 +8,98 @@
    "rule": "broken_internal_link",
    "url": "https://fixmeadrinkapp.com/blog/best-bitters-for-an-old-fashioned",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/what-are-bitters-a-beginners-guide-to-cocktail-bitters",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "broken_internal_link",
    "url": "https://fixmeadrinkapp.com/blog/easy-vodka-cocktails",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "broken_internal_link",
    "url": "https://fixmeadrinkapp.com/blog/home-bar-essentials",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "broken_internal_link",
    "url": "https://fixmeadrinkapp.com/blog/how-to-make-bitters",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/what-are-bitters-a-beginners-guide-to-cocktail-bitters",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "broken_internal_link",
    "url": "https://fixmeadrinkapp.com/blog/how-to-make-cocktails",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "broken_internal_link",
    "url": "https://fixmeadrinkapp.com/blog/how-to-make-simple-syrup",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients, /blog/what-is-vermouth-a-simple-guide-to-the-aromatized-wine",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "broken_internal_link",
    "url": "https://fixmeadrinkapp.com/ingredients/cherry",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /ingredients/cherry-syrup",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "client_error",
    "url": "https://fixmeadrinkapp.com/blog/best-bitters-for-an-old-fashioned",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/what-are-bitters-a-beginners-guide-to-cocktail-bitters",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "client_error",
    "url": "https://fixmeadrinkapp.com/blog/easy-vodka-cocktails",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "client_error",
    "url": "https://fixmeadrinkapp.com/blog/home-bar-essentials",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "client_error",
    "url": "https://fixmeadrinkapp.com/blog/how-to-make-bitters",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/what-are-bitters-a-beginners-guide-to-cocktail-bitters",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "client_error",
    "url": "https://fixmeadrinkapp.com/blog/how-to-make-cocktails",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "client_error",
    "url": "https://fixmeadrinkapp.com/blog/how-to-make-simple-syrup",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients, /blog/what-is-vermouth-a-simple-guide-to-the-aromatized-wine",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
    "rule": "client_error",
    "url": "https://fixmeadrinkapp.com/ingredients/cherry",
    "severity": "high",
-   "evidence": "404",
+   "evidence": "404; linked from /ingredients/cherry-syrup",
    "first_seen": "2026-12-14T08:15:24.131Z"
   },
   {
@@ -14870,7 +14870,7 @@
   "redirected_url": 15,
   "hsts_missing": 6746,
   "canonicalized_page": 5,
-  "slow_response": 18,
+  "slow_response": 17,
   "llms_txt_missing": 1,
   "markdown_missing": 1
  }

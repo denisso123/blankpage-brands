@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "brand": "garcon",
+  "job": "crawl",
+  "scheduledFor": "2026-12-14",
+  "trigger": "manual",
+  "dryRun": true,
+  "runId": "49270415951",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/49270415951",
+  "startedAt": "2026-12-14T10:58:59.834Z",
+  "finishedAt": "2026-12-14T11:27:36.218Z",
+  "status": "partial",
+  "steps": [
+    {
+      "name": "restore-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    },
+    {
+      "name": "install-plugins",
+      "state": "ok",
+      "covered": {
+        "plugins": 1
+      }
+    },
+    {
+      "name": "crawl",
+      "state": "partial",
+      "covered": {
+        "pages": 6753
+      },
+      "leftOut": [
+        {
+          "what": "242 pages",
+          "reason": "skipped by the crawler (robots.txt, filters or depth)"
+        },
+        {
+          "what": "the rest of the crawl",
+          "reason": "crawl partial"
+        }
+      ]
+    },
+    {
+      "name": "findings",
+      "state": "partial",
+      "leftOut": [
+        {
+          "what": "parts of the crawl",
+          "reason": "Left 242 query-string variants unqueued after 5 variants of the same path, so tracking parameters do not fill the crawl."
+        }
+      ]
+    },
+    {
+      "name": "save-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "search-console",
+      "state": "ok"
+    },
+    {
+      "name": "google-analytics",
+      "state": "absent"
+    },
+    {
+      "name": "posthog",
+      "state": "ok"
+    }
+  ],
+  "covered": {
+    "pages": 6753
+  },
+  "leftOut": [
+    {
+      "what": "242 pages",
+      "reason": "skipped by the crawler (robots.txt, filters or depth)"
+    },
+    {
+      "what": "the rest of the crawl",
+      "reason": "crawl partial"
+    },
+    {
+      "what": "parts of the crawl",
+      "reason": "Left 242 query-string variants unqueued after 5 variants of the same path, so tracking parameters do not fill the crawl."
+    }
+  ],
+  "spendUsd": 0,
+  "spend": [],
+  "waiting": [],
+  "error": null,
+  "count": {
+    "in": 8908,
+    "filed": 0,
+    "skipped": 6785,
+    "known": 2123
+  }
+}

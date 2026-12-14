@@ -19,183 +19,183 @@
         "id": "f4cc6643",
         "kind": "weekly-audit:broken_internal_link",
         "subject": "https://fixmeadrinkapp.com/blog/best-bitters-for-an-old-fashioned",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/what-are-bitters-a-beginners-guide-to-cocktail-bitters; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "e5dba8d3",
         "kind": "weekly-audit:broken_internal_link",
         "subject": "https://fixmeadrinkapp.com/blog/easy-vodka-cocktails",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "c8ec1ffa",
         "kind": "weekly-audit:broken_internal_link",
         "subject": "https://fixmeadrinkapp.com/blog/home-bar-essentials",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "560fedda",
         "kind": "weekly-audit:broken_internal_link",
         "subject": "https://fixmeadrinkapp.com/blog/how-to-make-bitters",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/what-are-bitters-a-beginners-guide-to-cocktail-bitters; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "7760186a",
         "kind": "weekly-audit:broken_internal_link",
         "subject": "https://fixmeadrinkapp.com/blog/how-to-make-cocktails",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "16753e43",
         "kind": "weekly-audit:broken_internal_link",
         "subject": "https://fixmeadrinkapp.com/blog/how-to-make-simple-syrup",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients, /blog/what-is-vermouth-a-simple-guide-to-the-aromatized-wine; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "2740fb9e",
         "kind": "weekly-audit:broken_internal_link",
         "subject": "https://fixmeadrinkapp.com/ingredients/cherry",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /ingredients/cherry-syrup; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "ee64e625",
         "kind": "weekly-audit:client_error",
         "subject": "https://fixmeadrinkapp.com/blog/best-bitters-for-an-old-fashioned",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/what-are-bitters-a-beginners-guide-to-cocktail-bitters; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "ca2c9345",
         "kind": "weekly-audit:client_error",
         "subject": "https://fixmeadrinkapp.com/blog/easy-vodka-cocktails",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "9c8d5bd0",
         "kind": "weekly-audit:client_error",
         "subject": "https://fixmeadrinkapp.com/blog/home-bar-essentials",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "c9e61428",
         "kind": "weekly-audit:client_error",
         "subject": "https://fixmeadrinkapp.com/blog/how-to-make-bitters",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/what-are-bitters-a-beginners-guide-to-cocktail-bitters; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "1b6174c0",
         "kind": "weekly-audit:client_error",
         "subject": "https://fixmeadrinkapp.com/blog/how-to-make-cocktails",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "b1fbe85d",
         "kind": "weekly-audit:client_error",
         "subject": "https://fixmeadrinkapp.com/blog/how-to-make-simple-syrup",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /blog/easy-cocktails-to-make-at-home-15-recipes-with-2-or-3-ingredients, /blog/what-is-vermouth-a-simple-guide-to-the-aromatized-wine; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "16f77494",
         "kind": "weekly-audit:client_error",
         "subject": "https://fixmeadrinkapp.com/ingredients/cherry",
-        "evidence": "high, 404; crawl of 2026-12-14",
+        "evidence": "high, 404; linked from /ingredients/cherry-syrup; crawl of 2026-12-14",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "1c96e2c1",
@@ -206,9 +206,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "60b562f2",
@@ -219,9 +219,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "61b56485",
@@ -232,9 +232,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "4e84aa7f",
@@ -245,9 +245,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "4ede71a1",
@@ -258,9 +258,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "66f98b90",
@@ -271,9 +271,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "67f98d23",
@@ -284,9 +284,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "6cf99502",
@@ -297,9 +297,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "6df99695",
@@ -310,9 +310,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "9d761aea",
@@ -323,9 +323,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "f1ccdfbb",
@@ -336,9 +336,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "829e269f",
@@ -349,9 +349,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "581c89b0",
@@ -362,9 +362,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "591c8b43",
@@ -375,9 +375,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "5e1c9322",
@@ -388,9 +388,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "5f1c94b5",
@@ -401,9 +401,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "5c1c8ffc",
@@ -414,9 +414,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "c96e783d",
@@ -427,9 +427,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "09df79c6",
@@ -440,9 +440,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "63834c44",
@@ -453,9 +453,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "fa05f06d",
@@ -466,9 +466,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "f905eeda",
@@ -479,9 +479,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "f405e6fb",
@@ -492,9 +492,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "f305e568",
@@ -505,9 +505,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "f005e0af",
@@ -518,9 +518,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "3465f426",
@@ -531,9 +531,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "c0bb735f",
@@ -544,9 +544,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "bfbb71cc",
@@ -557,9 +557,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "fe30130d",
@@ -570,9 +570,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "dab22f41",
@@ -583,9 +583,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "000be1f6",
@@ -596,9 +596,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "010be389",
@@ -609,9 +609,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "020be51c",
@@ -622,9 +622,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "030be6af",
@@ -635,9 +635,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "bc4f88cd",
@@ -648,9 +648,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
       },
       {
         "id": "ae8f9436",
@@ -661,9 +661,659 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
         "seen": "found",
-        "checked_at": "2026-12-14T08:15:29.359Z"
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "af8f95c9",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/angostura-bitters/cocktails?page=3",
+        "evidence": "medium, Every cocktail made with Angostura bitters, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "57091568",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/angostura-bitters/cocktails?page=31",
+        "evidence": "medium, Every cocktail made with Angostura bitters, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "b08f975c",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/angostura-bitters/cocktails?page=4",
+        "evidence": "medium, Every cocktail made with Angostura bitters, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "b18f98ef",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/angostura-bitters/cocktails?page=5",
+        "evidence": "medium, Every cocktail made with Angostura bitters, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "0c9a17c3",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/anise-liqueur/cocktails",
+        "evidence": "medium, Every cocktail made with Anise liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "69e700ac",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/anise-liqueur/cocktails?page=2",
+        "evidence": "medium, Every cocktail made with Anise liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "6ae7023f",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/anise-liqueur/cocktails?page=3",
+        "evidence": "medium, Every cocktail made with Anise liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "f8f0bca0",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/aperol/cocktails",
+        "evidence": "medium, Every cocktail made with Aperol, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "aa300391",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/aperol/cocktails?page=2",
+        "evidence": "medium, Every cocktail made with Aperol, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "a93001fe",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/aperol/cocktails?page=3",
+        "evidence": "medium, Every cocktail made with Aperol, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "ac3006b7",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/aperol/cocktails?page=4",
+        "evidence": "medium, Every cocktail made with Aperol, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "ab300524",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/aperol/cocktails?page=5",
+        "evidence": "medium, Every cocktail made with Aperol, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "d59663c6",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-brandy/cocktails",
+        "evidence": "medium, Every cocktail made with Apple brandy, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "419f2dff",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-brandy/cocktails?page=2",
+        "evidence": "medium, Every cocktail made with Apple brandy, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "409f2c6c",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-brandy/cocktails?page=3",
+        "evidence": "medium, Every cocktail made with Apple brandy, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "3f9f2ad9",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-brandy/cocktails?page=4",
+        "evidence": "medium, Every cocktail made with Apple brandy, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "3e9f2946",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-brandy/cocktails?page=5",
+        "evidence": "medium, Every cocktail made with Apple brandy, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "4a9f3c2a",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-brandy/cocktails?page=9",
+        "evidence": "medium, Every cocktail made with Apple brandy, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "03ff81e6",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-juice/cocktails",
+        "evidence": "medium, Every cocktail made with Apple juice, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "2e752eb9",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-juice/cocktails?page=11",
+        "evidence": "medium, Every cocktail made with Apple juice, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "06186c9f",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-juice/cocktails?page=2",
+        "evidence": "medium, Every cocktail made with Apple juice, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "05186b0c",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-juice/cocktails?page=3",
+        "evidence": "medium, Every cocktail made with Apple juice, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "04186979",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-juice/cocktails?page=4",
+        "evidence": "medium, Every cocktail made with Apple juice, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "031867e6",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-juice/cocktails?page=5",
+        "evidence": "medium, Every cocktail made with Apple juice, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "2a05d0c2",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-schnapps/cocktails",
+        "evidence": "medium, Every cocktail made with Apple schnapps, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "4bd57543",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apple-schnapps/cocktails?page=2",
+        "evidence": "medium, Every cocktail made with Apple schnapps, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "0e3c5433",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apricot-liqueur/cocktails",
+        "evidence": "medium, Every cocktail made with Apricot liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "f9cb90fc",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apricot-liqueur/cocktails?page=2",
+        "evidence": "medium, Every cocktail made with Apricot liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "facb928f",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apricot-liqueur/cocktails?page=3",
+        "evidence": "medium, Every cocktail made with Apricot liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "f7cb8dd6",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apricot-liqueur/cocktails?page=4",
+        "evidence": "medium, Every cocktail made with Apricot liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "f8cb8f69",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apricot-liqueur/cocktails?page=5",
+        "evidence": "medium, Every cocktail made with Apricot liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "03cba0ba",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/apricot-liqueur/cocktails?page=8",
+        "evidence": "medium, Every cocktail made with Apricot liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "14d43844",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/averna/cocktails",
+        "evidence": "medium, Every cocktail made with Averna, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "452d546d",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/averna/cocktails?page=2",
+        "evidence": "medium, Every cocktail made with Averna, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "acc947de",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/banana-liqueur/cocktails",
+        "evidence": "medium, Every cocktail made with Banana liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "47f92727",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/banana-liqueur/cocktails?page=2",
+        "evidence": "medium, Every cocktail made with Banana liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "46f92594",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/banana-liqueur/cocktails?page=3",
+        "evidence": "medium, Every cocktail made with Banana liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "45f92401",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/banana-liqueur/cocktails?page=4",
+        "evidence": "medium, Every cocktail made with Banana liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "44f9226e",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/banana-liqueur/cocktails?page=5",
+        "evidence": "medium, Every cocktail made with Banana liqueur, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "34fb6a38",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/basil/cocktails",
+        "evidence": "medium, Every cocktail made with Basil, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "64072459",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/basil/cocktails?page=2",
+        "evidence": "medium, Every cocktail made with Basil, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "630722c6",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/basil/cocktails?page=3",
+        "evidence": "medium, Every cocktail made with Basil, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "b02bae63",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/beer/cocktails",
+        "evidence": "medium, Every cocktail made with Beer, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "4621a04c",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/beer/cocktails?page=2",
+        "evidence": "medium, Every cocktail made with Beer, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "4721a1df",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/beer/cocktails?page=3",
+        "evidence": "medium, Every cocktail made with Beer, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "6102c289",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/benedictine/cocktails",
+        "evidence": "medium, Every cocktail made with Bénédictine, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "4ae21f2a",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/benedictine/cocktails?page=2",
+        "evidence": "medium, Every cocktail made with Bénédictine, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "4be220bd",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/benedictine/cocktails?page=3",
+        "evidence": "medium, Every cocktail made with Bénédictine, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "44e215b8",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/benedictine/cocktails?page=4",
+        "evidence": "medium, Every cocktail made with Bénédictine, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
+      },
+      {
+        "id": "45e2174b",
+        "kind": "weekly-audit:meta_description_duplicate",
+        "subject": "https://fixmeadrinkapp.com/ingredients/benedictine/cocktails?page=5",
+        "evidence": "medium, Every cocktail made with Bénédictine, with exact ratios and step-by-step methods.; crawl of 2026-12-14",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T11:27:35.393Z",
+        "last_found": "2026-12-14T11:27:35.393Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T11:27:35.393Z"
       }
     ]
   }
