@@ -1,0 +1,120 @@
+{
+ "version": 1,
+ "crawled_at": "2026-12-14T16:02:37.879Z",
+ "complete": true,
+ "pages": 73,
+ "findings": [
+  {
+   "rule": "meta_description_duplicate",
+   "url": "https://settleyourgut.com/fiber/insoluble-foods/",
+   "severity": "medium",
+   "evidence": "Insoluble fiber in 22 foods per 100 g, from 35.6 g in chia seeds to 0.7 g in raw mushrooms, with the preparation and database named on every row.",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "meta_description_duplicate",
+   "url": "https://settleyourgut.com/fiber/insoluble-foods/?sort=portion",
+   "severity": "medium",
+   "evidence": "Insoluble fiber in 22 foods per 100 g, from 35.6 g in chia seeds to 0.7 g in raw mushrooms, with the preparation and database named on every row.",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "meta_description_duplicate",
+   "url": "https://settleyourgut.com/fiber/soluble-foods/",
+   "severity": "medium",
+   "evidence": "Soluble fiber in 22 foods, ranked per 100 g from 5.4 g in chia seeds down, with fruit, vegetables and beans grouped and each source named.",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "meta_description_duplicate",
+   "url": "https://settleyourgut.com/fiber/soluble-foods/?sort=portion",
+   "severity": "medium",
+   "evidence": "Soluble fiber in 22 foods, ranked per 100 g from 5.4 g in chia seeds down, with fruit, vegetables and beans grouped and each source named.",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://settleyourgut.com/authors/",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://settleyourgut.com/fiber/compare/",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://settleyourgut.com/fiber/insoluble-foods/?sort=portion",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "noindex",
+   "url": "https://settleyourgut.com/fiber/soluble-foods/?sort=portion",
+   "severity": "medium",
+   "evidence": "Meta robots noindex",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "title_duplicate",
+   "url": "https://settleyourgut.com/fiber/insoluble-foods/",
+   "severity": "medium",
+   "evidence": "Insoluble fiber foods: measured amounts in 22 foods",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "title_duplicate",
+   "url": "https://settleyourgut.com/fiber/insoluble-foods/?sort=portion",
+   "severity": "medium",
+   "evidence": "Insoluble fiber foods: measured amounts in 22 foods",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "title_duplicate",
+   "url": "https://settleyourgut.com/fiber/soluble-foods/",
+   "severity": "medium",
+   "evidence": "Soluble fiber foods: 22 foods with measured soluble fiber",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "title_duplicate",
+   "url": "https://settleyourgut.com/fiber/soluble-foods/?sort=portion",
+   "severity": "medium",
+   "evidence": "Soluble fiber foods: 22 foods with measured soluble fiber",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "x_robots_noindex",
+   "url": "https://settleyourgut.com/fiber/compare/",
+   "severity": "medium",
+   "evidence": "noindex, follow",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "x_robots_noindex",
+   "url": "https://settleyourgut.com/fiber/insoluble-foods/?sort=portion",
+   "severity": "medium",
+   "evidence": "noindex, follow",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  },
+  {
+   "rule": "x_robots_noindex",
+   "url": "https://settleyourgut.com/fiber/soluble-foods/?sort=portion",
+   "severity": "medium",
+   "evidence": "noindex, follow",
+   "first_seen": "2026-12-14T16:02:37.879Z"
+  }
+ ],
+ "low_counts": {
+  "image_oversized_candidate": 7,
+  "canonical_missing": 2,
+  "slow_response": 1,
+  "llms_txt_missing": 1,
+  "markdown_missing": 1
+ }
+}
