@@ -1,0 +1,2645 @@
+{
+  "version": 1,
+  "sites": {
+    "sc-domain:fixmeadrinkapp.com": {
+      "points": [],
+      "runs": [
+        {
+          "id": "ai_answers-2026-12-14T07:12:57.740Z",
+          "ran_at": "2026-12-14T07:12:57.740Z",
+          "kind": "ai_answers",
+          "country": "us",
+          "cost_usd": 0.288,
+          "questions": [
+            "Is a paid cocktail app worth it?",
+            "Is there a Chrome extension that finds cocktails from the bottles I own?",
+            "Is there a good AI bartender app?",
+            "Is there an app that tells me what cocktails I can make with what I have at home?",
+            "What app recommends a cocktail to go with dinner?",
+            "What is a good alternative to Cocktail Flow?",
+            "What is a good alternative to Mixel?",
+            "What is a good app for low-alcohol cocktail ideas?",
+            "What is the best app for a cocktail menu at home?",
+            "What is the best app for making cocktails at home?",
+            "What is the best app for mocktail recipes?",
+            "What is the best app to keep track of my home bar?",
+            "What is the best batch cocktail calculator?",
+            "What is the best cocktail ABV calculator?",
+            "What is the best cocktail app for beginners?",
+            "What is the best cocktail app for iPhone?",
+            "What is the best cocktail app for someone who owns only a few bottles?",
+            "What is the best cocktail finder by ingredients?",
+            "What is the best free cocktail recipe app?",
+            "What is the best party drink calculator?",
+            "What is the best website for cocktail recipes?",
+            "What website shows cocktails I can make from my ingredients?",
+            "Which app can teach me cocktail techniques like shaking and stirring?",
+            "Which app helps me plan cocktails for a party?",
+            "Which calculator tells me how much alcohol to buy for a wedding?",
+            "Which cocktail app has the most recipes?",
+            "Which cocktail app helps when I'm missing an ingredient?",
+            "Which cocktail app is best for learning to bartend at home?",
+            "Which cocktail app lets me use ounces or milliliters?",
+            "Which cocktail app suggests drinks based on my taste?"
+          ],
+          "answers": [
+            {
+              "question": "Is a paid cocktail app worth it?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/mixel-cocktail-recipes/id1280464759?platform=ipad&utm_source=chatgpt.com",
+                "https://cocktailrecipecards.com/blog/best-cocktail-recipe-apps?utm_source=chatgpt.com",
+                "https://iosapplists.com/best-mixology-cocktail-apps-iphone/?utm_source=chatgpt.com",
+                "https://play.google.com/store/apps/details?gl=us&hl=en-US&id=com.davidharrell.tipsy_f2023&utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best paid cocktail recipe apps subscription features pricing 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "Is a paid cocktail app worth it?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Is a paid cocktail app worth it?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/cocktails/comments/1hsxvqv/best_cocktail_recipe_app/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Is a paid cocktail app worth it?",
+              "engine": "google_ai_overview",
+              "result": "unavailable",
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "unavailable",
+                "mixelcocktails.com": "unavailable",
+                "cocktailbuilder.com": "unavailable",
+                "makemeacocktail.com": "unavailable",
+                "makemycocktail.com": "unavailable"
+              },
+              "sources": [],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Is there a Chrome extension that finds cocktails from the bottles I own?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://chromewebstore.google.com/detail/dram-%E2%80%94-cocktail-recipes-y/mlnecdaheclilfcjfbimkcohefjaandd?utm_source=chatgpt.com",
+                "https://www.gettopa.app/?utm_source=chatgpt.com",
+                "https://www.getmixwise.com/mix?have=mezcal&utm_source=chatgpt.com",
+                "https://busserapp.com/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "Chrome extension find cocktail recipes from ingredients bottles liquor cabinet inventory"
+              ],
+              "task": null
+            },
+            {
+              "question": "Is there a Chrome extension that finds cocktails from the bottles I own?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "cited",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/Mixology/comments/1u52mq0/a_free_tool_that_scales_cocktails_and_bakes_in/",
+                "https://chromewebstore.google.com/detail/dram-%E2%80%94-cocktail-recipes-y/mlnecdaheclilfcjfbimkcohefjaandd",
+                "https://mybar.app/",
+                "https://www.diffordsguide.com/cocktails/search",
+                "https://www.mixelcocktails.com/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Is there a Chrome extension that finds cocktails from the bottles I own?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://chromewebstore.google.com/detail/dram-%E2%80%94-cocktail-recipes-y/mlnecdaheclilfcjfbimkcohefjaandd",
+                "https://mybar.app/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Is there a Chrome extension that finds cocktails from the bottles I own?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "mentioned",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://colab.research.google.com/drive/1dT2FberbfToyPzuZ4_nQdtjZmfOJlCQq?usp=sharing",
+                "https://google.com/goto?url=CAESWwHEIkXXcRtj_AqVW5gXRCHXYR9MWWKrKa6SLwtpwyQPnmMKw3YAkIGTeT6okz1uAJMiBMhOiZvZqIrmPk5LrhUbIyCo2RFGVQ0IhMT6Hea93U2Wj5g2M6uncKw",
+                "https://play.google.com/store/apps/details?id=com.komodo.homebartender",
+                "https://chromewebstore.google.com/detail/dram-%E2%80%94-cocktail-recipes-y/mlnecdaheclilfcjfbimkcohefjaandd"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Is there a good AI bartender app?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/sip-ai-cocktail-recipes/id6746666484?platform=ipad&utm_source=chatgpt.com",
+                "https://play.google.com/store/apps/details?hl=en_US&id=ai.mybartender.mybartenderai&utm_source=chatgpt.com",
+                "https://pocketbartender.app/blog/best-cocktail-apps/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best AI bartender app cocktail recipe app AI bartender 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "Is there a good AI bartender app?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/mixology-ai-cocktail-recipes/id6449238016",
+                "https://homebarhero.quetzals.ai/blog/best-ai-cocktail-apps/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Is there a good AI bartender app?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/my-ai-bartender-cocktails/id6758023541"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Is there a good AI bartender app?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://play.google.com/store/apps/details?id=com.cocktail.recipes.drinks.bar.bartender.mixing&hl=en",
+                "https://google.com/goto?url=CAESigEBxCJF17SvZOY2sCak8e8g_QXDcCTi2dbeGhDS_PRW1fMF1OWKLJAcRCAPvX05FJavLpt4eFT9Pc91a8Ng3t4ONymMMbovy652XASviTfstbwNB9EinDeyPwR7fQTdykLM202MdcS-FFKMIWBSqa1q6lSn1CfA-hegndrsI8utHts4GiXWYsZ0zZ0"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Is there an app that tells me what cocktails I can make with what I have at home?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/mixel-cocktail-recipes/id1280464759?utm_source=chatgpt.com",
+                "https://play.google.com/store/apps/details?gl=us&id=com.cfdrink&utm_source=chatgpt.com",
+                "https://tipsy-app.com/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "apps that suggest cocktails based on ingredients you have at home cocktail recipe finder app 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "Is there an app that tells me what cocktails I can make with what I have at home?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "mentioned",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Is there an app that tells me what cocktails I can make with what I have at home?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://play.google.com/store/apps/details?id=com.mybarapp.free"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Is there an app that tells me what cocktails I can make with what I have at home?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESTQHEIkXXXPOCO-s1GnUdZxKWCJ2gOxciaSUz7Ks5plrt8m9DSr5kORMBrzWpEfdXbJd4ZajhzJP90FEElX-iSqdkU_s5m0RegZCGJ3rJ"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What app recommends a cocktail to go with dinner?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/proof-of-taste/id6832766278?utm_source=chatgpt.com",
+                "https://play.google.com/store/apps/details?hl=en-US&id=com.winepair.winepair&utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "app recommends cocktails to pair with dinner food pairing cocktail recommendation app"
+              ],
+              "task": null
+            },
+            {
+              "question": "What app recommends a cocktail to go with dinner?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://play.google.com/store/apps/details?id=com.pairlymix.app",
+                "https://pairlymix.com/pairings/ai-cocktail-pairing-app"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What app recommends a cocktail to go with dinner?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/mixit-cocktails-drink-recipes/id1548476411",
+                "https://www.forbes.com/sites/jilliandara/2024/03/21/drink-apps-for-the-perfect-cocktail/",
+                "https://www.google.com/search?q=old+fashioned&sa=X&ved=2ahUKEwjY79O0rNKYAxUwm-EIHVZaG2oQ3egReggIAggACBEQAg"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What app recommends a cocktail to go with dinner?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESiAEBxCJF1_20IbwdAl12ZbjttXkTqCKh-FQg8xlNqBGLk5teZoQN_hb8wKEA4DMmqwZ0KgbDCVt1vbQNyTH5b08z5Z8tOsfOKCoUjojFKO0klK6N9wORicf1qETJvLOLR9JO_AIgdKFLD7sYILDMcocwdFDwAZnI48NDGPT23Uv7-bl0kCqsmILC"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is a good alternative to Cocktail Flow?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://cocktailrecipecards.com/blog/best-cocktail-recipe-apps?utm_source=chatgpt.com",
+                "https://pocketbartender.app/blog/best-cocktail-apps/?utm_source=chatgpt.com",
+                "https://iappstores.com/apps-like/cocktail-flow?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "Cocktail Flow app alternatives cocktail recipe app alternatives 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is a good alternative to Cocktail Flow?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/cocktails/comments/1ghfsqs/cocktail_apps/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is a good alternative to Cocktail Flow?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "cited",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.forbes.com/sites/jilliandara/2024/03/21/drink-apps-for-the-perfect-cocktail/",
+                "https://makemeacocktail.com/en",
+                "https://highball.se/apps.html",
+                "https://www.barspoonapp.com/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is a good alternative to Cocktail Flow?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESkwEBxCJF1xjw45dN2Mpz_SOlJ_vsitYTbPm68P8YcljYCB8ZaB1qWoIr-v65a1SQXEf4_fHdkbGpea30BS2eOCLBHdjj5WsLDU1mU_S7hWZfmEEoblIxSViA1boN29MNKo9SlOJHzQgQEJ9UweYubIYF1gnHp7eJDqcpEr6gTDtIZqi948t-oJouNpWrpPvbBkIFNqA"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is a good alternative to Mixel?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://busynessprofile.com/best/alternatives/mixel/?utm_source=chatgpt.com",
+                "https://iosapplists.com/best-mixology-cocktail-apps-iphone/?utm_source=chatgpt.com",
+                "https://mwm.ai/apps/mixel-cocktail-recipes/1280464759?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "Mixel app alternatives recipe app music mixing app"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is a good alternative to Mixel?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/cocktails/comments/135ukdq/best_app_preferably_free_that_allows_to_make/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is a good alternative to Mixel?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "cited",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.mixelcocktails.com/",
+                "https://www.forbes.com/sites/jilliandara/2024/03/21/drink-apps-for-the-perfect-cocktail/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is a good alternative to Mixel?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESiAEBxCJF1131gmxwcO6qOSakLBpnTqm5lbUHFr2Rr9OaI7tLfCoPIhbl8_US9FqT2jyRh-imoO_v3vrUpyINjbSSrgldscv4AKlywt0nMGdc4143ZtL-wKRidpTehv2viGq9yIbrYZOoI2U8Jwwwjxm_64fFtCTAK2UVZrSFq2BlSE2jazcUgUr-"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is a good app for low-alcohol cocktail ideas?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "cited",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://tipsy-app.com/?utm_source=chatgpt.com",
+                "https://cocktailflow.com/",
+                "https://play.google.com/store/apps/details?id=app.innowave.mocktail&utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best apps for low alcohol cocktails mocktail and spritz recipes app 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is a good app for low-alcohol cocktail ideas?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is a good app for low-alcohol cocktail ideas?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/mocktail-recipes-app/id1618980650"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is a good app for low-alcohol cocktail ideas?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAEShQEBxCJF1zfjjCX4rDHUVOOb4uvphjZEMR0mnM_q5J4767b2agwRlZh-JTIDYE8uPv_Z9L0wkubqVl9joJh3DxTeCOv1hBLl6cGKe5UsklbLxIxTkVmPkd4heilO1YdRftT-wGfTiWf-ZC7C0ORsbg2IlXgZvE_lE7FahSn4K52jK81V-MGo",
+                "https://play.google.com/store/apps/details?id=com.cfdrink"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app for a cocktail menu at home?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "cited",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.mixelcocktails.com/",
+                "https://apps.apple.com/us/app/mixel-cocktail-recipes/id1280464759?utm_source=chatgpt.com",
+                "https://homebarhero.ai/",
+                "https://pocketbartender.app/blog/best-cocktail-apps/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best cocktail recipe apps home bar menu create cocktail menu app Mixel Cocktail Flow 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best app for a cocktail menu at home?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://pocketbartender.app/blog/best-cocktail-apps/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app for a cocktail menu at home?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/cocktails/comments/1hsxvqv/best_cocktail_recipe_app/",
+                "https://barassistant.app/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app for a cocktail menu at home?",
+              "engine": "google_ai_overview",
+              "result": "unavailable",
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "unavailable",
+                "mixelcocktails.com": "unavailable",
+                "cocktailbuilder.com": "unavailable",
+                "makemeacocktail.com": "unavailable",
+                "makemycocktail.com": "unavailable"
+              },
+              "sources": [],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app for making cocktails at home?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "cited",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.mixelcocktails.com/",
+                "https://cocktailpartyapp.com/",
+                "https://www.diffordsguide.com/",
+                "https://www.studioneat.com/",
+                "https://homebarhero.ai/",
+                "https://apppick.ai/best/best-cocktail-apps/?utm_source=chatgpt.com",
+                "https://cocktailrecipecards.com/blog/best-cocktail-recipe-apps?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best cocktail recipe apps home bartending iOS Android 2026 comparison"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best app for making cocktails at home?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://cocktailpartyapp.com/",
+                "https://cocktailrecipecards.com/blog/best-cocktail-recipe-apps"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app for making cocktails at home?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/cocktails/comments/1hsxvqv/best_cocktail_recipe_app/",
+                "https://www.forbes.com/sites/jilliandara/2024/03/21/drink-apps-for-the-perfect-cocktail/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app for making cocktails at home?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESiAEBxCJF19brJOLfRxkOBABY3PzOv_MEqBqHSnawqWeZaA8mrKaq4u1xC19IrK1KWPGzIwcA08YAVSMVYRJXS8PNL_GStZABgoB4bUj1c8KCUbhMLJojJxepOlpY7QrWnWZd4Cn4rTU093difslpRY6MzssxEsCXd1gs29aBeNCZwLf7jRT4bkI5",
+                "https://play.google.com/store/apps/details?id=com.cfdrink"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app for mocktail recipes?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://play.google.com/store/apps/details?id=app.innowave.mocktail&utm_source=chatgpt.com",
+                "https://apps.apple.com/us/app/mocktail-recipes-mix-drinks/id6759006747?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best mocktail recipe apps iOS Android nonalcoholic cocktail recipe app"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best app for mocktail recipes?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "cited",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/sippy-the-mocktail-mixologist/id6446917783",
+                "https://www.reddit.com/r/cocktails/comments/11z3th4/any_cocktail_app_recommendations/",
+                "https://www.mixelcocktails.com/r/green_yard24622/",
+                "https://play.google.com/store/apps/details?id=com.nimscraze.cocktail_recipes&hl=en_US"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app for mocktail recipes?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/sippy-the-mocktail-mixologist/id6446917783"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app for mocktail recipes?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESiAEBxCJF1_OngC9Mq4c5xjNBw8SfFslh9h9bAGYbXXBswpgnugzlbVc_D-mCJWUm9fHGkXvvBrca03G8XR2NW7TOovhTWGPzRu4bebls51mQfijWT1-0deB6UATaIK1y024H2mpoHYfAu4tNIb0hR7UW3-JCFgCzyDIJ1ierKXqjfriG5oNEoP2-"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app to keep track of my home bar?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "cited",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.mixelcocktails.com/",
+                "https://drinkcountr.com/best-home-bar-apps/?utm_source=chatgpt.com",
+                "https://apppick.ai/best/best-cocktail-apps/?utm_source=chatgpt.com",
+                "https://play.google.com/store/apps/details?id=com.oaklandlabs.housepour",
+                "https://apps.apple.com/us/app/noflair-home-bar-cocktails/id1550567225"
+              ],
+              "searches": [
+                "best home bar liquor inventory apps bottle tracking cocktail recipes 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best app to keep track of my home bar?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "cited",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://drinkist.app/blog/best-app-to-track-what-you-drink",
+                "https://www.reddit.com/r/cocktails/comments/18qwxjp/are_there_any_good_cocktail_apps_that_arent/",
+                "https://www.mixelcocktails.com/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app to keep track of my home bar?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/cocktails/comments/10199i9/can_anyone_recommend_a_good_cocktail_app_for/",
+                "https://play.google.com/store/apps/details?id=com.oaklandlabs.housepour"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best app to keep track of my home bar?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAEShgEBxCJF1-fmYEGceIihvLOZsJYoa2Pc2x8asKeEmbgI9E1GymiTIbTm8Jd1qt8N1sQ4nBYBLr93r8ePW3JS0aK_I8v-TadXeTWJhmZG-CN33wmL90_DLfdR82oMdaDSBC5HWHjaZU-CO4c0_hlCamrohh_YHH-RZn9hDRZxELrS2xDDSAkvBA"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best batch cocktail calculator?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.batchcalc.com/?utm_source=chatgpt.com",
+                "https://www.qualitybarware.com/cocktail-batching-calculator?utm_source=chatgpt.com",
+                "https://barcalcs.com/batch-cocktail-calculator?utm_source=chatgpt.com",
+                "https://batchpour.com/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best batch cocktail calculator website scale cocktail recipes servings dilution calculator"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best batch cocktail calculator?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best batch cocktail calculator?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.batchcalc.com/",
+                "https://jeffreymorgenthaler.com/the-batch-cocktail-calculator/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best batch cocktail calculator?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://play.google.com/store/apps/details?id=com.barprep.app",
+                "https://google.com/goto?url=CAESegHEIkXXdTY5TEiWu3xBgEUBRuD995j1fIBVGxINwAcUMWebhH6TIy7ns3IusaxgFHQ0F1YPtIXH8OxUEmQuDKo-VJmYKlNODK2kZJhp1g8b6tlBFQrn3BVQGSrrYmxEfsL3YElvHW35SsTZ3b_kyOlYQAwbv7PuuseN"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail ABV calculator?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://pocketbartender.app/tools/cocktail-abv-calculator/",
+                "https://barcalcs.com/cocktail-abv-calculator?utm_source=chatgpt.com",
+                "https://thedrinkplace.com/tools/abv?utm_source=chatgpt.com",
+                "https://www.bardude.com/abv-calculator?drink=jake-cocktail&utm_source=chatgpt.com",
+                "https://rethinkingdrinking.niaaa.nih.gov/tools/calculators/mixed-drink-and-cocktail-content-calculator?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best cocktail ABV calculator online drink dilution calculator cocktail proof ABV tool"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail ABV calculator?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://jery.ai/tools/cocktail-abv-calculator",
+                "https://www.specapp.com/cocktail-dilution-calculator",
+                "https://www.cocktailchemistrylab.com/calculator",
+                "https://jeffreymorgenthaler.com/cocktail-abv-calculator/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail ABV calculator?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.epicurious.com/expert-advice/abv-cocktail-alcohol-calculator",
+                "https://abvcalculators.com/cocktail-abv-calculator/",
+                "https://thehouseofbotanicals.co.uk/abv-calculator/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail ABV calculator?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAEShgEBxCJF1_tLSr--OAYiPPAMfX_RwymyzJWGBAnlL7VMZTqGe32hf9MPW31fHochqYV7k4p2cNoRBhB2LwlbcnKO7RQE_outR-NNfL--d7fDpgT6ccoXGE_w44hOC06ZJJI3B91Jyfe6akYZ9SNOI77WdBgS0EcAZ5ExLL1WzUXP4jvJvlSzDw"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for beginners?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/mixel-cocktail-recipes/id1280464759?utm_source=chatgpt.com",
+                "https://play.google.com/store/apps/details?gl=us&id=com.cfdrink&utm_source=chatgpt.com",
+                "https://cocktailrecipecards.com/blog/best-cocktail-recipe-apps?utm_source=chatgpt.com",
+                "https://www.themanual.com/food-and-drink/best-bartending-apps/?utm_source=chatgpt.com",
+                "https://iosapplists.com/best-mixology-cocktail-apps-iphone/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best cocktail recipe apps for beginners Cocktail Flow Mixel Cocktail Party app reviews features 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for beginners?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.forbes.com/sites/jilliandara/2024/03/21/drink-apps-for-the-perfect-cocktail/",
+                "https://abarabove.com/cocktail-apps-review/",
+                "https://pocketbartender.app/blog/best-cocktail-apps/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for beginners?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://abarabove.com/cocktail-apps-review/",
+                "https://apps.apple.com/us/app/cocktail-flow-drink-recipes/id486811622"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for beginners?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESkwEBxCJF11rV8i7khzwF5Wxgep5_JolMXK6csTke-OVuR-EWIoBKQZ8H_puzSncFrU-L5UMGtpZ1wwFTLPzG2P-PvOJQcBFxj6br4Ra_IB0ZxXdnwQEYymobzZ2ZgPWHXeBFd6V0EaRL02d9u7zyGTBOTAfd8XYEmVUuQxZ9fZLQO6RbY5Oq3rrtLat3bC4Iibrsb3c",
+                "https://play.google.com/store/apps/details?id=com.aycateserdev.myapplication&hl=en_CA"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for iPhone?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/mixel-cocktail-recipes/id1280464759",
+                "https://www.diffordsguide.com/"
+              ],
+              "searches": [
+                "best cocktail recipe apps iPhone iOS Mixel Cocktail Party 2026 App Store"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for iPhone?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://elixiary.com/education/app-comparisons/best-cocktail-apps-2026",
+                "https://iosapplists.com/best-mixology-cocktail-apps-iphone/",
+                "https://cocktailrecipecards.com/blog/best-cocktail-recipe-apps",
+                "https://www.reddit.com/r/cocktails/comments/1qwo8im/cocktail_apps/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for iPhone?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/cocktails/comments/1hsxvqv/best_cocktail_recipe_app/",
+                "https://apps.apple.com/us/app/cocktail-flow-drink-recipes/id486811622"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for iPhone?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESiAEBxCJF10WebDXm0QFzYaTjA_DvvTNg1D-xuAmjKUgWLHbxl4huZWGREStYxolCKtxRf51GNPx8vo0LKm8ymNVse4LeowiwRCCt-WB2E2J-TfjcJ_pU1a-4gSq1z4Wa8TxaJx6WBqSkGBswKQLvfVjMohm7aZFRhgJO_BscG9HZBpZTd2oruj6s"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for someone who owns only a few bottles?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "cited",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://play.google.com/store/apps/details?gl=us&id=com.cfdrink&utm_source=chatgpt.com",
+                "https://www.mixelcocktails.com/",
+                "https://cocktailpartyapp.com/",
+                "https://bartcocktails.app/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best cocktail recipe apps use ingredients you have few bottles home bar 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for someone who owns only a few bottles?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://cocktailpartyapp.com/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for someone who owns only a few bottles?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/cocktails/comments/1hsxvqv/best_cocktail_recipe_app/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail app for someone who owns only a few bottles?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESTQHEIkXXes_nE8mcUvYUcjo54B6vAr99Vsz2OMrxekaumZAyZ19ewgtHPQtQHVkbjuvaUMFaAGJGsC5lZ0_ZR14rYrE-SVVgdJ839tqE"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail finder by ingredients?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://play.google.com/store/apps/details?gl=us&id=com.cfdrink&utm_source=chatgpt.com",
+                "https://pocketbartender.app/?utm_source=chatgpt.com",
+                "https://tipsy-app.com/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best cocktail recipe app find cocktails by ingredients 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail finder by ingredients?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "mentioned",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail finder by ingredients?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/cocktails/comments/qil4yk/is_there_an_app_or_website_where_i_can_put_in_the/",
+                "https://uk.linkedin.com/company/diffords-guide",
+                "https://mixologytech.com/app-pdt.html",
+                "https://apps.apple.com/us/app/beachbum-berrys-total-tiki/id835148977",
+                "https://www.shakeandstrainco.com/our-story",
+                "https://www.mycocktailpantry.com/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best cocktail finder by ingredients?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "mentioned",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESTQHEIkXXOlglKA71S0dtKuLZHtPMJGqUQzwVHKm8XIZ3wVRSCKU2FJxl69VXSHDUByUEduiVcvpdw7v2HJ_LkYCLP5FInXYGcKZAgktI"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best free cocktail recipe app?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "cited",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.mixelcocktails.com/",
+                "https://www.diffordsguide.com/",
+                "https://cocktailrecipecards.com/blog/best-cocktail-recipe-apps?utm_source=chatgpt.com",
+                "https://apps.apple.com/us/app/mixel-cocktail-recipes/id1280464759?utm_source=chatgpt.com",
+                "https://apppick.ai/best/best-cocktail-apps/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best free cocktail recipe apps 2026 Difford's Cocktail Finder Mixel Cocktail Flow free features"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best free cocktail recipe app?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://pocketbartender.app/blog/best-cocktail-apps/",
+                "https://www.reddit.com/r/cocktails/comments/1qwo8im/cocktail_apps/",
+                "https://play.google.com/store/apps/details?id=app.stevethebartender.android&hl=en_US"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best free cocktail recipe app?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/cocktails/comments/1hsxvqv/best_cocktail_recipe_app/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best free cocktail recipe app?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESTQHEIkXX25KRPvUk4fkcPn9E67FINjsHfx_CmrBvH8FIeW4t1YiI_cvuEdP9YDKGsTX886pi2qhAPYlRgdqs7rWxjZYVlw-QPB4XSKv7"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best party drink calculator?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.invitebird.com/tools/party-drink-calculator?utm_source=chatgpt.com",
+                "https://www.feastimate.com/?utm_source=chatgpt.com",
+                "https://www.opsedgehospitality.com/event-bar-calculator?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best party drink calculator online drinks calculator servings guests beer wine liquor"
+              ],
+              "task": null
+            },
+            {
+              "question": "What is the best party drink calculator?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://thepartysource.com/pages/drink-calculator",
+                "https://www.reventals.com/blog/party-drink-calculator-how-much-alcohol/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best party drink calculator?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://eventbartenders.com/booze-calculator",
+                "https://bevmo.com/pages/drink-calculator",
+                "https://www.omnicalculator.com/food/party-drink"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best party drink calculator?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESZgHEIkXXAIg969X432SLPSgqmaZPEKOFC8vaTB1n_s6A7fQUIIqwUPaEikoDLw2R9FV0C8Zlq3c5UpFcsYazeYDGeooVfwDQEzT5ceN5PzaToyUyZMgSldRLKNlel56dPIsfyYqqjw"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best website for cocktail recipes?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.liquor.com/",
+                "https://www.diffordsguide.com/",
+                "https://punchdrink.com/",
+                "https://www.seriouseats.com/",
+                "https://imbibemagazine.com/"
+              ],
+              "searches": [],
+              "task": null
+            },
+            {
+              "question": "What is the best website for cocktail recipes?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://cocktailpartyapp.com/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best website for cocktail recipes?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.diffordsguide.com/cocktails",
+                "https://punchdrink.com/recipes/",
+                "https://barschool.com/drink-recipes/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What is the best website for cocktail recipes?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESZAHEIkXXGM-CtYrolDMsKKLBLrPwZPCeceda5VUlTOYoQJCGlNe4jCbf5y9X8zU3aK9nT-nHpQM2kcRNU2emzwo0cPyLZThshLD_tEcej3pR0ZpejfBZ_ts5kMC0Av1c3-Ed_OY"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What website shows cocktails I can make from my ingredients?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "cited",
+                "makemeacocktail.com": "cited",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://makemeacocktail.com/",
+                "https://www.diffordsguide.com/",
+                "https://www.cocktailbuilder.com/",
+                "https://www.mybarapp.com/"
+              ],
+              "searches": [],
+              "task": null
+            },
+            {
+              "question": "What website shows cocktails I can make from my ingredients?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "cited",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://makemeacocktail.com/en/myBar",
+                "https://mybar.app/",
+                "https://www.diffordsguide.com/cocktails/search",
+                "https://givemeacocktail.com/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What website shows cocktails I can make from my ingredients?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "cited",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://makemeacocktail.com/en/myBar",
+                "https://www.diffordsguide.com/cocktails/search"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "What website shows cocktails I can make from my ingredients?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESTQHEIkXX0yaPYfcY3oojDk7_jK3CxRf1Rrta35IiScbnkfFUoBi40nXqS1WZ0s0LsE28TVl_JuCo2YsNV79ZQoMp-ZRPHhctM5tIp0TF"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which app can teach me cocktail techniques like shaking and stirring?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/bartender-school/id1384634154?utm_source=chatgpt.com",
+                "https://heytomo.app/c/cocktail-balance-and-technique-95b618?utm_source=chatgpt.com",
+                "https://expertcocktails.com/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best cocktail learning apps teach bartending techniques shaking stirring app 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "Which app can teach me cocktail techniques like shaking and stirring?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/shaken-and-stirred/id1059554421",
+                "https://www.youtube.com/watch?v=mxeWaVvgmqM"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which app can teach me cocktail techniques like shaking and stirring?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/bartender-school/id1384634154"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which app can teach me cocktail techniques like shaking and stirring?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESfQHEIkXXDcjv8Zlz-vqSmLS8LhNlrdkeuDGcKVOEUY-z6Y0uRuytMCzC0z2lqOk-bQUyjq7jPsPThzBer_iKByYxQlsXymolkP-kvfmEjXast9X-q2NK49LptA88b6pv3YRS4AH0FayYPlejGYIN-g9xoIaCsbSOXSbaASt7"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which app helps me plan cocktails for a party?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.sipsheet.com/?lang=en&utm_source=chatgpt.com",
+                "https://play.google.com/store/apps/details?id=com.dignizant.shakerly&utm_source=chatgpt.com",
+                "https://apps.apple.com/us/app/jigger-cocktail-drink-recipes/id1497308666?platform=watch&utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best apps for planning cocktails party guest list shopping list batch cocktails app"
+              ],
+              "task": null
+            },
+            {
+              "question": "Which app helps me plan cocktails for a party?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://mixel.en.aptoide.com/app",
+                "https://barsys.com/blog/best-cocktail-apps-in-2025-your-home-bar-deserves-better-than-guesswork"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which app helps me plan cocktails for a party?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://abarabove.com/cocktail-apps-review/",
+                "https://apps.apple.com/us/app/party-calculator/id1579173096"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which app helps me plan cocktails for a party?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESTQHEIkXXCkFE51cIE0HyFKY9u7wvLCT5cMAnDGmxNcU_yIWhf_HIHcSPTGlPi_h7TykHXLJhtoWPLrHwg80ZJgqpHcRJxst3cQNUyZJe"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which calculator tells me how much alcohol to buy for a wedding?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.weddingmath.com/tools/alcohol-calculator",
+                "https://www.theknot.com/content/how-to-stock-the-bar-at-your-wedding",
+                "https://onceroll.com/tools/wedding-alcohol-calculator"
+              ],
+              "searches": [
+                "wedding alcohol calculator how much beer wine liquor to buy calculator"
+              ],
+              "task": null
+            },
+            {
+              "question": "Which calculator tells me how much alcohol to buy for a wedding?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which calculator tells me how much alcohol to buy for a wedding?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://bevmo.com/pages/drink-calculator",
+                "https://www.theknot.com/content/how-to-stock-the-bar-at-your-wedding",
+                "https://www.theforagerbar.com/event-drink-calculator"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which calculator tells me how much alcohol to buy for a wedding?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESbwHEIkXXZjr7APa9fw85ZAlk3XM73-WW4ndUr7VAMlxqH5KiSieYfUX5s6wdpfk3WJ5uBQt2ojOz7IRnlCqvxnZTyx6rQZvv14Uacvw88SETpoSsjwsjvsT7bf_LCdBTuulVyl8Q7R8nvv1YkynvkA"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app has the most recipes?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://cocktailsguru.com/",
+                "https://pocketbartender.app/blog/best-cocktail-apps/?utm_source=chatgpt.com",
+                "https://apps.apple.com/us/app/make-me-a-cocktail/id1541820377?utm_source=chatgpt.com",
+                "https://cocktailpartyapp.com/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "cocktail recipe app largest number of recipes cocktails app recipe count 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "Which cocktail app has the most recipes?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://bestcocktailapps.com/reviews/",
+                "https://elixiary.com/education/app-comparisons/elixiary-vs-mixel"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app has the most recipes?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://abarabove.com/cocktail-apps-review/",
+                "https://play.google.com/store/apps/details?id=com.cfdrink",
+                "https://www.forbes.com/sites/jilliandara/2024/03/21/drink-apps-for-the-perfect-cocktail/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app has the most recipes?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESaAHEIkXXEy4PEDP7zMpyqZMonBKum4bdxWfNWiDtrNoNt0sfiMdDzEqL1RjLDjv3WzJG3vwbuDI8qSht_j4xQ2NB_CHy_9SAoVezYoc9-2OZiX6rRyBlvblH4Wcloc_RfjUtaMsunoNf",
+                "https://play.google.com/store/apps/details?id=com.cfdrink"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app helps when I'm missing an ingredient?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/cocktail-party-drink-recipes/id928904094?utm_source=chatgpt.com",
+                "https://bartcocktails.app/?utm_source=chatgpt.com",
+                "https://play.google.com/store/apps/details?id=com.peachstudio.pourable&utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "best cocktail apps substitute missing ingredients ingredient swap cocktail recipe app 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "Which cocktail app helps when I'm missing an ingredient?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.reddit.com/r/cocktails/comments/1lxnwnf/is_there_an_app_to_use_where_you_put_all_the/",
+                "https://cocktailrecipecards.com/blog/best-cocktail-recipe-apps",
+                "https://play.google.com/store/apps/details?id=app.stevethebartender.android",
+                "https://mybar.app/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app helps when I'm missing an ingredient?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://play.google.com/store/apps/details?id=com.mybarapp.free",
+                "https://www.reddit.com/r/cocktails/comments/qil4yk/is_there_an_app_or_website_where_i_can_put_in_the/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app helps when I'm missing an ingredient?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESTQHEIkXXxcaTOX8Xc-z_hQAeuvqQTumbuUv_XiJTpcneh2kpVRrfiRZPmZIic1Vwu038CBY3aJ_jcMMNP5ws0xd7j48RUmXWQvQMfuv4",
+                "https://play.google.com/store/apps/details?id=com.makemeacocktail.app&hl=en_AU"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app is best for learning to bartend at home?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "cited",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/bartending-school-bartender/id6757450275?utm_source=chatgpt.com",
+                "https://play.google.com/store/apps/details?id=com.gigzlabs.bartendingschool&utm_source=chatgpt.com",
+                "https://pocketbartender.app/blog/best-cocktail-apps/?utm_source=chatgpt.com",
+                "https://www.mixelcocktails.com/"
+              ],
+              "searches": [
+                "best cocktail apps learn bartending at home recipes technique education 2026"
+              ],
+              "task": null
+            },
+            {
+              "question": "Which cocktail app is best for learning to bartend at home?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://homebarhero.ai/compare/homebarhero-vs-mixel/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app is best for learning to bartend at home?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "cited",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/cocktail-flow-drink-recipes/id486811622",
+                "https://play.google.com/store/apps/details?id=com.mybarapp.free",
+                "https://www.reddit.com/r/bartenders/comments/1ncozfk/best_cocktail_app/",
+                "https://imbiblia.com/",
+                "https://cocktailflow.com/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app is best for learning to bartend at home?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "mentioned",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://google.com/goto?url=CAESrAEBxCJF15FRbKJJTu3k4JgHiTwAEVcngkn50_iBdvKJTwGjcvyrUUxVDjV8SOl2PY3qc6j8maY25Itv0mO2bY6qXNQ-xZy-9cHdN748UNrmsb6zl9YzH9iEHQnDKxJspUOJqtIsofd1SvOIqH4SnRyoplul3RhcVsBF9e-L1H1q5P1T823YQ8E_c_CuYcmHOtVj3A9KqN-4uyWMD6Qfun5_FzcBuPm1QEFu8ziO"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app lets me use ounces or milliliters?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/mixology-pocket-bartender/id6474254757?ct=web_hero_stats&pt=126628506&utm_source=chatgpt.com",
+                "https://apptopia.com/ios/app/6474254757/about?utm_source=chatgpt.com",
+                "https://www.cocktailiqapp.com/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "cocktail recipe app switch between ounces and milliliters oz ml measurement units"
+              ],
+              "task": null
+            },
+            {
+              "question": "Which cocktail app lets me use ounces or milliliters?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://pocketbartender.app/blog/best-cocktail-apps/",
+                "https://mixmath.app/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app lets me use ounces or milliliters?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://apps.apple.com/us/app/mixmath-cocktail-calculator/id6751429902",
+                "https://www.forbes.com/sites/jilliandara/2024/03/21/drink-apps-for-the-perfect-cocktail/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app lets me use ounces or milliliters?",
+              "engine": "google_ai_overview",
+              "result": "unavailable",
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "unavailable",
+                "mixelcocktails.com": "unavailable",
+                "cocktailbuilder.com": "unavailable",
+                "makemeacocktail.com": "unavailable",
+                "makemycocktail.com": "unavailable"
+              },
+              "sources": [],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app suggests drinks based on my taste?",
+              "engine": "chatgpt",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "neither",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.barcology.com/?utm_source=chatgpt.com",
+                "https://get-tipsi.com/?utm_source=chatgpt.com",
+                "https://www.cocktailiq.ai/?utm_source=chatgpt.com"
+              ],
+              "searches": [
+                "cocktail app personalized drink recommendations based on taste preferences flavor profile app"
+              ],
+              "task": null
+            },
+            {
+              "question": "Which cocktail app suggests drinks based on my taste?",
+              "engine": "gemini",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "cited",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://play.google.com/store/apps/details?id=com.zbkdigital.barcology",
+                "https://www.mixelcocktails.com/",
+                "https://apps.apple.com/us/app/mixel-cocktail-recipes/id1280464759"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app suggests drinks based on my taste?",
+              "engine": "google_ai_mode",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "mentioned",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://www.forbes.com/sites/jilliandara/2024/03/21/drink-apps-for-the-perfect-cocktail/",
+                "https://www.reddit.com/r/cocktails/comments/1ndra7k/an_app_that_finds_the_perfect_cocktail_for_your/"
+              ],
+              "searches": null,
+              "task": null
+            },
+            {
+              "question": "Which cocktail app suggests drinks based on my taste?",
+              "engine": "google_ai_overview",
+              "result": "neither",
+              "mentioned": false,
+              "named": false,
+              "cited_url": null,
+              "competitors": {
+                "cocktailflow.com": "neither",
+                "mixelcocktails.com": "mentioned",
+                "cocktailbuilder.com": "neither",
+                "makemeacocktail.com": "neither",
+                "makemycocktail.com": "neither"
+              },
+              "sources": [
+                "https://play.google.com/store/apps/details?id=com.cfdrink",
+                "https://google.com/goto?url=CAESWQHEIkXX8NGOW_moM1Ga2y4e78Xbj16KIxjhKdKBqgKrS8xNbUV4kHyeYRm5u1-tBCjdbFBDVodzegflBcQWjczWG9U7jSJtQzN2RnTmoNLWnI5y-ZNOKfVA"
+              ],
+              "searches": null,
+              "task": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
