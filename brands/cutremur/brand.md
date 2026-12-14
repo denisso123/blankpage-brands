@@ -1,0 +1,57 @@
+---
+# Cutremur România: how the system runs it. Draft for denis, 14 Dec 2026.
+
+key: cutremur
+name: Cutremur România
+domain: cutremurromania.ro
+country: ROU                  # Romania; AI checks ask from Romania, in Romanian
+mode: dry-run                 # new brands start in dry run
+paused: false
+
+runs:
+  loop: false                 # thinker dry runs by hand first
+  ai-weekly: false            # paid; Romanian AI questions need denis's yes first
+  ai-monthly: false           # paid
+
+sources:
+  search_console: sc-domain:cutremurromania.ro
+  bing: https://cutremurromania.ro/
+  google_analytics: none      # the site uses PostHog only
+  posthog:
+    host: https://eu.posthog.com
+    project: 286971
+    conversions: [alert_subscribed, affiliate_click]
+
+secrets:
+  google: SEO_GOOGLE_SERVICE_ACCOUNT_JSON
+  bing: SEO_BING_API_KEY
+  posthog: POSTHOG_API_KEY            # one key for all our PostHog projects
+  ahrefs: AHREFS_API_KEY
+  site_code: CUTREMUR_SITE_DEPLOY_KEY # read-only deploy key on denisso123/cutremur-romania
+
+routes:
+  default: code               # every page ships by pull request
+  code:
+    repo: denisso123/cutremur-romania
+
+tracker:
+  kind: none                  # code route only, so no tickets
+
+limits:
+  jobs_per_run: 5
+  research_usd_per_run: 1     # DataForSEO
+  ahrefs_units_per_run: 50000 # same cap as Garçon
+  crawl_max_pages: 10000      # the sitemaps list about 5,400 pages
+  index_per_day: 2000         # about 3 days to check every page
+---
+
+# Cutremur România
+
+Romanian-only site that shows earthquakes in Romania in real time, from
+EMSC and INFP data: live map, about 5,000 quake pages since 2000, 42
+county pages, a yearly and monthly archive, the great historic quakes,
+guides, the Bucharest seismic-risk building map and free browser alerts.
+Next.js on Cloudflare Workers. A BlankPage project, run by denis and Rares.
+
+Earthquake days bring most of the traffic: one felt quake can outweigh a
+normal month. Read every rise or fall against the quake calendar first.
