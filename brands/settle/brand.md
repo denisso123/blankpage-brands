@@ -26,7 +26,7 @@ sources:
 secrets:
   google: SEO_GOOGLE_SERVICE_ACCOUNT_JSON
   bing: SEO_BING_API_KEY
-  posthog: POSTHOG_SETTLE_API_KEY  # Settle's PostHog is in another org, so its own key
+  posthog: POSTHOG_API_KEY     # the same personal key reads Settle's project (denis, 14 Dec)
   ahrefs: AHREFS_API_KEY
   site_code: SETTLE_SITE_DEPLOY_KEY   # read-only deploy key on denisso123/settle-web
 
