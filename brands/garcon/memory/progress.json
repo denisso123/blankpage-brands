@@ -2,7 +2,466 @@
   "version": 1,
   "sites": {
     "sc-domain:fixmeadrinkapp.com": {
-      "points": [],
+      "points": [
+        {
+          "week": "2026-12-07",
+          "saved_at": "2026-12-14T07:42:33.919Z",
+          "end_date": "2026-12-09",
+          "definition": {
+            "brand_regex": "(?i)(Garcon|Garçon|fixmeadrinkapp)",
+            "category_regex": "(?i)(cocktail|mocktail|mixed drink|bartend|home bar)",
+            "pages": [
+              {
+                "path": "/",
+                "prefix": false
+              }
+            ],
+            "searches": [
+              "cocktail app",
+              "cocktail recipe app",
+              "what cocktails can i make with what i have",
+              "cocktails by ingredients",
+              "cocktail finder",
+              "ai bartender",
+              "home bar app",
+              "mocktail app",
+              "batch cocktail calculator",
+              "party drink calculator",
+              "cocktail abv calculator",
+              "wedding alcohol calculator"
+            ],
+            "questions": [
+              "What is the best cocktail app for iPhone?",
+              "Is there an app that tells me what cocktails I can make with what I have at home?",
+              "What is the best app for making cocktails at home?",
+              "What is the best cocktail app for beginners?",
+              "Is there a good AI bartender app?",
+              "Which cocktail app suggests drinks based on my taste?",
+              "What is the best free cocktail recipe app?",
+              "Is a paid cocktail app worth it?",
+              "Which cocktail app has the most recipes?",
+              "What is the best app to keep track of my home bar?",
+              "Which cocktail app helps when I'm missing an ingredient?",
+              "What is the best app for mocktail recipes?",
+              "What is a good app for low-alcohol cocktail ideas?",
+              "Which app can teach me cocktail techniques like shaking and stirring?",
+              "What is the best website for cocktail recipes?",
+              "What website shows cocktails I can make from my ingredients?",
+              "What is the best cocktail finder by ingredients?",
+              "Is there a Chrome extension that finds cocktails from the bottles I own?",
+              "What is a good alternative to Cocktail Flow?",
+              "What is a good alternative to Mixel?",
+              "What is the best batch cocktail calculator?",
+              "What is the best party drink calculator?",
+              "Which calculator tells me how much alcohol to buy for a wedding?",
+              "What is the best cocktail ABV calculator?",
+              "Which app helps me plan cocktails for a party?",
+              "What is the best app for a cocktail menu at home?",
+              "Which cocktail app lets me use ounces or milliliters?",
+              "What is the best cocktail app for someone who owns only a few bottles?",
+              "Which cocktail app is best for learning to bartend at home?",
+              "What app recommends a cocktail to go with dinner?"
+            ],
+            "competitors": [
+              {
+                "domain": "cocktailflow.com",
+                "brand": [
+                  "Cocktail Flow"
+                ]
+              },
+              {
+                "domain": "mixelcocktails.com",
+                "brand": [
+                  "Mixel"
+                ]
+              },
+              {
+                "domain": "cocktailbuilder.com",
+                "brand": [
+                  "Cocktail Builder"
+                ]
+              },
+              {
+                "domain": "makemeacocktail.com",
+                "brand": [
+                  "Make Me a Cocktail"
+                ]
+              },
+              {
+                "domain": "makemycocktail.com",
+                "brand": [
+                  "Make My Cocktail"
+                ]
+              }
+            ],
+            "conversions": {}
+          },
+          "snapshot": {
+            "periods": [
+              {
+                "days": 28,
+                "startDate": "2026-11-12",
+                "endDate": "2026-12-09",
+                "totals": {
+                  "all": {
+                    "clicks": 5,
+                    "impressions": 892,
+                    "ctr": 0.56,
+                    "position": 48.03
+                  },
+                  "brand": {
+                    "clicks": 0,
+                    "impressions": 0,
+                    "ctr": 0,
+                    "position": null
+                  },
+                  "non_brand": {
+                    "clicks": 0,
+                    "impressions": 447,
+                    "ctr": 0,
+                    "position": 69.62
+                  },
+                  "category": {
+                    "clicks": 0,
+                    "impressions": 108,
+                    "ctr": 0,
+                    "position": 69.73
+                  }
+                }
+              },
+              {
+                "days": 90,
+                "startDate": "2026-09-11",
+                "endDate": "2026-12-09",
+                "totals": {
+                  "all": {
+                    "clicks": 67,
+                    "impressions": 13898,
+                    "ctr": 0.48,
+                    "position": 27.13
+                  },
+                  "brand": {
+                    "clicks": 0,
+                    "impressions": 0,
+                    "ctr": 0,
+                    "position": null
+                  },
+                  "non_brand": {
+                    "clicks": 16,
+                    "impressions": 7091,
+                    "ctr": 0.23,
+                    "position": 42.07
+                  },
+                  "category": {
+                    "clicks": 10,
+                    "impressions": 1986,
+                    "ctr": 0.5,
+                    "position": 42.55
+                  }
+                }
+              }
+            ],
+            "weeks": [
+              {
+                "week": "2026-09-07",
+                "all": {
+                  "clicks": 2,
+                  "impressions": 427
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 84
+                }
+              },
+              {
+                "week": "2026-09-14",
+                "all": {
+                  "clicks": 5,
+                  "impressions": 330
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 54
+                }
+              },
+              {
+                "week": "2026-09-21",
+                "all": {
+                  "clicks": 10,
+                  "impressions": 2265
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 1,
+                  "impressions": 326
+                }
+              },
+              {
+                "week": "2026-09-28",
+                "all": {
+                  "clicks": 16,
+                  "impressions": 5450
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 3,
+                  "impressions": 843
+                }
+              },
+              {
+                "week": "2026-10-05",
+                "all": {
+                  "clicks": 12,
+                  "impressions": 2312
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 2,
+                  "impressions": 324
+                }
+              },
+              {
+                "week": "2026-10-12",
+                "all": {
+                  "clicks": 14,
+                  "impressions": 2115
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 3,
+                  "impressions": 229
+                }
+              },
+              {
+                "week": "2026-10-19",
+                "all": {
+                  "clicks": 1,
+                  "impressions": 117
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 9
+                }
+              },
+              {
+                "week": "2026-10-26",
+                "all": {
+                  "clicks": 0,
+                  "impressions": 87
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 19
+                }
+              },
+              {
+                "week": "2026-11-02",
+                "all": {
+                  "clicks": 3,
+                  "impressions": 121
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 1,
+                  "impressions": 36
+                }
+              },
+              {
+                "week": "2026-11-09",
+                "all": {
+                  "clicks": 1,
+                  "impressions": 121
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 22
+                }
+              },
+              {
+                "week": "2026-11-16",
+                "all": {
+                  "clicks": 2,
+                  "impressions": 169
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 27
+                }
+              },
+              {
+                "week": "2026-11-23",
+                "all": {
+                  "clicks": 1,
+                  "impressions": 194
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 27
+                }
+              },
+              {
+                "week": "2026-11-30",
+                "all": {
+                  "clicks": 1,
+                  "impressions": 326
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 30
+                }
+              }
+            ],
+            "pages_host": "fixmeadrinkapp.com",
+            "pages": [
+              {
+                "page": "/",
+                "url": "https://fixmeadrinkapp.com/",
+                "urls": 1,
+                "index": "Submitted and indexed",
+                "clicks": 0,
+                "impressions": 43,
+                "ctr": 0,
+                "position": 25.07
+              }
+            ],
+            "pages_capped": false,
+            "searches": [
+              {
+                "query": "cocktail app",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "cocktail recipe app",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "what cocktails can i make with what i have",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "cocktails by ingredients",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "cocktail finder",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "ai bartender",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "home bar app",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "mocktail app",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "batch cocktail calculator",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "party drink calculator",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "cocktail abv calculator",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "wedding alcohol calculator",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              }
+            ],
+            "conversions": []
+          }
+        }
+      ],
       "runs": [
         {
           "id": "ai_answers-2026-12-14T07:12:57.740Z",
