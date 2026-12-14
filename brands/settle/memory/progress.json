@@ -1,0 +1,498 @@
+{
+  "version": 1,
+  "sites": {
+    "sc-domain:settleyourgut.com": {
+      "points": [
+        {
+          "week": "2026-12-07",
+          "saved_at": "2026-12-14T16:45:17.020Z",
+          "end_date": "2026-12-10",
+          "definition": {
+            "brand_regex": "(?i)(Settle|settleyourgut|settle your gut)",
+            "category_regex": "(?i)(fiber|fibre|ibs|bloat|gut|bowel|stool|poop|probiotic|symptom (tracker|diary)|food diary)",
+            "pages": [
+              {
+                "path": "/",
+                "prefix": false
+              },
+              {
+                "path": "/get-settle",
+                "prefix": true
+              }
+            ],
+            "searches": [
+              "ibs tracker",
+              "gut health tracker",
+              "food and symptom diary",
+              "bloating tracker",
+              "poop tracker",
+              "bristol stool chart",
+              "soluble fiber foods",
+              "insoluble fiber foods",
+              "high fiber foods",
+              "how much fiber per day",
+              "fiber calculator",
+              "soluble vs insoluble fiber"
+            ],
+            "questions": [
+              "What is the best IBS tracker app for iPhone?",
+              "Which app helps me find out which foods trigger my bloating?",
+              "What is a good food and symptom diary app?",
+              "Is there a private symptom tracker app that keeps my data on my phone?",
+              "Which gut health app does not need an account?",
+              "What is the best poop tracker app?",
+              "Is there an app to log bowel movements on the Bristol stool scale?",
+              "What app can I use to track IBS symptoms for my doctor?",
+              "What is a good alternative to Cara Care?",
+              "What is a good alternative to mySymptoms?",
+              "What is a good alternative to Bowelle?",
+              "Which IBS app is worth paying for?",
+              "What is the best free app to track bloating?",
+              "How do I find out which foods upset my stomach?",
+              "How long after eating can food cause IBS symptoms?",
+              "Should I keep a food diary for IBS?",
+              "What foods are high in soluble fiber?",
+              "What foods are high in insoluble fiber?",
+              "What is the difference between soluble and insoluble fiber?",
+              "How much fiber should I eat a day?",
+              "How much fiber is in an apple?",
+              "How much fiber is in a banana?",
+              "Which fruits have the most fiber?",
+              "Which beans have the most fiber?",
+              "Where can I find reliable fiber numbers for foods?",
+              "How do I read a probiotic label?",
+              "What is the difference between a probiotic strain and a species?",
+              "Which website lists fiber per 100 grams for common foods?"
+            ],
+            "competitors": [
+              {
+                "domain": "balloonguthealth.com",
+                "brand": [
+                  "Balloon"
+                ]
+              },
+              {
+                "domain": "mysymptoms.net",
+                "brand": [
+                  "mySymptoms"
+                ]
+              },
+              {
+                "domain": "bowelle.com",
+                "brand": [
+                  "Bowelle"
+                ]
+              },
+              {
+                "domain": "cara.care",
+                "brand": [
+                  "Cara Care"
+                ]
+              },
+              {
+                "domain": "bearable.app",
+                "brand": [
+                  "Bearable"
+                ]
+              },
+              {
+                "domain": "plopdiary.com",
+                "brand": [
+                  "Plop"
+                ]
+              },
+              {
+                "domain": "spoonfulapp.com",
+                "brand": [
+                  "Spoonful"
+                ]
+              },
+              {
+                "domain": "myfooddata.com",
+                "brand": [
+                  "MyFoodData"
+                ]
+              }
+            ],
+            "conversions": {}
+          },
+          "snapshot": {
+            "periods": [
+              {
+                "days": 28,
+                "startDate": "2026-11-13",
+                "endDate": "2026-12-10",
+                "totals": {
+                  "all": {
+                    "clicks": 8,
+                    "impressions": 7091,
+                    "ctr": 0.11,
+                    "position": 31.76
+                  },
+                  "brand": {
+                    "clicks": 0,
+                    "impressions": 0,
+                    "ctr": 0,
+                    "position": null
+                  },
+                  "non_brand": {
+                    "clicks": 0,
+                    "impressions": 2936,
+                    "ctr": 0,
+                    "position": 58.7
+                  },
+                  "category": {
+                    "clicks": 0,
+                    "impressions": 2763,
+                    "ctr": 0,
+                    "position": 60.03
+                  }
+                }
+              },
+              {
+                "days": 90,
+                "startDate": "2026-09-12",
+                "endDate": "2026-12-10",
+                "totals": {
+                  "all": {
+                    "clicks": 11,
+                    "impressions": 7623,
+                    "ctr": 0.14,
+                    "position": 30.89
+                  },
+                  "brand": {
+                    "clicks": 0,
+                    "impressions": 6,
+                    "ctr": 0,
+                    "position": 16.33
+                  },
+                  "non_brand": {
+                    "clicks": 0,
+                    "impressions": 3074,
+                    "ctr": 0,
+                    "position": 58.17
+                  },
+                  "category": {
+                    "clicks": 0,
+                    "impressions": 2897,
+                    "ctr": 0,
+                    "position": 59.44
+                  }
+                }
+              }
+            ],
+            "weeks": [
+              {
+                "week": "2026-09-07",
+                "all": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 0
+                }
+              },
+              {
+                "week": "2026-09-14",
+                "all": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 0
+                }
+              },
+              {
+                "week": "2026-09-21",
+                "all": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 0
+                }
+              },
+              {
+                "week": "2026-09-28",
+                "all": {
+                  "clicks": 1,
+                  "impressions": 23
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 9
+                }
+              },
+              {
+                "week": "2026-10-05",
+                "all": {
+                  "clicks": 0,
+                  "impressions": 33
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 15
+                }
+              },
+              {
+                "week": "2026-10-12",
+                "all": {
+                  "clicks": 0,
+                  "impressions": 19
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 2
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 1
+                }
+              },
+              {
+                "week": "2026-10-19",
+                "all": {
+                  "clicks": 0,
+                  "impressions": 25
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 0
+                }
+              },
+              {
+                "week": "2026-10-26",
+                "all": {
+                  "clicks": 1,
+                  "impressions": 81
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 4
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 3
+                }
+              },
+              {
+                "week": "2026-11-02",
+                "all": {
+                  "clicks": 1,
+                  "impressions": 132
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 26
+                }
+              },
+              {
+                "week": "2026-11-09",
+                "all": {
+                  "clicks": 1,
+                  "impressions": 514
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 182
+                }
+              },
+              {
+                "week": "2026-11-16",
+                "all": {
+                  "clicks": 1,
+                  "impressions": 646
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 220
+                }
+              },
+              {
+                "week": "2026-11-23",
+                "all": {
+                  "clicks": 2,
+                  "impressions": 849
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 328
+                }
+              },
+              {
+                "week": "2026-11-30",
+                "all": {
+                  "clicks": 3,
+                  "impressions": 2905
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 1204
+                }
+              }
+            ],
+            "pages_host": "settleyourgut.com",
+            "pages": [
+              {
+                "page": "/",
+                "url": "https://settleyourgut.com/",
+                "urls": 1,
+                "index": "Submitted and indexed",
+                "clicks": 0,
+                "impressions": 12,
+                "ctr": 0,
+                "position": 5.08
+              },
+              {
+                "page": "/get-settle/",
+                "url": null,
+                "urls": 0,
+                "index": null,
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              }
+            ],
+            "pages_capped": false,
+            "searches": [
+              {
+                "query": "ibs tracker",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "gut health tracker",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "food and symptom diary",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "bloating tracker",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "poop tracker",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "bristol stool chart",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "soluble fiber foods",
+                "clicks": 0,
+                "impressions": 9,
+                "ctr": 0,
+                "position": 70.22
+              },
+              {
+                "query": "insoluble fiber foods",
+                "clicks": 0,
+                "impressions": 1,
+                "ctr": 0,
+                "position": 58
+              },
+              {
+                "query": "high fiber foods",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "how much fiber per day",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "fiber calculator",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              },
+              {
+                "query": "soluble vs insoluble fiber",
+                "clicks": 0,
+                "impressions": 0,
+                "ctr": 0,
+                "position": null
+              }
+            ],
+            "conversions": []
+          }
+        }
+      ],
+      "runs": []
+    }
+  }
+}

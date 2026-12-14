@@ -3,6 +3,32 @@
   "sites": {
     "sc-domain:settleyourgut.com": [
       {
+        "id": "866fa7b7",
+        "kind": "quick-wins",
+        "subject": "\"how much fiber in a bag of popcorn\" on https://settleyourgut.com/foods/popcorn/",
+        "evidence": "position 8.3, 48 impressions, 0 clicks, CTR 0% against 2% expected",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T16:45:18.180Z",
+        "last_found": "2026-12-14T16:45:18.180Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T16:45:18.180Z"
+      },
+      {
+        "id": "4d7227e1",
+        "kind": "quick-wins",
+        "subject": "\"how much fiber is in a bag of popcorn\" on https://settleyourgut.com/foods/popcorn/",
+        "evidence": "position 8.2, 37 impressions, 0 clicks, CTR 0% against 2% expected",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T16:45:18.180Z",
+        "last_found": "2026-12-14T16:45:18.180Z",
+        "seen": "found",
+        "checked_at": "2026-12-14T16:45:18.180Z"
+      },
+      {
         "id": "2dab569e",
         "kind": "weekly-audit:meta_description_duplicate",
         "subject": "https://settleyourgut.com/fiber/insoluble-foods/",
