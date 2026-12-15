@@ -37,6 +37,9 @@ routes:
 tracker:
   kind: none                  # code route only, so no tickets
 
+crawl:
+  skip: [/wide-image, /square-image]  # press image downloads on every quake page; not pages
+
 limits:
   jobs_per_run: 5
   research_usd_per_run: 1     # DataForSEO
