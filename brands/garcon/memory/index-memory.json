@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T15:48:38.566Z",
+ "updated_at": "2026-12-15T08:54:49.862Z",
  "pages": [
   {
    "url": "https://fixmeadrinkapp.com/",
@@ -289,6 +289,17 @@
    "first_problem": null
   },
   {
+   "url": "https://fixmeadrinkapp.com/ingredients/coconut-oil",
+   "label": "fix",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-15T08:54:03.692Z",
+   "status": 404,
+   "redirects_to": null,
+   "in_sitemap": false,
+   "first_problem": "2026-12-15T08:54:03.692Z"
+  },
+  {
    "url": "https://fixmeadrinkapp.com/ingredients/cream-of-coconut",
    "label": "indexed",
    "reason": "Submitted and indexed",
@@ -342,6 +353,17 @@
    "redirects_to": null,
    "in_sitemap": false,
    "first_problem": null
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/ingredients/ginseng-liqueur",
+   "label": "fix",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-15T08:54:03.892Z",
+   "status": 404,
+   "redirects_to": null,
+   "in_sitemap": false,
+   "first_problem": "2026-12-15T08:54:03.892Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/ingredients/grapes",
@@ -1262,6 +1284,17 @@
    "reason": "Submitted and indexed",
    "verdict": "PASS",
    "inspected_at": "2026-12-14T07:06:41.354Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/ambrosio-cup",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-15T08:54:04.386Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -4337,6 +4370,17 @@
    "first_problem": null
   },
   {
+   "url": "https://fixmeadrinkapp.com/recipes/carol-channing",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-15T08:54:05.260Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
    "url": "https://fixmeadrinkapp.com/recipes/carre-nouveau",
    "label": "indexed",
    "reason": "Submitted and indexed",
@@ -4456,6 +4500,17 @@
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-14T07:08:09.711Z"
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/cazador-6347fa12-4f9c-4d17-82b7-1643c5aa4f4f",
+   "label": "expected",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-15T08:54:05.446Z",
+   "status": 308,
+   "redirects_to": "https://fixmeadrinkapp.com/recipes/cazador",
+   "in_sitemap": false,
+   "first_problem": null
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/celebration",
@@ -8121,6 +8176,17 @@
    "first_problem": null
   },
   {
+   "url": "https://fixmeadrinkapp.com/recipes/flutter-566c0143-be98-455c-92fd-78f57cdc732e",
+   "label": "expected",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-15T08:54:09.537Z",
+   "status": 308,
+   "redirects_to": "https://fixmeadrinkapp.com/recipes/flutter",
+   "in_sitemap": false,
+   "first_problem": null
+  },
+  {
    "url": "https://fixmeadrinkapp.com/recipes/fly-like-a-butterfly",
    "label": "check",
    "reason": "URL is unknown to Google",
@@ -9413,6 +9479,17 @@
    "reason": "Submitted and indexed",
    "verdict": "PASS",
    "inspected_at": "2026-12-14T07:01:48.060Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/grannys-cocktail",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-15T08:54:09.706Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -12156,6 +12233,17 @@
    "redirects_to": null,
    "in_sitemap": false,
    "first_problem": "2026-12-13T14:32:24.187Z"
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/limoncello-iced-tea",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-15T08:54:10.744Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/limoncello-martini",
@@ -17597,6 +17685,17 @@
    "reason": "Submitted and indexed",
    "verdict": "PASS",
    "inspected_at": "2026-12-14T07:04:56.133Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/sakura-vesper",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-15T08:53:59.909Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,

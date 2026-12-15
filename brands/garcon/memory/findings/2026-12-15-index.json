@@ -1,0 +1,65 @@
+{
+  "check": "index",
+  "site": "sc-domain:fixmeadrinkapp.com",
+  "date": "2026-12-15",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 9,
+  "known": 5957,
+  "left_out": [
+    {
+      "what": "3957 of 5957 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 9,
+    "skipped": 1991,
+    "known": 0
+  },
+  "first": false,
+  "counts": {
+    "dropped": 0,
+    "new": 2,
+    "still_open": 0,
+    "fixed": 0
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 0,
+    "closed": 0,
+    "not_checked": 0,
+    "held_back": 0,
+    "open_jobs": 0,
+    "written": true
+  },
+  "dropped": [],
+  "new": [
+    {
+      "url": "https://fixmeadrinkapp.com/ingredients/coconut-oil",
+      "label": "fix",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-15T08:54:03.692Z",
+      "status": 404,
+      "redirects_to": null,
+      "in_sitemap": false,
+      "first_problem": "2026-12-15T08:54:03.692Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/ingredients/ginseng-liqueur",
+      "label": "fix",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-15T08:54:03.892Z",
+      "status": 404,
+      "redirects_to": null,
+      "in_sitemap": false,
+      "first_problem": "2026-12-15T08:54:03.892Z",
+      "state": "new"
+    }
+  ]
+}
