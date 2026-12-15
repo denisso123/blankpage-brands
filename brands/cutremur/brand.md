@@ -37,6 +37,11 @@ routes:
 tracker:
   kind: none                  # code route only, so no tickets
 
+language: ro                  # the copy lint runs its Romanian rules
+
+traffic:
+  pattern: spiky              # felt quakes bring most of the traffic; drop checks leave those days out
+
 crawl:
   skip: [/wide-image, /square-image]  # press image downloads on every quake page; not pages
 
