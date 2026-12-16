@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-15T08:55:12.423Z",
+ "updated_at": "2026-12-16T01:20:44.636Z",
  "pages": [
   {
    "url": "http://cutremurromania.ro/",
@@ -4623,6 +4623,17 @@
    "first_problem": null
   },
   {
+   "url": "https://cutremurromania.ro/cutremur/10-decembrie-2001-ora-09-38-buzau",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-16T01:20:01.669Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
    "url": "https://cutremurromania.ro/cutremur/10-decembrie-2021-ora-11-34-vrancea",
    "label": "indexed",
    "reason": "Submitted and indexed",
@@ -5431,6 +5442,17 @@
    "reason": "Submitted and indexed",
    "verdict": "PASS",
    "inspected_at": "2026-12-14T15:55:07.922Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://cutremurromania.ro/cutremur/11-mai-2006-ora-19-55-serbia",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-16T01:20:02.003Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -7521,6 +7543,39 @@
    "reason": "Submitted and indexed",
    "verdict": "PASS",
    "inspected_at": "2026-12-14T15:55:37.697Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://cutremurromania.ro/cutremur/15-decembrie-2026-ora-11-24-vrancea",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-16T01:20:21.581Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://cutremurromania.ro/cutremur/15-decembrie-2026-ora-12-59-vrancea",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-16T01:20:21.412Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://cutremurromania.ro/cutremur/15-decembrie-2026-ora-15-13-buzau",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-16T01:20:21.390Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -10695,6 +10750,17 @@
    "first_problem": null
   },
   {
+   "url": "https://cutremurromania.ro/cutremur/2-ianuarie-2009-ora-04-53-dambovita",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-16T01:19:56.844Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
    "url": "https://cutremurromania.ro/cutremur/2-ianuarie-2024-ora-20-44-timis",
    "label": "indexed",
    "reason": "Submitted and indexed",
@@ -12383,6 +12449,17 @@
    "reason": "Submitted and indexed",
    "verdict": "PASS",
    "inspected_at": "2026-12-14T15:52:34.286Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://cutremurromania.ro/cutremur/22-iulie-2006-ora-15-50-timis",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-16T01:20:06.791Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -17256,6 +17333,28 @@
    "reason": "Submitted and indexed",
    "verdict": "PASS",
    "inspected_at": "2026-12-14T15:53:18.458Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://cutremurromania.ro/cutremur/30-iunie-2001-ora-04-03-vrancea",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-16T01:20:11.744Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://cutremurromania.ro/cutremur/30-iunie-2012-ora-02-15-serbia",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-16T01:20:11.725Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
