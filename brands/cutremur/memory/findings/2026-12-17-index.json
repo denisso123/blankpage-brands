@@ -1,0 +1,297 @@
+{
+  "check": "index",
+  "site": "sc-domain:cutremurromania.ro",
+  "date": "2026-12-17",
+  "ran": true,
+  "complete": false,
+  "answered": 1999,
+  "asked_now": 1999,
+  "known": 5394,
+  "left_out": [
+    {
+      "what": "1 pages",
+      "reason": "URL Inspection failed"
+    },
+    {
+      "what": "3394 of 5394 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 1999,
+    "filed": 1999,
+    "skipped": 0,
+    "known": 0
+  },
+  "first": false,
+  "counts": {
+    "dropped": 0,
+    "new": 21,
+    "still_open": 0,
+    "fixed": 0
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 0,
+    "closed": 0,
+    "not_checked": 0,
+    "held_back": 0,
+    "open_jobs": 0,
+    "written": true
+  },
+  "dropped": [],
+  "new": [
+    {
+      "url": "https://cutremurromania.ro/cutremur/11-iulie-2012-ora-14-45-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:29:51.092Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:29:51.092Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/13-martie-2015-ora-06-39-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:26:53.289Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:26:53.289Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/15-noiembrie-2018-ora-19-38-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:23:04.262Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:23:04.262Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/16-februarie-2013-ora-07-31-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:29:10.714Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:29:10.714Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/17-ianuarie-2018-ora-21-01-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:23:51.800Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:23:51.800Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/18-septembrie-2015-ora-08-54-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:26:14.510Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:26:14.510Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/2-mai-2015-ora-23-29-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:26:43.377Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:26:43.377Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/23-februarie-2020-ora-00-53-prahova",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:21:43.625Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:21:43.625Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/23-septembrie-2021-ora-20-41-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:19:59.213Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:19:59.213Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/24-martie-2020-ora-11-02-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:21:37.137Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:21:37.137Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/25-mai-2018-ora-05-32-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:23:34.340Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:23:34.340Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/27-septembrie-2019-ora-22-51-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:22:08.412Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:22:08.412Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/28-februarie-2016-ora-10-41-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:25:49.801Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:25:49.801Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/29-decembrie-2015-ora-20-56-valcea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:26:01.037Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:26:01.037Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/29-martie-2014-ora-03-55-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:27:51.351Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:27:51.351Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/3-august-2017-ora-13-13-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:24:13.591Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:24:13.591Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/5-aprilie-2020-ora-13-46-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:21:36.102Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:21:36.102Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/5-ianuarie-2016-ora-18-42-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:25:59.252Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:25:59.252Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/6-iunie-2015-ora-03-52-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:26:35.569Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:26:35.569Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/8-iunie-2019-ora-03-00-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:22:27.620Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:22:27.620Z",
+      "state": "new"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/9-aprilie-2014-ora-19-29-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-17T01:27:48.663Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:27:48.663Z",
+      "state": "new"
+    }
+  ]
+}
