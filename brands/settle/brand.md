@@ -42,6 +42,13 @@ tracker:
 
 crawl:
   ignore_links: [fdc.nal.usda.gov]  # USDA FoodData Central answers robots 404 but opens fine in a browser (checked 14 Dec)
+  by_design:                  # denis, 17 Dec
+    - match: "?sort="
+      rules: [noindex, x_robots_noindex]
+      reason: sort views of the fiber lists are tool states, noindex on purpose (settle-web rules)
+    - match: /fiber/compare/
+      rules: [noindex, x_robots_noindex]
+      reason: the compare tool is kept out of Google on purpose
 
 limits:
   jobs_per_run: 5
@@ -49,6 +56,8 @@ limits:
   ahrefs_units_per_run: 50000 # same cap as Garçon (subscription: 2M)
   crawl_max_pages: 10000
   index_per_day: 2000
+  audit_usd: 10               # onboarding audit, once (denis, 17 Dec)
+  audit_ahrefs_units: 200000  # onboarding audit, once
 ---
 
 # Settle
