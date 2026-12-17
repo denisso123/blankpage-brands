@@ -66,6 +66,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. This is the buyer: adults with bloating hunting for trigger foods. A guide that explains what to log and links to the app is the closest page to the app's job. Never medical advice, per the context.
 - Verdict: do
 - Reason: denis wants to see the brief before work starts
+- Follow-up: brief waits for your verdict (briefs/food-diary-for-bloating.md)
 - Key: idea:new-page:food diary for bloating
 
 ### 6. A guide to keeping a food diary for IBS
@@ -78,6 +79,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. Very easy to rank for and the CPC shows buyers. If the results match the bloating search, build one guide and cover both.
 - Verdict: do
 - Reason: denis wants to see the brief before work starts
+- Follow-up: brief waits for your verdict (briefs/food-diary-for-ibs.md)
 - Key: idea:new-page:food diary for ibs
 
 ### 7. A fiber calculator: how much fiber you need and how much you ate
@@ -90,6 +92,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. A tool on a fiber reference site, using the food numbers the site already has. It reaches people tracking fiber, who are close to the app's buyers. Note /fiber/compare/ is noindex by design; this page must be indexable.
 - Verdict: do
 - Reason: denis wants to see the brief before work starts
+- Follow-up: brief waits for your verdict (briefs/calculator.md)
 - Key: idea:new-page:fiber calculator
 
 ### 8. How much fiber you need per day
@@ -102,6 +105,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. Largest fiber search by far and the site already holds food data to back it. Quote the public guideline (about 25 to 38 g) with the source; no medical claims. Competes with big health sites, so expect a slower climb.
 - Verdict: do
 - Reason: denis wants to see the brief before work starts
+- Follow-up: brief waits for your verdict (briefs/how-much-fiber-per-day.md)
 - Key: idea:new-page:how much fiber per day
 
 ### 9. The Bristol stool chart explained, with a way to log it
@@ -126,6 +130,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. Highest buying intent of all, and the app is exactly this. Lead with the Bristol scale log and privacy (data stays on the phone). Fits the conversion goal.
 - Verdict: do
 - Reason: denis wants to see the brief before work starts
+- Follow-up: brief waits for your verdict (briefs/poop-tracker.md)
 - Key: idea:new-page:poop tracker app
 
 ### 11. Settle is named in ChatGPT answers but almost never in Google's AI Overviews
@@ -137,6 +142,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. The pages above (food diary, per day, calculator) are the way into AI Overviews. No separate work; recheck after they are live.
 - Verdict: do
 - Reason: 
+- Follow-up: recheck 28 days after the new pages are live (5 to go)
 - Key: idea:ai:ai overviews rarely name settle
 
 ### 12. Best food and symptom tracker apps list that links all three rivals
@@ -148,6 +154,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. A list of apps Settle fits. Ask for a listing; the app is iPhone only and private, say that.
 - Verdict: do
 - Reason: 
+- Follow-up: draft waits for you to send (outreach/tract-health-food-symptom-tracker-apps.md)
 - Key: idea:link:https://www.tract.health/compare/food-symptom-tracker-apps
 
 ### 13. Best gut health apps 2026 comparison linking all three rivals
@@ -159,6 +166,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: later. The link would not pass authority. Worth it only as a mention that AI answers may read.
 - Verdict: do
 - Reason: 
+- Follow-up: draft waits for you to send (outreach/guttrace-com-best-gut-health-apps-2026.md)
 - Key: idea:link:https://guttrace.com/blog/best-gut-health-apps-2026
 
 ### 14. IBS apps comparison linking two rivals
@@ -170,6 +178,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. Direct fit: IBS tracker apps, the target search.
 - Verdict: do
 - Reason: 
+- Follow-up: draft waits for you to send (outreach/nervahealth-com-ibs-apps.md)
 - Key: idea:link:https://www.nervahealth.com/compare/ibs-apps
 
 ### 15. Best IBS apps list linking two rivals
@@ -181,6 +190,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: later. Not followable; lower value.
 - Verdict: do
 - Reason: 
+- Follow-up: draft waits for you to send (outreach/appswerecommend-com-best-ibs-apps.md)
 - Key: idea:link:https://www.appswerecommend.com/best-ibs-apps
 
 ### 16. A trade article on IBS digital tools naming all three rivals
