@@ -51,6 +51,8 @@ limits:
   ahrefs_units_per_run: 50000 # same cap as Garçon
   crawl_max_pages: 10000      # the sitemaps list about 5,400 pages
   index_per_day: 2000         # about 3 days to check every page
+  audit_usd: 10               # onboarding audit, once (denis, 17 Dec)
+  audit_ahrefs_units: 200000  # onboarding audit, once
 ---
 
 # Cutremur România

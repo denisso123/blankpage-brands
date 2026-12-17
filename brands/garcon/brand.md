@@ -43,6 +43,8 @@ limits:
   ahrefs_units_per_run: 50000 # Ahrefs API units one run may use (subscription: 2M)
   crawl_max_pages: 10000
   index_per_day: 2000
+  audit_usd: 10               # onboarding audit, once (denis, 17 Dec)
+  audit_ahrefs_units: 200000  # onboarding audit, once
 ---
 
 # Garçon
