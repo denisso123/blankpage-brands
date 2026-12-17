@@ -1,6 +1,6 @@
 # Triage: garcon
 
-Last written by the onboarding audit (run 50072088371) on 2026-12-17. Give each line under "To decide" a verdict and merge this pull request; the next night's run applies it.
+Last written by a loop run (run 50107855084) on 2026-12-17. Give each line under "To decide" a verdict and merge this pull request; the next night's run applies it.
 
 - **do**: the loop works it, in its own order, up to 5 lines a run.
 - **dismiss**: never suggested again. Reason needed.
@@ -10,7 +10,20 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 
 ## To decide
 
-### 1. Page 2 and later of the ingredient drink lists are kept out of Google on purpose (13 jobs)
+### 1. Dismiss: page 2 and later of the recipes, spirit and collections lists are noindex on purpose (12 jobs) (12 jobs)
+
+- Step: unblock
+- Pages: 5, such as /recipes?page=2, /recipes?page=276, /recipes?page=3
+- Evidence: /recipes?page=5: medium, Meta robots noindex; crawl of 2026-12-17 / /recipes?page=4: medium, Meta robots noindex; crawl of 2026-12-17 / /recipes?page=276: medium, Meta robots noindex; crawl of 2026-12-17
+- Thinker: dismiss. Reason: the site's code marks pages 2 and up of these lists "noindex, follow" and canonical to themselves. The comments in the code say so for the recipes hub (site/app/recipes/page.tsx), the spirit lists such as /recipes/tequila-and-mezcal-cocktails (recipes/_base-spirit/base-spirit-page.tsx) and the collections list (site/app/collections/page.tsx). Live check on 17 Dec 2026: ?page=2 of /recipes,
+- Verdict: 
+- Reason: 
+- Key: jobs:8b9b60ee,8c9b6281,8d4305f2,8d9b6414,8e9b65a7,abc7003e,acc701d1,adc70364,aec704f7,e14a3883,f38dd91a,f48ddaad
+- Jobs: 8b9b60ee, 8c9b6281, 8d4305f2, 8d9b6414, 8e9b65a7, abc7003e, acc701d1, adc70364, aec704f7, e14a3883, f38dd91a, f48ddaad
+
+## Decided
+
+### Page 2 and later of the ingredient drink lists are kept out of Google on purpose (13 jobs)
 
 - Step: unblock
 - Pages: 13, such as /ingredients/orgeat/cocktails?page=2, /ingredients/orgeat/cocktails?page=3, /ingredients/orgeat/cocktails?page=6
@@ -21,7 +34,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Key: crawl:noindex:/ingredients/*/*?page
 - Jobs: 01280cb6, 02280e49, 03280fdc, 0428116f, 043b0c2a, 04555afa, 05281c50, 053b0dbd, 05555c8d, 06281de3, 099d581e, 0a28242f, 0a9d59b1
 
-### 2. A shelf-life guide: does Baileys (and other bottles) go bad?
+### A shelf-life guide: does Baileys (and other bottles) go bad?
 
 - Step: new pages
 - Idea: new-page
@@ -33,7 +46,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:new-page:does baileys go bad
 
-### 3. Wedding alcohol calculator (page exists)
+### Wedding alcohol calculator (page exists)
 
 - Step: new pages
 - Idea: new-page
@@ -45,7 +58,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:new-page:wedding alcohol calculator
 
-### 4. Cocktail finder (page exists)
+### Cocktail finder (page exists)
 
 - Step: new pages
 - Idea: new-page
@@ -57,7 +70,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:new-page:cocktail finder / cocktails by ingredients
 
-### 5. AI answers cite the site rarely; Google AI Overviews not at all
+### AI answers cite the site rarely; Google AI Overviews not at all
 
 - Step: other
 - Idea: ai
@@ -68,7 +81,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:ai:chatgpt cites fixmeadrinkapp.com 113 times against cocktail builder 1,519
 
-### 6. A site list that links to Cocktail Flow, Cocktail Builder and Make Me a Cocktail
+### A site list that links to Cocktail Flow, Cocktail Builder and Make Me a Cocktail
 
 - Step: links
 - Idea: link
@@ -79,7 +92,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:link:https://www.siteprice.org/competitors/cocktailpartyapp.com
 
-### 7. A cocktail directory that lists Cocktail Builder and Make Me a Cocktail
+### A cocktail directory that lists Cocktail Builder and Make Me a Cocktail
 
 - Step: links
 - Idea: link
@@ -90,7 +103,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:link:https://www.selectinet.com/categories/top/home/cooking/beverages/cocktails/collections_and_indexes/
 
-### 8. Chinese blog posts about what-you-have cocktail apps that link all three rivals
+### Chinese blog posts about what-you-have cocktail apps that link all three rivals
 
 - Step: links
 - Idea: link
@@ -100,8 +113,6 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Verdict: later
 - Reason: 
 - Key: idea:link:https://lewuxian.com/18507/make-me-a-cocktail
-
-## Decided
 
 ### Page 2, 3, 4... of those ingredient lists kept out of Google on purpose (335 jobs)
 
