@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "brand": "settle",
+  "job": "crawl",
+  "scheduledFor": "2026-12-17",
+  "trigger": "manual",
+  "dryRun": true,
+  "runId": "50041301370",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/50041301370",
+  "startedAt": "2026-12-17T11:22:40Z",
+  "finishedAt": "2026-12-17T11:23:01.943Z",
+  "status": "failed",
+  "steps": [
+    {
+      "name": "run",
+      "state": "failed",
+      "reason": "the run stopped before it wrote a status (cancelled)"
+    }
+  ],
+  "sources": [],
+  "covered": {},
+  "leftOut": [
+    {
+      "what": "everything",
+      "reason": "the run stopped before it wrote a status (cancelled)"
+    }
+  ],
+  "spendUsd": null,
+  "spend": [],
+  "waiting": [],
+  "error": "the run stopped before it wrote a status (cancelled)"
+}
