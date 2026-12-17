@@ -1,0 +1,50 @@
+{
+  "check": "crawl",
+  "site": "sc-domain:settleyourgut.com",
+  "date": "2026-12-17",
+  "ran": true,
+  "complete": true,
+  "first": false,
+  "pages": 73,
+  "left_out": [],
+  "count": {
+    "in": 68,
+    "filed": 0,
+    "skipped": 67,
+    "known": 1
+  },
+  "counts": {
+    "new": 0,
+    "still_open": 1,
+    "fixed": 0,
+    "not_checked": 0,
+    "capped": 0
+  },
+  "ignored": {
+    "fdc.nal.usda.gov": 39
+  },
+  "on_purpose": {
+    "noindexed_twins": 8,
+    "by_design": {
+      "/fiber/compare/": {
+        "count": 2,
+        "reason": "the compare tool is kept out of Google on purpose"
+      },
+      "?sort=": {
+        "count": 4,
+        "reason": "sort views of the fiber lists are tool states, noindex on purpose (settle-web rules)"
+      }
+    }
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 1,
+    "closed": 14,
+    "not_checked": 0,
+    "held_back": 0,
+    "open_jobs": 1,
+    "written": true
+  },
+  "new": [],
+  "fixed": []
+}
