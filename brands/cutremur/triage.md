@@ -18,7 +18,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /cutremur-in-apropiere
 - Evidence: volume 3,300 in Ahrefs' ranking data for cutremur.live, 300 in Ahrefs keyword metrics (the two disagree; 17 Dec 2026). The site already gets 618 impressions at position 1.1 on the wrong page, the November report (Search Console, 28 days), CTR 3.9%. Top results are live-feed home pages: INFP positio…
 - Thinker: do. Fits the goal of normal-day readers and the live data nobody else on page one explains. Sits on the data the site already has: list of the nearest recent quakes with distances, readable without JavaScript, geolocation as an enhancement. Needs a yes (question 2).
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:new-page:cutremur în apropiere
 
@@ -30,7 +30,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /ghid/asigurare-pad
 - Evidence: volume 350, traffic potential 800, KD 3, CPC 9 (Ahrefs, 17 Dec 2026). Top result is Groupama, with insurers and an AI Overview ahead (Ahrefs SERP, 17 Dec 2026). The guide /ghid/asigurare-pad exists and mentions price.
 - Thinker: later. The site has the page. Insurers own the results; a price section on the existing guide is the only move, worth a look at the next improve round.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:new-page:pret asigurare obligatorie locuinta
 
@@ -42,7 +42,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /ghid/unde-seismice
 - Evidence: volume 500, traffic potential 350, KD 0 (Ahrefs, 17 Dec 2026). Top results are Wikipedia, school documents and the INFP page; Google's AI Overview answers it.
 - Thinker: later. Textbook content with nothing only this site can show. Commodity page, no conversion path. Not worth it in the next three months.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:new-page:unde seismice
 
@@ -54,7 +54,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /ghid/scara-richter
 - Evidence: volume 150, traffic potential 50, KD 0 (Ahrefs, 17 Dec 2026).
 - Thinker: later. Too small for a page of its own; a section in the Richter guide at the next edit covers it.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:new-page:scara mercalli
 
@@ -65,7 +65,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://www.cotidianul.ro/actualizare-cel-mai-puternic-cutremur-din-acest-an-57-grade/
 - Evidence: links two of three rivals, dofollow, domain rank 74 (DataForSEO link gap, 17 Dec 2026). Page not read: the article text was not fetched in this audit.
 - Thinker: do. News desks are the site's journalist audience. Offer the free embed and the felt-reports data. Read the page and its author before writing to them.
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:link:https://www.cotidianul.ro/actualizare-cel-mai-puternic-cutremur-din-acest-an-57-grade/
 
@@ -76,7 +76,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://descoperiri.ro/exploreaza/articol/cutremurul-din-10-noiembrie-1940-de-la-vrancea-la-prabusirea-blocului-carlton/
 - Evidence: links infp.ro and cutremur.net, dofollow, domain rank 40 (DataForSEO link gap, 17 Dec 2026). Not read.
 - Thinker: do. The site has a page on the 10 November 1940 quake (/cutremure-istorice/1940), a natural reader resource for this article. Read the page first.
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:link:https://descoperiri.ro/exploreaza/articol/cutremurul-din-10-noiembrie-1940-de-la-vrancea-la-prabusirea-blocului-carlton/
 
@@ -87,7 +87,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: Share of AI Overviews that mention each site
 - Evidence: mentions in AI Overviews: INFP 52 (67%), cutremur.live 16 (21%), the site 8 (10%), cutremur.net 2 (3%) (DataForSEO LLM mentions, 17 Dec 2026, partial). Cited beside the site: facebook.com, digi24.ro, ro.wikipedia.org.
 - Thinker: later. Source of the gap is INFP being the official source. Not a quick fix; the guide pages (what to do, Richter scale) are the lever and are already in the improve list.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:ai:share of ai overviews that mention each site
 
@@ -98,7 +98,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://cutremurromania.ro/alerta-cutremur
 - Evidence: Gemini, ChatGPT and Google AI Overview cited /alerta-cutremur for 'Există o aplicație sau un site care trimite alerte de cutremur în România?' and 'Care e o alternativă la cutremur.live?' (DataForSEO AI answers, 17 Dec 2026, 3 questions, 1 sample each; Google AI Mode returned no answer). The page a…
 - Thinker: do. Keep it as it is: do not change this page without checking AI answers first. It works.
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:ai:https://cutremurromania.ro/alerta-cutremur
 
@@ -109,7 +109,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: Unde văd ultimul cutremur din România? (ChatGPT answer)
 - Evidence: ChatGPT sources were infp.ro, dataportal.infp.ro and cutremure.rou.ro; Gemini cited the home page; AI Overview gave no answer (DataForSEO AI answers, 17 Dec 2026, 1 sample).
 - Thinker: later. One sample per engine; answers vary run to run. Re-check in the monthly run before acting.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:ai:unde văd ultimul cutremur din românia? (chatgpt answer)
 
