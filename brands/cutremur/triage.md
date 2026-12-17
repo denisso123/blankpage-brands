@@ -1,6 +1,6 @@
 # Triage: cutremur
 
-Last written by the onboarding audit (run 50079970951) on 2026-12-17. Give each line under "To decide" a verdict and merge this pull request; the next night's run applies it.
+Last written by a loop run (run 50109132685) on 2026-12-17. Give each line under "To decide" a verdict and merge this pull request; the next night's run applies it.
 
 - **do**: the loop works it, in its own order, up to 5 lines a run.
 - **dismiss**: never suggested again. Reason needed.
@@ -10,7 +10,20 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 
 ## To decide
 
-### 1. A 'quakes near you' page
+### 1. Dismiss: two real quakes with the same title (Serbia, 26 Jan 2014, 21:06) (1 job)
+
+- Step: unblock
+- Pages: 1, such as /cutremur/26-ianuarie-2014-ora-21-06-serbia-2
+- Evidence: /cutremur/26-ianuarie-2014-ora-21-06-serbia-2: medium, Cutremur de 4,1 în Serbia, 26 ianuarie 2014, ora 21:06; crawl of 2026-12-17
+- Thinker: dismiss. Reason: this is not a fault on one page. The catalogue holds two separate entries for a magnitude 4,1 quake in Serbia at 21:06 on 26 January 2014. The site gives the second one the address ending in "-2" (the code adds a number when an address is taken, in `lib/quake/ingest.ts`). Both pages return 200, both are indexed by Google, and each has its own canonical address. Each page has 0 clicks and 0
+- Verdict: 
+- Reason: 
+- Key: jobs:f56aae94
+- Jobs: f56aae94
+
+## Decided
+
+### A 'quakes near you' page
 
 - Step: new pages
 - Idea: new-page
@@ -22,7 +35,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:new-page:cutremur în apropiere
 
-### 2. PAD price: improve the existing guide, not a new page
+### PAD price: improve the existing guide, not a new page
 
 - Step: new pages
 - Idea: new-page
@@ -34,7 +47,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:new-page:pret asigurare obligatorie locuinta
 
-### 3. A page on seismic waves
+### A page on seismic waves
 
 - Step: new pages
 - Idea: new-page
@@ -46,7 +59,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:new-page:unde seismice
 
-### 4. Mercalli scale: add to the Richter guide
+### Mercalli scale: add to the Richter guide
 
 - Step: new pages
 - Idea: new-page
@@ -58,7 +71,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:new-page:scara mercalli
 
-### 5. News article that links INFP and Cutremur.net, not the site
+### News article that links INFP and Cutremur.net, not the site
 
 - Step: links
 - Idea: link
@@ -69,7 +82,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:link:https://www.cotidianul.ro/actualizare-cel-mai-puternic-cutremur-din-acest-an-57-grade/
 
-### 6. A 1940 quake article that links two rivals
+### A 1940 quake article that links two rivals
 
 - Step: links
 - Idea: link
@@ -80,7 +93,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:link:https://descoperiri.ro/exploreaza/articol/cutremurul-din-10-noiembrie-1940-de-la-vrancea-la-prabusirea-blocului-carlton/
 
-### 7. AI Overviews mention the site far less than INFP
+### AI Overviews mention the site far less than INFP
 
 - Step: other
 - Idea: ai
@@ -91,7 +104,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:ai:share of ai overviews that mention each site
 
-### 8. The alert page is what AI engines cite for alerts
+### The alert page is what AI engines cite for alerts
 
 - Step: other
 - Idea: ai
@@ -102,7 +115,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Reason: 
 - Key: idea:ai:https://cutremurromania.ro/alerta-cutremur
 
-### 9. ChatGPT does not cite the site for 'last quake'
+### ChatGPT does not cite the site for 'last quake'
 
 - Step: other
 - Idea: ai
@@ -112,8 +125,6 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Verdict: later
 - Reason: 
 - Key: idea:ai:unde văd ultimul cutremur din românia? (chatgpt answer)
-
-## Decided
 
 ### Small quakes kept out of Google on purpose (467 jobs)
 
