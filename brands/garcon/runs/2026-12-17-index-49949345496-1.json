@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "brand": "garcon",
+  "job": "index",
+  "scheduledFor": "2026-12-17",
+  "trigger": "schedule",
+  "dryRun": true,
+  "runId": "49949345496",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/49949345496",
+  "startedAt": "2026-12-17T01:19:43.700Z",
+  "finishedAt": "2026-12-17T01:31:39.208Z",
+  "status": "partial",
+  "steps": [
+    {
+      "name": "restore-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    },
+    {
+      "name": "install-plugins",
+      "state": "off",
+      "reason": "index reads no plug-in sources"
+    },
+    {
+      "name": "index",
+      "state": "partial",
+      "covered": {
+        "urls": 1991,
+        "knownUrls": 5957
+      },
+      "leftOut": [
+        {
+          "what": "3,966 of 5,957 known URLs",
+          "reason": "URL Inspection quota used up (URL Inspection provider quota is blocked for sc-domain:fixmeadrinkapp.com. Retry after 2026-12-18T00:00:00.000Z. Google said: Quota exceeded for sc-domain:fixmeadrinkapp.com.)"
+        }
+      ]
+    },
+    {
+      "name": "findings",
+      "state": "partial",
+      "leftOut": [
+        {
+          "what": "3966 of 5957 known pages",
+          "reason": "not asked about this run (stopped by the quota)"
+        }
+      ]
+    },
+    {
+      "name": "save-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "search-console",
+      "state": "ok"
+    }
+  ],
+  "covered": {
+    "urls": 1991,
+    "knownUrls": 5957
+  },
+  "leftOut": [
+    {
+      "what": "3,966 of 5,957 known URLs",
+      "reason": "URL Inspection quota used up (URL Inspection provider quota is blocked for sc-domain:fixmeadrinkapp.com. Retry after 2026-12-18T00:00:00.000Z. Google said: Quota exceeded for sc-domain:fixmeadrinkapp.com.)"
+    },
+    {
+      "what": "3966 of 5957 known pages",
+      "reason": "not asked about this run (stopped by the quota)"
+    }
+  ],
+  "spendUsd": 0,
+  "spend": [],
+  "waiting": [],
+  "error": null,
+  "count": {
+    "in": 1991,
+    "filed": 1991,
+    "skipped": 0,
+    "known": 0
+  }
+}
