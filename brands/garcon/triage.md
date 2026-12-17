@@ -90,8 +90,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /blog/easy-vodka-cocktails
 - Evidence: 9,900 searches a month, difficulty 15, CPC $0.75. A live blog post already links to this exact address and it 404s. Page-one results are short lists of 3 to 19 drinks (distillery, BBC Good Food, Tasting Table). The site has /collections/vodka-cocktails and /collections/easy-cocktails (their text no…
 - Thinker: do. Fixes a broken link and chases a large search in one move. Link to the vodka collection and to My Bar. Watch for overlap with the vodka collection: write it as a short-ingredient guide, not a copy.
-- Verdict: do
-- Reason: 
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:easy vodka cocktails
 
 ### 8. What to stock in a home bar
@@ -102,8 +102,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /blog/home-bar-essentials
 - Evidence: 880 searches a month, difficulty 0, CPC $1.74. A live blog post links to this exact address and it 404s. Results are shopping and guide pages (Crate and Barrel, Spruce Eats). A 'how to stock a home bar' search adds 70.
 - Thinker: do. Matches the buyers (people with a few bottles) and leads naturally to My Bar. Also fixes a broken link.
-- Verdict: do
-- Reason: 
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:home bar essentials
 
 ### 9. A low-alcohol cocktails collection
@@ -114,8 +114,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /collections/low-alcohol-cocktails/
 - Evidence: 880 searches a month, difficulty 0, CPC $0.98. No such collection (address 404). Named in the business context.
 - Thinker: do. Easy win in a topic the app already claims. Can share the build with the mocktail collection.
-- Verdict: do
-- Reason: 
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:low alcohol cocktails
 
 ### 10. An iPhone cocktail app page
@@ -138,8 +138,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /blog/how-to-make-bitters
 - Evidence: 1,300 searches a month, difficulty 0, CPC $0.28. A blog post links to this address and it 404s. Results are DIY recipes from food and spirits sites plus video.
 - Thinker: later. Real demand, but DIY bitters readers are hobbyists who are further from an app install. Simply remove or repoint the broken link for now (see the blog line).
-- Verdict: do
-- Reason: 
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:how to make bitters
 
 ### 12. AI answers rarely name the site
