@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "brand": "settle",
+  "job": "followups",
+  "scheduledFor": "2026-12-17",
+  "trigger": "manual",
+  "dryRun": false,
+  "runId": "50058587466",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/50058587466",
+  "startedAt": "2026-12-17T13:00:05Z",
+  "finishedAt": "2026-12-17T13:03:55.836Z",
+  "status": "ok",
+  "steps": [
+    {
+      "name": "followups",
+      "state": "ok",
+      "covered": {
+        "files": 5,
+        "states": 10,
+        "ahrefs_units": 15310
+      }
+    }
+  ],
+  "sources": [],
+  "covered": {},
+  "leftOut": [],
+  "spendUsd": 0,
+  "spend": [
+    {
+      "source": "claude-subscription",
+      "usd": 0
+    },
+    {
+      "source": "ahrefs-subscription",
+      "usd": 0
+    }
+  ],
+  "waiting": [],
+  "error": null
+}
