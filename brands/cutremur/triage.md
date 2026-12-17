@@ -151,8 +151,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /seismograf
 - Evidence: 14,800 searches a month in Romania, CPC $2.65, difficulty 6 of 100; INFP is first and cutremur.live is fifth with its home page; the site has no such page (/seismograf answers 404 live). The search 'seismograf live' adds 320.
 - Thinker: do. Easy to win and the visitors are the same people who check quakes. Build it from the live quake data the site already has, and link alerts.
-- Verdict: do
-- Reason: 
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:seismograf
 
 ### 13. Do not add a page: strengthen the home page for 'cutremur romania azi'
@@ -163,8 +163,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /
 - Evidence: 14,800 searches a month, difficulty 10; 'cutremur azi romania' 4,400, 'a fost cutremur acum in romania' 2,900. INFP holds first place with its home page.
 - Thinker: do. The context says to grow the home page first for these searches. Put the words in its title, headings and top answer. A new page would compete with the home page.
-- Verdict: do
-- Reason: 
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:cutremur romania azi
 
 ### 14. Widen the Richter guide to cover seismic scales (Richter and Mercalli)
@@ -175,8 +175,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /ghid/scara-richter
 - Evidence: 'scară seismică' gets 18,100 searches a month; cutremur.net ranks 52 for it with an old article; 'scara mercalli' 210. The guide /ghid/scara-richter exists and returns 200.
 - Thinker: do. No new page: add a Mercalli section and the wording 'scară seismică' to the existing guide.
-- Verdict: do
-- Reason: 
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:scara seismica
 
 ### 15. A page explaining seismology
