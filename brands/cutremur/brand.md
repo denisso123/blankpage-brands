@@ -44,6 +44,10 @@ traffic:
 
 crawl:
   skip: [/wide-image, /square-image]  # press image downloads on every quake page; not pages
+  by_design:                  # denis, 17 Dec (triage: small quakes dismissed)
+    - match: /cutremur/*
+      rules: [noindex, x_robots_noindex]
+      reason: quakes under magnitude 2.5 with no felt reports are noindex, follow on purpose (docs/seo-plan.md, thin pages)
 
 limits:
   jobs_per_run: 5

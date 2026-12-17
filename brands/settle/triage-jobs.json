@@ -1,0 +1,80 @@
+[
+  {
+    "id": "286dd48c",
+    "kind": "striking-distance",
+    "subject": "\"how much fiber in a baked potato without skin\" on https://settleyourgut.com/foods/potato/",
+    "evidence": "position 10.1, 10 impressions, 0 clicks, CTR 0%",
+    "mark": "open",
+    "marked_at": null,
+    "note": null,
+    "first_found": "2026-12-17T15:10:20.556Z",
+    "last_found": "2026-12-17T15:10:20.556Z",
+    "seen": "found",
+    "checked_at": "2026-12-17T15:10:20.556Z"
+  },
+  {
+    "id": "2c1757c0",
+    "kind": "striking-distance",
+    "subject": "\"how much fiber in cucumber with skin\" on https://settleyourgut.com/foods/cucumber/",
+    "evidence": "position 10.3, 11 impressions, 0 clicks, CTR 0%",
+    "mark": "open",
+    "marked_at": null,
+    "note": null,
+    "first_found": "2026-12-17T15:10:20.556Z",
+    "last_found": "2026-12-17T15:10:20.556Z",
+    "seen": "found",
+    "checked_at": "2026-12-17T15:10:20.556Z"
+  },
+  {
+    "id": "4d7227e1",
+    "kind": "quick-wins",
+    "subject": "\"how much fiber is in a bag of popcorn\" on https://settleyourgut.com/foods/popcorn/",
+    "evidence": "position 9.3, 39 impressions, 0 clicks, CTR 0% against 1.5% expected",
+    "mark": "open",
+    "marked_at": null,
+    "note": null,
+    "first_found": "2026-12-14T16:45:18.180Z",
+    "last_found": "2026-12-17T15:10:20.556Z",
+    "seen": "found",
+    "checked_at": "2026-12-17T15:10:20.556Z"
+  },
+  {
+    "id": "866fa7b7",
+    "kind": "quick-wins",
+    "subject": "\"how much fiber in a bag of popcorn\" on https://settleyourgut.com/foods/popcorn/",
+    "evidence": "position 8.5, 49 impressions, 0 clicks, CTR 0% against 1.5% expected",
+    "mark": "open",
+    "marked_at": null,
+    "note": null,
+    "first_found": "2026-12-14T16:45:18.180Z",
+    "last_found": "2026-12-17T15:10:20.556Z",
+    "seen": "found",
+    "checked_at": "2026-12-17T15:10:20.556Z"
+  },
+  {
+    "id": "a361c69d",
+    "kind": "striking-distance",
+    "subject": "\"fiber in bag of popcorn\" on https://settleyourgut.com/foods/popcorn/",
+    "evidence": "position 10.1, 18 impressions, 0 clicks, CTR 0%",
+    "mark": "open",
+    "marked_at": null,
+    "note": null,
+    "first_found": "2026-12-17T15:10:20.556Z",
+    "last_found": "2026-12-17T15:10:20.556Z",
+    "seen": "found",
+    "checked_at": "2026-12-17T15:10:20.556Z"
+  },
+  {
+    "id": "fdeaced1",
+    "kind": "weekly-audit:noindex",
+    "subject": "https://settleyourgut.com/authors/",
+    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
+    "mark": "dismissed",
+    "marked_at": "2026-12-17T13:54:29.182Z",
+    "note": "later until 2027-03-17: To do (owner denis, who TBD): create a second author profile in Payload. The page lifts its own noindex once it is published, so nothing else is needed. Later, not do, so this line does not hold the loop on unblock.",
+    "first_found": "2026-12-14T16:02:38.005Z",
+    "last_found": "2026-12-17T13:55:19.566Z",
+    "seen": "found",
+    "checked_at": "2026-12-17T13:55:19.566Z"
+  }
+]
