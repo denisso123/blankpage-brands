@@ -8,9 +8,9 @@
   "pages": 73,
   "left_out": [],
   "count": {
-    "in": 68,
+    "in": 70,
     "filed": 0,
-    "skipped": 67,
+    "skipped": 69,
     "known": 1
   },
   "counts": {
@@ -39,10 +39,10 @@
   "issues": {
     "added": 0,
     "found_again": 1,
-    "closed": 14,
+    "closed": 0,
     "not_checked": 0,
     "held_back": 0,
-    "open_jobs": 1,
+    "open_jobs": 0,
     "written": true
   },
   "new": [],

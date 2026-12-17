@@ -29,19 +29,6 @@
         "checked_at": "2026-12-14T16:45:18.180Z"
       },
       {
-        "id": "fdeaced1",
-        "kind": "weekly-audit:noindex",
-        "subject": "https://settleyourgut.com/authors/",
-        "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-14T16:02:38.005Z",
-        "last_found": "2026-12-17T11:33:17.234Z",
-        "seen": "found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
-      },
-      {
         "id": "2dab569e",
         "kind": "weekly-audit:meta_description_duplicate",
         "subject": "https://settleyourgut.com/fiber/insoluble-foods/",
@@ -52,7 +39,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "0f5cbe55",
@@ -65,7 +52,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "58da680d",
@@ -78,7 +65,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "7b14ed6c",
@@ -91,7 +78,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "36db2457",
@@ -104,7 +91,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "fb8a46be",
@@ -117,7 +104,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "0bd62787",
@@ -130,7 +117,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "8582875c",
@@ -143,7 +130,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "b4c85e77",
@@ -156,7 +143,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "53f6042f",
@@ -169,7 +156,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "3625d76a",
@@ -182,7 +169,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "c5d8ec26",
@@ -195,7 +182,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "56bcb5a1",
@@ -208,7 +195,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
       },
       {
         "id": "ff572950",
@@ -221,7 +208,46 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T11:33:17.234Z"
+        "checked_at": "2026-12-17T13:55:19.566Z"
+      },
+      {
+        "id": "fdeaced1",
+        "kind": "weekly-audit:noindex",
+        "subject": "https://settleyourgut.com/authors/",
+        "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
+        "mark": "dismissed",
+        "marked_at": "2026-12-17T13:54:29.182Z",
+        "note": "later until 2027-03-17: To do (owner denis, who TBD): create a second author profile in Payload. The page lifts its own noindex once it is published, so nothing else is needed. Later, not do, so this line does not hold the loop on unblock.",
+        "first_found": "2026-12-14T16:02:38.005Z",
+        "last_found": "2026-12-17T13:55:19.566Z",
+        "seen": "found",
+        "checked_at": "2026-12-17T13:55:19.566Z"
+      },
+      {
+        "id": "b76fff6f",
+        "kind": "suggestion",
+        "subject": "bristol stool chart",
+        "evidence": "",
+        "mark": "dismissed",
+        "marked_at": "2026-12-17T13:54:30.088Z",
+        "note": "denis, 17 Dec",
+        "first_found": "2026-12-17T13:54:30.088Z",
+        "last_found": null,
+        "seen": "not-checked",
+        "checked_at": null
+      },
+      {
+        "id": "24f0b784",
+        "kind": "suggestion",
+        "subject": "https://www.gastroenterologyadvisor.com/features/ibs-management-how-far-have-we-come-with-digital-tools/",
+        "evidence": "",
+        "mark": "dismissed",
+        "marked_at": "2026-12-17T13:54:30.971Z",
+        "note": "later until 2027-03-17",
+        "first_found": "2026-12-17T13:54:30.971Z",
+        "last_found": null,
+        "seen": "not-checked",
+        "checked_at": null
       }
     ]
   }
