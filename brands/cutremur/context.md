@@ -99,3 +99,7 @@ Romanian only, for Romania. Search Console, Ahrefs and AI checks read Romania; c
 Only the domain is a brand name: "cutremur romania" is also the site's main generic search (26,000 a month), so listing "Cutremur România" would hide it from every report.
 Earthquake days: one felt quake can outweigh a normal month. Judge rises and falls on normal days, apart from quake days.
 Not an official warning service: copy never says or hints that it is (112 and RO-Alert are the official channels).
+
+## Pages to build
+
+- cutremur în apropiere /cutremur-in-apropiere

@@ -13,14 +13,14 @@
     }
   ],
   "count": {
-    "in": 6521,
+    "in": 6541,
     "filed": 0,
-    "skipped": 5980,
-    "known": 541
+    "skipped": 6537,
+    "known": 4
   },
   "counts": {
     "new": 0,
-    "still_open": 541,
+    "still_open": 4,
     "fixed": 0,
     "not_checked": 0,
     "capped": 0
@@ -28,15 +28,21 @@
   "ignored": {},
   "on_purpose": {
     "noindexed_twins": 0,
-    "by_design": {}
+    "by_design": {
+      "/cutremur/*": {
+        "count": 537,
+        "reason": "quakes under magnitude 2.5 with no felt reports are noindex, follow on purpose (docs/seo-plan.md, thin pages)"
+      }
+    }
   },
   "issues": {
-    "added": 0,
-    "found_again": 500,
-    "closed": 0,
+    "added": 1,
+    "found_again": 3,
+    "closed": 30,
     "not_checked": 0,
-    "held_back": 41,
-    "open_jobs": 30,
+    "held_back": 0,
+    "open_jobs": 1,
+    "forgotten": 467,
     "written": true
   },
   "new": [],
