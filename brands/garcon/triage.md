@@ -16,8 +16,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Pages: 13, such as /ingredients/orgeat/cocktails?page=2, /ingredients/orgeat/cocktails?page=3, /ingredients/orgeat/cocktails?page=6
 - Evidence: /ingredients/orgeat/cocktails?page=2: medium, Meta robots noindex; crawl of 2026-12-17 / /ingredients/orgeat/cocktails?page=3: medium, Meta robots noindex; crawl of 2026-12-17 / /ingredients/orgeat/cocktails?page=6: medium, Meta robots noindex; crawl of 2026-12-17
 - Thinker: dismiss. The site's code marks every /ingredients/{slug}/cocktails view noindex, follow (site/app/ingredients/[slug]/cocktails/page.tsx, "Page specs, Ingredient recipes list"; docs/ui/README.md line 273). 486 earlier jobs on the same lists were dismissed for the same reason (October redesign spec, site PR #52). Each recipe keeps its own indexed page. Suits a crawl: by_design pattern in brand.md: /ingredients/*/cocktails (with or without ?page=). Live pages were not re-read; the crawl of 17 Dec shows the meta robots noindex.
-- Verdict: 
-- Reason: 
+- Verdict: dismiss
+- Reason: Noindex on purpose: October redesign spec (site PR #52), as recommended (denis, 17 Dec)
 - Key: crawl:noindex:/ingredients/*/*?page
 - Jobs: 01280cb6, 02280e49, 03280fdc, 0428116f, 043b0c2a, 04555afa, 05281c50, 053b0dbd, 05555c8d, 06281de3, 099d581e, 0a28242f, 0a9d59b1
 
@@ -29,7 +29,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /blog/does-baileys-go-bad/
 - Evidence: traffic potential 3,500, volume 3,500, CPC $1 (Ahrefs, 17 Dec 2026). Same pattern for kahlua (TP 2,900), vermouth (300), rum (600), amaretto (150). Competitor Cocktail Builder gets most of its blog traffic from these pages (Ahrefs, 17 Dec 2026). Serp overlap: 0 shared top pages between these search…
 - Thinker: later. Real demand with low competition, but the ingredient pages already answer it in a short FAQ. First check how those pages rank in Search Console; if they do not, expand the FAQ or build one Baileys page. Not tied to app installs directly.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:new-page:does baileys go bad
 
@@ -41,7 +41,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /free-tools/wedding-alcohol-calculator/
 - Evidence: volume 1,700, traffic potential 3,200, CPC $45 (Ahrefs, 17 Dec 2026). The site already has this tool.
 - Thinker: later. Not a new page: the tool exists. Worth checking its Search Console clicks and title instead; this is the biggest tool search the context names, and wedding hosts are a named buyer group.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:new-page:wedding alcohol calculator
 
@@ -53,7 +53,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /free-tools/cocktail-by-ingredients/
 - Evidence: 'cocktails by ingredients' traffic potential 2,600, volume 50; 'cocktail finder' TP 2,600, volume 100; 'what cocktails can i make with what i have' TP 1,200, volume 70 (Ahrefs, 17 Dec 2026). The tool exists.
 - Thinker: later. Not a new page. These are the app's core promise, so the existing tool page's rankings deserve a check next.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:new-page:cocktail finder / cocktails by ingredients
 
@@ -64,7 +64,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: ChatGPT cites fixmeadrinkapp.com 113 times against Cocktail Builder 1,519
 - Evidence: ChatGPT mentions: Garçon 113 (7% share), Cocktail Builder 1,519 (92%), Cocktail Flow 4, Mixel 8; AI Overviews: Garçon 0, Cocktail Flow 577, Cocktail Builder 2,914 (DataForSEO LLM mentions, 17 Dec 2026). Sources cited beside the site: liquor.com 24, diffordsguide.com 12 on ChatGPT.
 - Thinker: do. ChatGPT already knows the site. AI Overviews cite none of it; they favour YouTube and Reddit. Look at what liquor.com and diffordsguide.com pages are cited and build a few answers in that shape.
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:ai:chatgpt cites fixmeadrinkapp.com 113 times against cocktail builder 1,519
 
@@ -75,7 +75,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://www.siteprice.org/competitors/cocktailpartyapp.com
 - Evidence: links to all 3 rivals, domain rank 55, nofollow (DataForSEO, 17 Dec 2026)
 - Thinker: later. Automatic list, nofollow, no way to ask for a link. Low value.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:link:https://www.siteprice.org/competitors/cocktailpartyapp.com
 
@@ -86,7 +86,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://www.selectinet.com/categories/Top/Home/Cooking/Beverages/Cocktails/Collections_and_Indexes/
 - Evidence: links to 2 rivals, domain rank 16, nofollow (DataForSEO, 17 Dec 2026)
 - Thinker: later. Small directory, nofollow. Submit only if it takes a minute.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:link:https://www.selectinet.com/categories/top/home/cooking/beverages/cocktails/collections_and_indexes/
 
@@ -97,7 +97,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://lewuxian.com/18507/make-me-a-cocktail
 - Evidence: links to 3 rivals, domain rank 39, dofollow; same post at yeeach.com, rank 38 (DataForSEO, 17 Dec 2026). The 'put in your bottles' idea is the app's core.
 - Thinker: later. Real articles on the same theme but in Chinese and aimed at the US-English audience. Low fit now.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:link:https://lewuxian.com/18507/make-me-a-cocktail
 
