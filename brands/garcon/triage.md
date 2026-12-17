@@ -40,7 +40,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. Live check: all five target addresses (easy-vodka-cocktails, home-bar-essentials, how-to-make-bitters, how-to-make-cocktails, how-to-make-simple-syrup) and best-bitters-for-an-old-fashioned answer 404. The blog has only 6 posts in the sitemap, so the links point at posts that were never published or were renamed. One real target exists: how-to-make-simple-syrup-11-and-rich-21 (200). Not read: the post bodies' source, which lives in the CMS, not the site code. Small, cheap fix on the flagship blog posts.
 - Fix: In the two linking posts (easy-cocktails-to-make-at-home and what-are-bitters / what-is-vermouth), repoint the simple-syrup links to /blog/how-to-make-simple-syrup-11-and-rich-21 and remove or repoint the other links (for example to /ingredients/vodka or /ingredients/bitters) until those guides are written.
 - Route: code
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: crawl:broken:/blog/*
 - Jobs: 16753e43, 1b6174c0, 560fedda, 7760186a, 9c8d5bd0, b1fbe85d, c8ec1ffa, c9e61428, ca2c9345, e5dba8d3, ee64e625
@@ -53,7 +53,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. /ingredients/cherry answers 404 live. The sitemap has cherry-liqueur and cherry-syrup but no plain cherry. One link on one page.
 - Fix: Change the link on /ingredients/cherry-syrup to /ingredients/cherry-liqueur (or drop it), or add a cherry ingredient page if one is wanted.
 - Route: code
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: crawl:broken:/ingredients/*
 - Jobs: 16f77494, 2740fb9e
@@ -65,7 +65,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Evidence: "shandygaff drink" on /recipes/shandygaff: position 11.1, 10 impressions, 0 clicks, CTR 0%
 - Thinker: later. Real but tiny: 10 impressions a month, zero clicks. Moving it to page one would add a click or two at most. The page is indexed and has a sound title. Not worth work in the next three months.
 - Route: code
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: page:https://fixmeadrinkapp.com/recipes/shandygaff
 - Jobs: 56489433
@@ -78,8 +78,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /collections/mocktails/
 - Evidence: 33,100 searches a month, difficulty 18/100, CPC $0.28. Site has no mocktail collection (checked 6 likely addresses, all 404), and only one recipe address in the sitemap mentions mocktail, virgin or zero. Top results are recipe lists (Bon Appetit, BBC Good Food, NYT), which a collection page matches…
 - Thinker: do. Biggest demand found, easy difficulty, and the context names low and zero-proof drinks as part of the app. Build it as a collection, like the 26 existing ones. First check the recipe data has enough zero-proof drinks to fill it (not read).
-- Verdict: 
-- Reason: 
+- Verdict: later
+- Reason: Not enough zero-proof recipes yet (denis, 17 Dec)
 - Key: idea:new-page:mocktail recipes
 
 ### 7. An easy vodka cocktails guide
@@ -90,7 +90,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /blog/easy-vodka-cocktails
 - Evidence: 9,900 searches a month, difficulty 15, CPC $0.75. A live blog post already links to this exact address and it 404s. Page-one results are short lists of 3 to 19 drinks (distillery, BBC Good Food, Tasting Table). The site has /collections/vodka-cocktails and /collections/easy-cocktails (their text no…
 - Thinker: do. Fixes a broken link and chases a large search in one move. Link to the vodka collection and to My Bar. Watch for overlap with the vodka collection: write it as a short-ingredient guide, not a copy.
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:new-page:easy vodka cocktails
 
@@ -102,7 +102,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /blog/home-bar-essentials
 - Evidence: 880 searches a month, difficulty 0, CPC $1.74. A live blog post links to this exact address and it 404s. Results are shopping and guide pages (Crate and Barrel, Spruce Eats). A 'how to stock a home bar' search adds 70.
 - Thinker: do. Matches the buyers (people with a few bottles) and leads naturally to My Bar. Also fixes a broken link.
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:new-page:home bar essentials
 
@@ -114,7 +114,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /collections/low-alcohol-cocktails/
 - Evidence: 880 searches a month, difficulty 0, CPC $0.98. No such collection (address 404). Named in the business context.
 - Thinker: do. Easy win in a topic the app already claims. Can share the build with the mocktail collection.
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:new-page:low alcohol cocktails
 
@@ -126,7 +126,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /app/
 - Evidence: 'cocktail app' 480 searches a month, difficulty 26, CPC $0.80; 'cocktail recipe app' 140; 'ai bartender' 170, difficulty 0, CPC $3.36; 'bar inventory app' 170 (CPC $38 looks like noise from business software). Only the home page could answer these today.
 - Thinker: later. This is the closest search to installs, but the home page is the conversion page and may already serve it. A person should decide first whether to split an app page from the home page (see question). I did not read the home page text.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:new-page:cocktail app
 
@@ -138,7 +138,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /blog/how-to-make-bitters
 - Evidence: 1,300 searches a month, difficulty 0, CPC $0.28. A blog post links to this address and it 404s. Results are DIY recipes from food and spirits sites plus video.
 - Thinker: later. Real demand, but DIY bitters readers are hobbyists who are further from an app install. Simply remove or repoint the broken link for now (see the blog line).
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:new-page:how to make bitters
 
@@ -149,7 +149,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: Garçon is cited by ChatGPT far less than rivals
 - Evidence: DataForSEO's database of AI answers: ChatGPT mentions fixmeadrinkapp.com 113 times (6% share of the four sites), Cocktail Builder 1,519 (75%), Make Me a Cocktail 396 (19%), Cocktail Flow 4. In Google AI Overviews the site has 0 mentions; Cocktail Builder 2,914, Make Me a Cocktail 1,725, Cocktail Fl…
 - Thinker: do. AI Overviews at 0 is the clearest gap. Fix the basics first: more indexed pages (see the unblock line), and clear recipe and ingredient pages that AI can quote. Run the monthly AI check once a DataForSEO login is on the brand (brand.md says it is not set up).
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:ai:garçon is cited by chatgpt far less than rivals
 
@@ -160,7 +160,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: liquor.com and diffordsguide.com are the sources AI cites
 - Evidence: ChatGPT cites liquor.com 244 times and diffordsguide.com 94 times beside Cocktail Builder; 24 and 12 beside this site.
 - Thinker: later. Getting listed on those two sites is an outreach job with unclear payoff; treat it as background to the link work.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:ai:liquor.com and diffordsguide.com are the sources ai cites
 
@@ -171,8 +171,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://www.saashub.com/best-drinking-software
 - Evidence: SaaSHub 'Best Drinking Products in 2026', domain rank 79, links Cocktail Flow and Make Me a Cocktail, not the site. Link text names the products. Not spam.
 - Thinker: do. A software directory where a free listing for the app is normal. Needs a person to submit the app.
-- Verdict: 
-- Reason: 
+- Verdict: dismiss
+- Reason: Garçon is already on SaaSHub (denis, 17 Dec)
 - Key: idea:link:https://www.saashub.com/best-drinking-software
 
 ### 15. An alternatives list that links two competitors
@@ -182,7 +182,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://ailternative.com/alternative/bartenders-choice-vol
 - Evidence: Domain rank 40, a '6 best alternatives in 2026' page that lists Cocktail Flow and Make Me a Cocktail, not the site.
 - Thinker: do. Same kind of listing as above; suggest the app for the list. Low effort.
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:link:https://ailternative.com/alternative/bartenders-choice-vol
 
@@ -193,7 +193,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://www.ceriselle.org/our-cocktail-cabinet-essentials/
 - Evidence: Domain rank 44, 'Our Cocktail Cabinet Essentials', links Cocktail Flow and Cocktail Builder, not the site.
 - Thinker: later. A personal blog; a pitch makes sense only after the home bar essentials page exists to link to.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:link:https://www.ceriselle.org/our-cocktail-cabinet-essentials/
 
@@ -204,7 +204,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://mirmgate.com.au/c-calculator/cocktail-calculator.html
 - Evidence: Domain rank 20, a calculator page linking Cocktail Builder and Make Me a Cocktail, not the site. Low authority and not dofollow.
 - Thinker: later. Weak link. The site's own batch and party calculators might suit them, but the gain is small.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:link:https://mirmgate.com.au/c-calculator/cocktail-calculator.html
 
@@ -215,7 +215,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://www.thedailymeal.com/1127020/intense-cocktails-over-40-abv/
 - Evidence: Domain rank 67, editorial, dofollow, links Cocktail Builder and Make Me a Cocktail, not the site.
 - Thinker: later. Good site, but it links recipe sources for a single article; a recipe pitch would need a strong angle. Not worth chasing now.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:link:https://www.thedailymeal.com/1127020/intense-cocktails-over-40-abv/
 
