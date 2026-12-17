@@ -64,8 +64,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /guides/food-diary-for-bloating/
 - Evidence: 27,100 searches a month, difficulty 12 of 100, no CPC given. mySymptoms ranks 4th for it with its home page. The site has no page on it. Free check of the site's own pages: no match. The results page was not read for this search, so the kind of page that ranks is unchecked.
 - Thinker: do. This is the buyer: adults with bloating hunting for trigger foods. A guide that explains what to log and links to the app is the closest page to the app's job. Never medical advice, per the context.
-- Verdict: do
-- Reason: denis wants to see the brief before work starts
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:food diary for bloating
 
 ### 6. A guide to keeping a food diary for IBS
@@ -76,8 +76,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /guides/food-diary-for-ibs/
 - Evidence: 6,600 searches a month, difficulty 5 of 100, CPC $1.14. Bowelle ranks 3rd and mySymptoms 14th to 17th. No page on the site. Likely the same results as the bloating search, so check with the serp overlap before building two pages.
 - Thinker: do. Very easy to rank for and the CPC shows buyers. If the results match the bloating search, build one guide and cover both.
-- Verdict: do
-- Reason: denis wants to see the brief before work starts
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:food diary for ibs
 
 ### 7. A fiber calculator: how much fiber you need and how much you ate
@@ -88,8 +88,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /fiber/calculator/
 - Evidence: 2,900 searches a month, difficulty 0, CPC $1.69; 'fiber intake calculator' adds 480. Google's AI answer for it points to Omni and other calculator tools, so tools are what ranks. The site has no calculator.
 - Thinker: do. A tool on a fiber reference site, using the food numbers the site already has. It reaches people tracking fiber, who are close to the app's buyers. Note /fiber/compare/ is noindex by design; this page must be indexable.
-- Verdict: do
-- Reason: denis wants to see the brief before work starts
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:fiber calculator
 
 ### 8. How much fiber you need per day
@@ -100,8 +100,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /guides/how-much-fiber-per-day/
 - Evidence: 60,500 searches a month, difficulty 26, CPC $0.62. Google's AI answer cites Mayo Clinic, Harvard Health and Dartmouth. No such page on the site.
 - Thinker: do. Largest fiber search by far and the site already holds food data to back it. Quote the public guideline (about 25 to 38 g) with the source; no medical claims. Competes with big health sites, so expect a slower climb.
-- Verdict: do
-- Reason: denis wants to see the brief before work starts
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:how much fiber per day
 
 ### 9. The Bristol stool chart explained, with a way to log it
@@ -124,8 +124,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /get-settle/poop-tracker/
 - Evidence: 1,000 searches a month, difficulty 34, CPC $2.25, buying intent. Plop ranks 4th to 5th with its home page; Bowelle 18th for 'bowel movement tracker'. The site has no such page.
 - Thinker: do. Highest buying intent of all, and the app is exactly this. Lead with the Bristol scale log and privacy (data stays on the phone). Fits the conversion goal.
-- Verdict: do
-- Reason: denis wants to see the brief before work starts
+- Verdict: 
+- Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:poop tracker app
 
 ### 11. Settle is named in ChatGPT answers but almost never in Google's AI Overviews
