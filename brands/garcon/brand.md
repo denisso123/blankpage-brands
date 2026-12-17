@@ -37,6 +37,12 @@ routes:
 tracker:
   kind: none                  # code route only, so no tickets
 
+crawl:
+  by_design:                  # denis, 17 Dec (triage: three noindex lines dismissed)
+    - match: /ingredients/*/cocktails*
+      rules: [noindex, x_robots_noindex]
+      reason: the ingredient drink lists and their later pages are noindex, follow on purpose (October redesign spec, site PR #52); each recipe has its own indexed page
+
 limits:
   jobs_per_run: 5
   research_usd_per_run: 1     # DataForSEO; the weekly AI check is $0.29 (30 questions)
