@@ -18,7 +18,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /fiber/calculator/
 - Evidence: 'fiber calculator' volume 2,800, KD 2, CPC $0.80, traffic potential 600 (Ahrefs, 17 Dec 2026). 'fiber intake calculator' (300, TP 600) and 'how much fiber per day calculator' (40, TP 200) share 4 to 6 of their top 10 pages with it, so one page covers all three (Ahrefs serp_overlap, 17 Dec 2026). Th…
 - Thinker: do. People who count fiber are the app's likely buyers, and the site already holds 49 foods with sourced amounts a calculator can use. Needs a person's yes on the tool state rules: tool states stay noindex, the bare /fiber/calculator/ page is indexable.
-- Verdict: 
+- Verdict: do
 - Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:fiber calculator
 
@@ -30,7 +30,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /get-settle/ or a new /compare/ page
 - Evidence: 'symptom tracker app' volume 400, KD 27, CPC $1.10, traffic potential 1,400; 'food and symptom tracker app' volume 50, KD 1, CPC $0.70 (Ahrefs, 17 Dec 2026). Competitors earn from these: bearable.app ranks 1 for 'symptom tracker app' (est. 78 visits a month), mysymptoms.net and bowelle.com rank 1 f…
 - Thinker: later. This is the money search but the site cannot show proof yet: the business context has no 'Why buyers choose it' section (see question 01). A comparison page built without proof would repeat what the competitors say. Build it after that section is confirmed.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:new-page:symptom tracker app (and food and symptom tracker app)
 
@@ -42,7 +42,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Path: /poop-tracker/
 - Evidence: volume 400, KD 24, CPC $0.40, traffic potential 300 (Ahrefs, 17 Dec 2026). plopdiary.com ranks 1 for it (est. 38 visits a month). Top organic results are App Store and Google Play listings, then plopdiary.com (Ahrefs serp, 17 Dec 2026). 'bristol stool chart' was dismissed by denis on 17 Dec, so a p…
 - Thinker: later. App listings fill the top, so a web page is hard to place, and the search sits on the edge of what denis already ruled out. Check again once the App Store listing exists to compare against.
-- Verdict: 
+- Verdict: later
 - Reason: Reopened 17 Dec: sized with Google Ads volumes; decide again on Ahrefs numbers (denis)
 - Key: idea:new-page:poop tracker app
 
@@ -53,7 +53,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: Settle is named in ChatGPT answers about fiber, but almost not at all in Google AI Overviews
 - Evidence: ChatGPT: settleyourgut.com 66 mentions (49% of the four sites compared), cara.care 64 (47%), mysymptoms.net 3, bowelle.com 3. AI Overviews: cara.care 887 (92%), mysymptoms.net 52 (5%), bowelle.com 27 (3%), settleyourgut.com 1 (DataForSEO LLM mentions, 17 Dec 2026, $0.20). Other pages cited beside t…
 - Thinker: later. The reference pages are already working in ChatGPT. The gap is Google's AI Overviews, which need the pages to rank first. Re-read after the improve step has run a month.
-- Verdict: 
+- Verdict: later
 - Reason: 
 - Key: idea:ai:settle is named in chatgpt answers about fiber, but almost not at all in google ai overviews
 
@@ -64,7 +64,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Suggestion: https://www.saashub.com/cara-care-alternatives
 - Evidence: Domain rank 79, dofollow, links cara.care and mysymptoms.net, not Settle (DataForSEO link_gap, 17 Dec 2026).
 - Thinker: do. A free directory listing is cheap, high rank and fits a new app that has no links yet. Page not read here; check that Settle can be added before asking a person to do it.
-- Verdict: 
+- Verdict: do
 - Reason: 
 - Key: idea:link:https://www.saashub.com/cara-care-alternatives
 
