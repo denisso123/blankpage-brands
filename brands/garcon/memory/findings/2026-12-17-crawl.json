@@ -5,38 +5,44 @@
   "ran": true,
   "complete": false,
   "first": false,
-  "pages": 6753,
+  "pages": 6409,
   "left_out": [
     {
       "what": "parts of the crawl",
-      "reason": "Left 242 query-string variants unqueued after 5 variants of the same path, so tracking parameters do not fill the crawl."
+      "reason": "Left 146 query-string variants unqueued after 5 variants of the same path, so tracking parameters do not fill the crawl. Stopped 124 queued URLs because the origin stayed slow. This is incomplete crawl evidence, not a failed URL check."
     }
   ],
   "count": {
-    "in": 8924,
+    "in": 7673,
     "filed": 0,
-    "skipped": 8157,
-    "known": 767
+    "skipped": 7649,
+    "known": 24
   },
   "counts": {
     "new": 0,
-    "still_open": 767,
+    "still_open": 24,
     "fixed": 0,
-    "not_checked": 0,
+    "not_checked": 320,
     "capped": 0
   },
   "ignored": {},
   "on_purpose": {
-    "noindexed_twins": 1356,
-    "by_design": {}
+    "noindexed_twins": 776,
+    "by_design": {
+      "/ingredients/*/cocktails*": {
+        "count": 423,
+        "reason": "the ingredient drink lists and their later pages are noindex, follow on purpose (October redesign spec, site PR"
+      }
+    }
   },
   "issues": {
-    "added": 14,
-    "found_again": 486,
-    "closed": 0,
+    "added": 24,
+    "found_again": 0,
+    "closed": 14,
     "not_checked": 0,
-    "held_back": 267,
-    "open_jobs": 14,
+    "held_back": 0,
+    "open_jobs": 24,
+    "forgotten": 486,
     "written": true
   },
   "new": [],

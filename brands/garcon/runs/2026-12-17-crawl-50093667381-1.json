@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "brand": "garcon",
+  "job": "crawl",
+  "scheduledFor": "2026-12-17",
+  "trigger": "manual",
+  "dryRun": true,
+  "runId": "50093667381",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/50093667381",
+  "startedAt": "2026-12-17T15:52:40.161Z",
+  "finishedAt": "2026-12-17T16:20:31.069Z",
+  "status": "partial",
+  "steps": [
+    {
+      "name": "restore-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    },
+    {
+      "name": "install-plugins",
+      "state": "ok",
+      "covered": {
+        "plugins": 1
+      }
+    },
+    {
+      "name": "crawl",
+      "state": "partial",
+      "covered": {
+        "pages": 6409
+      },
+      "leftOut": [
+        {
+          "what": "270 pages",
+          "reason": "skipped by the crawler (robots.txt, filters or depth)"
+        },
+        {
+          "what": "the rest of the crawl",
+          "reason": "crawl partial"
+        }
+      ]
+    },
+    {
+      "name": "findings",
+      "state": "partial",
+      "leftOut": [
+        {
+          "what": "parts of the crawl",
+          "reason": "Left 146 query-string variants unqueued after 5 variants of the same path, so tracking parameters do not fill the crawl. Stopped 124 queued URLs because the origin stayed slow. This is incomplete crawl evidence, not a failed URL check."
+        }
+      ]
+    },
+    {
+      "name": "verdicts",
+      "state": "partial",
+      "covered": {
+        "verdicts": 22,
+        "marked": 462,
+        "added_back": 462,
+        "pages": 0
+      },
+      "leftOut": [
+        {
+          "what": "27 decided jobs from the triage file",
+          "reason": "not added back: the issues list is at its cap of 500"
+        },
+        {
+          "what": "the verdict \"dismiss\" on \"Full 'all drinks with this ingredient' lists kept out of Google on purpose (151 jobs)\"",
+          "reason": "not applied to 24 of its 151 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"do\" on \"The cherry syrup page links to a cherry page that does not exist (2 jobs)\"",
+          "reason": "not applied to 2 of its 2 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"later\" on \"Shandygaff recipe: 10 views a month at position 11, no clicks (1 job)\"",
+          "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the idea \"does baileys go bad\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"wedding alcohol calculator\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"cocktail finder / cocktails by ingredients\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"https://www.siteprice.org/competitors/cocktailpartyapp.com\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"https://www.selectinet.com/categories/Top/Home/Cooking/Beverages/Cocktails/Collections_and_Indexes/\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"https://lewuxian.com/18507/make-me-a-cocktail\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"mocktail recipes\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"cocktail app\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"liquor.com and diffordsguide.com are the sources AI cites\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"https://www.saashub.com/best-drinking-software\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"https://www.ceriselle.org/our-cocktail-cabinet-essentials/\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"https://mirmgate.com.au/c-calculator/cocktail-calculator.html\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        },
+        {
+          "what": "the idea \"https://www.thedailymeal.com/1127020/intense-cocktails-over-40-abv/\"",
+          "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+        }
+      ]
+    },
+    {
+      "name": "save-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "search-console",
+      "state": "ok"
+    },
+    {
+      "name": "google-analytics",
+      "state": "absent"
+    },
+    {
+      "name": "posthog",
+      "state": "ok"
+    }
+  ],
+  "covered": {
+    "pages": 6409
+  },
+  "leftOut": [
+    {
+      "what": "270 pages",
+      "reason": "skipped by the crawler (robots.txt, filters or depth)"
+    },
+    {
+      "what": "the rest of the crawl",
+      "reason": "crawl partial"
+    },
+    {
+      "what": "parts of the crawl",
+      "reason": "Left 146 query-string variants unqueued after 5 variants of the same path, so tracking parameters do not fill the crawl. Stopped 124 queued URLs because the origin stayed slow. This is incomplete crawl evidence, not a failed URL check."
+    },
+    {
+      "what": "27 decided jobs from the triage file",
+      "reason": "not added back: the issues list is at its cap of 500"
+    },
+    {
+      "what": "the verdict \"dismiss\" on \"Full 'all drinks with this ingredient' lists kept out of Google on purpose (151 jobs)\"",
+      "reason": "not applied to 24 of its 151 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"do\" on \"The cherry syrup page links to a cherry page that does not exist (2 jobs)\"",
+      "reason": "not applied to 2 of its 2 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"later\" on \"Shandygaff recipe: 10 views a month at position 11, no clicks (1 job)\"",
+      "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the idea \"does baileys go bad\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"wedding alcohol calculator\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"cocktail finder / cocktails by ingredients\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"https://www.siteprice.org/competitors/cocktailpartyapp.com\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"https://www.selectinet.com/categories/Top/Home/Cooking/Beverages/Cocktails/Collections_and_Indexes/\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"https://lewuxian.com/18507/make-me-a-cocktail\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"mocktail recipes\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"cocktail app\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"liquor.com and diffordsguide.com are the sources AI cites\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"https://www.saashub.com/best-drinking-software\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"https://www.ceriselle.org/our-cocktail-cabinet-essentials/\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"https://mirmgate.com.au/c-calculator/cocktail-calculator.html\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    },
+    {
+      "what": "the idea \"https://www.thedailymeal.com/1127020/intense-cocktails-over-40-abv/\"",
+      "reason": "INVALID_INPUT: The list for sc-domain:fixmeadrinkapp.com already keeps 500. Nothing was marked."
+    }
+  ],
+  "spendUsd": 0,
+  "spend": [],
+  "waiting": [],
+  "error": null,
+  "count": {
+    "in": 7673,
+    "filed": 0,
+    "skipped": 7649,
+    "known": 24
+  }
+}
