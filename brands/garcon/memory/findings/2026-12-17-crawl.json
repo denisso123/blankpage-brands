@@ -13,9 +13,9 @@
     }
   ],
   "count": {
-    "in": 8927,
+    "in": 8924,
     "filed": 0,
-    "skipped": 8160,
+    "skipped": 8157,
     "known": 767
   },
   "counts": {
@@ -31,12 +31,12 @@
     "by_design": {}
   },
   "issues": {
-    "added": 487,
-    "found_again": 13,
+    "added": 14,
+    "found_again": 486,
     "closed": 0,
     "not_checked": 0,
     "held_back": 267,
-    "open_jobs": 500,
+    "open_jobs": 14,
     "written": true
   },
   "new": [],

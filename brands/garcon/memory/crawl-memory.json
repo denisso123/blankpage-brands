@@ -1,6 +1,6 @@
 {
  "version": 1,
- "crawled_at": "2026-12-17T12:17:29.151Z",
+ "crawled_at": "2026-12-17T14:39:50.750Z",
  "complete": false,
  "pages": 6753,
  "findings": [
@@ -5377,9 +5377,9 @@
  "low_counts": {
   "redirected_url": 15,
   "hsts_missing": 6746,
+  "slow_response": 10,
   "title_too_short": 23,
   "canonicalized_page": 5,
-  "slow_response": 13,
   "llms_txt_missing": 1,
   "markdown_missing": 1
  }
