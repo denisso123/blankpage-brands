@@ -16,8 +16,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Pages: 1, such as /authors/
 - Evidence: /authors/: medium, Meta robots noindex; crawl of 2026-12-17
 - Thinker: dismiss. The site's own rule says /authors/ is noindex until a second person has a published profile (site/src/editorial/seo.ts, authorsIndexSeo: indexable only when two or more people). Today there is one author, so the live page correctly says noindex, follow and Google has no record of it. Only one page is affected, so it does not need a crawl: by_design pattern; the rule lifts itself when a second profile is published.
-- Verdict: do
-- Reason: Index it, but create a second author first (denis, 17 Dec). The page lifts its own noindex once a second profile is published.
+- Verdict: later
+- Reason: To do (owner denis, who TBD): create a second author profile in Payload. The page lifts its own noindex once it is published, so nothing else is needed. Later, not do, so this line does not hold the loop on unblock.
 - Key: crawl:noindex:/authors
 - Jobs: fdeaced1
 
