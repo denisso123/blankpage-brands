@@ -5,7 +5,7 @@ key: cutremur
 name: Cutremur România
 domain: cutremurromania.ro
 country: ROU                  # Romania; AI checks ask from Romania, in Romanian
-mode: dry-run                 # new brands start in dry run
+mode: live                    # denis, 18 Dec: the loop's changes ship as one pull request on the site repo; a person merges
 paused: false
 
 runs:
@@ -28,6 +28,7 @@ secrets:
   posthog: POSTHOG_API_KEY            # one key for all our PostHog projects
   ahrefs: AHREFS_API_KEY
   site_code: CUTREMUR_SITE_DEPLOY_KEY # read-only deploy key on denisso123/cutremur-romania
+  site_write: CUTREMUR_SITE_WRITE_TOKEN # fine-grained token, denisso123/cutremur-romania only: Contents + Pull requests read and write (ours/ship)
 
 routes:
   default: code               # every page ships by pull request
