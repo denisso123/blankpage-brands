@@ -20,6 +20,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. Fits the goal of normal-day readers and the live data nobody else on page one explains. Sits on the data the site already has: list of the nearest recent quakes with distances, readable without JavaScript, geolocation as an enhancement. Needs a yes (question 2).
 - Verdict: do
 - Reason: 
+- Follow-up: brief waits for your verdict (briefs/cutremur-in-apropiere.md)
 - Key: idea:new-page:cutremur în apropiere
 
 ### 2. PAD price: improve the existing guide, not a new page
@@ -67,6 +68,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. News desks are the site's journalist audience. Offer the free embed and the felt-reports data. Read the page and its author before writing to them.
 - Verdict: do
 - Reason: 
+- Follow-up: draft waits for you to send (outreach/cotidianul-ro-actualizare-cel-mai-puternic-cutremur-din-aces.md)
 - Key: idea:link:https://www.cotidianul.ro/actualizare-cel-mai-puternic-cutremur-din-acest-an-57-grade/
 
 ### 6. A 1940 quake article that links two rivals
@@ -78,6 +80,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. The site has a page on the 10 November 1940 quake (/cutremure-istorice/1940), a natural reader resource for this article. Read the page first.
 - Verdict: do
 - Reason: 
+- Follow-up: draft waits for you to send (outreach/descoperiri-ro-cutremurul-din-10-noiembrie-1940-de-la-vrance.md)
 - Key: idea:link:https://descoperiri.ro/exploreaza/articol/cutremurul-din-10-noiembrie-1940-de-la-vrancea-la-prabusirea-blocului-carlton/
 
 ### 7. AI Overviews mention the site far less than INFP
@@ -100,6 +103,7 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Thinker: do. Keep it as it is: do not change this page without checking AI answers first. It works.
 - Verdict: do
 - Reason: 
+- Follow-up: draft to write
 - Key: idea:ai:https://cutremurromania.ro/alerta-cutremur
 
 ### 9. ChatGPT does not cite the site for 'last quake'
