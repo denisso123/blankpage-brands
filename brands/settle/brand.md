@@ -6,7 +6,7 @@ key: settle
 name: Settle
 domain: settleyourgut.com
 country: USA
-mode: dry-run                 # new brands start in dry run
+mode: live                    # denis, 18 Dec: the loop's changes ship as a PR (code) and Payload drafts (content)
 paused: false
 
 runs:
@@ -29,6 +29,8 @@ secrets:
   posthog: POSTHOG_API_KEY     # the same personal key reads Settle's project (denis, 14 Dec)
   ahrefs: AHREFS_API_KEY
   site_code: SETTLE_SITE_DEPLOY_KEY   # read-only deploy key on denisso123/settle-web
+  site_write: SETTLE_SITE_WRITE_TOKEN # fine-grained token, settle-web only: Contents + Pull requests read and write (ours/ship)
+  cms: SETTLE_CMS_ACCOUNT             # Payload robot editor (maintainer: saves drafts, can't publish)
 
 routes:
   default: content            # page copy (titles, descriptions, intros, guides, home) lives in Payload
