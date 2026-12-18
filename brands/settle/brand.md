@@ -36,6 +36,11 @@ routes:
   default: content            # page copy (titles, descriptions, intros, guides, home) lives in Payload
   content:
     cms: payload              # Payload CMS inside settle-web; denis approves each release
+    gate_check: [pages]       # each draft is checked against settle-web's publish gates (POST /api/pages/:id/gates/)
+    locked:                   # denis, 18 Dec: the presentation gate pins these
+      - match: /foods/*/
+        fields: [copy.title, copy.h1]
+        reason: food page titles and H1s follow the reviewed query phrase (presentation gate, 09-page-specs); also covers category pages, to be safe
   code:
     repo: denisso123/settle-web   # templates and layout; the loop also reads the code from here
 
