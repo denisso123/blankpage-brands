@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "brand": "cutremur",
+  "job": "followups",
+  "scheduledFor": "2026-12-18",
+  "trigger": "manual",
+  "dryRun": false,
+  "runId": "50273455743",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/50273455743",
+  "startedAt": "2026-12-18T10:11:29Z",
+  "finishedAt": "2026-12-18T10:16:57.849Z",
+  "status": "partial",
+  "steps": [
+    {
+      "name": "followups",
+      "state": "partial",
+      "covered": {
+        "files": 3,
+        "states": 4,
+        "ahrefs_units": 9038
+      },
+      "leftOut": [
+        {
+          "what": "1 follow-ups",
+          "reason": "not written this run"
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "covered": {},
+  "leftOut": [
+    {
+      "what": "1 follow-ups",
+      "reason": "not written this run"
+    }
+  ],
+  "spendUsd": 0.0571,
+  "spend": [
+    {
+      "source": "claude-subscription",
+      "usd": 0
+    },
+    {
+      "source": "dataforseo",
+      "usd": 0.0571
+    },
+    {
+      "source": "ahrefs-subscription",
+      "usd": 0
+    }
+  ],
+  "waiting": [],
+  "error": null
+}
