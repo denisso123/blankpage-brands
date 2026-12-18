@@ -3,8 +3,8 @@
 - Keys: idea:new-page:cutremur în apropiere
 - Path: /cutremur-in-apropiere
 - Type: guide (a live list page; the context's "Content types" are not defined, so this is the closest fit)
-- Verdict:
-- Reason:
+- Verdict: drop
+- Reason: a separate near-me page would compete with the home page, which already ranks for this search (denis, 18 Dec). The home page carries this demand instead: its approved task adds a block near the top that answers "a fost cutremur acum" and links the county pages.
 
 Answer with build, change (say what in Reason) or drop (Reason needed), then merge.
 
