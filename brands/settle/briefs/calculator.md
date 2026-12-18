@@ -3,8 +3,8 @@
 - Keys: idea:new-page:fiber calculator
 - Path: /fiber/calculator/
 - Type: tool (a new tool page beside the fiber lists under /fiber/)
-- Verdict:
-- Reason:
+- Verdict: build
+- Reason: denis, 18 Dec (PR 29 comment). Build on top of the existing /fiber/compare/ tool (earlier decision); bare page indexable, tool states noindex.
 
 Answer with build, change (say what in Reason) or drop (Reason needed), then merge.
 
