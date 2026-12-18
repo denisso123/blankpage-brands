@@ -57,6 +57,10 @@ limits:
   index_per_day: 2000         # about 3 days to check every page
   audit_usd: 10               # onboarding audit, once (denis, 17 Dec)
   audit_ahrefs_units: 200000  # onboarding audit, once
+  brief_usd: 1                # follow-ups: the most one brief or AI recheck may cost (same as Settle and Garçon)
+  followups_usd_per_month: 5  # follow-ups: the most in a month
+  brief_ahrefs_units: 10000   # follow-ups: Ahrefs units per brief or recheck
+  followups_ahrefs_units_per_month: 100000  # follow-ups: Ahrefs units a month (5% of 2M)
 ---
 
 # Cutremur România
