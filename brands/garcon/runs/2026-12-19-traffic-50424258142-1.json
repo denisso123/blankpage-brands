@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "brand": "garcon",
+  "job": "traffic",
+  "scheduledFor": "2026-12-19",
+  "trigger": "schedule",
+  "dryRun": true,
+  "runId": "50424258142",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/50424258142",
+  "startedAt": "2026-12-19T01:27:06.966Z",
+  "finishedAt": "2026-12-19T01:27:09.925Z",
+  "status": "ok",
+  "steps": [
+    {
+      "name": "google-traffic",
+      "state": "ok",
+      "covered": {
+        "days": 14
+      }
+    },
+    {
+      "name": "bing-traffic",
+      "state": "ok"
+    },
+    {
+      "name": "posthog-traffic",
+      "state": "ok",
+      "covered": {
+        "events": 1
+      }
+    },
+    {
+      "name": "write-traffic",
+      "state": "ok"
+    }
+  ],
+  "sources": [
+    {
+      "name": "search-console",
+      "state": "ok"
+    },
+    {
+      "name": "bing",
+      "state": "ok"
+    },
+    {
+      "name": "posthog",
+      "state": "ok"
+    }
+  ],
+  "covered": {},
+  "leftOut": [],
+  "spendUsd": 0,
+  "spend": [],
+  "waiting": [],
+  "error": null
+}
