@@ -101,5 +101,3 @@ Earthquake days: one felt quake can outweigh a normal month. Judge rises and fal
 Not an official warning service: copy never says or hints that it is (112 and RO-Alert are the official channels).
 
 ## Pages to build
-
-- cutremur în apropiere /cutremur-in-apropiere

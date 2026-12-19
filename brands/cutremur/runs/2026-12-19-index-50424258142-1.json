@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "brand": "cutremur",
+  "job": "index",
+  "scheduledFor": "2026-12-19",
+  "trigger": "schedule",
+  "dryRun": true,
+  "runId": "50424258142",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/50424258142",
+  "startedAt": "2026-12-19T01:19:47.225Z",
+  "finishedAt": "2026-12-19T01:22:18.523Z",
+  "status": "partial",
+  "steps": [
+    {
+      "name": "restore-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    },
+    {
+      "name": "install-plugins",
+      "state": "off",
+      "reason": "index reads no plug-in sources"
+    },
+    {
+      "name": "index",
+      "state": "partial",
+      "covered": {
+        "urls": 2000,
+        "knownUrls": 5395
+      },
+      "leftOut": [
+        {
+          "what": "3,395 of 5,395 known URLs",
+          "reason": "past this run’s limit; they come in a later run"
+        }
+      ]
+    },
+    {
+      "name": "findings",
+      "state": "partial",
+      "leftOut": [
+        {
+          "what": "3395 of 5395 known pages",
+          "reason": "not asked about this run (stopped by the limit)"
+        }
+      ]
+    },
+    {
+      "name": "verdicts",
+      "state": "partial",
+      "covered": {
+        "verdicts": 25,
+        "marked": 12,
+        "added_back": 463,
+        "pages": 0,
+        "groups": 5,
+        "grouped_pages": 482,
+        "joined_dismissed": 0
+      },
+      "leftOut": [
+        {
+          "what": "34 decided jobs from the triage file",
+          "reason": "not added back: the issues list is at its cap of 500"
+        },
+        {
+          "what": "the verdict \"dismiss\" on \"Small quakes kept out of Google on purpose (467 jobs)\"",
+          "reason": "not applied to 4 of its 5 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"do\" on \"Home page: win more clicks for 'cutremur acum' searches (16 jobs)\"",
+          "reason": "not applied to 16 of its 16 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"do\" on \"Bucharest page: low click rate on 46,000 impressions (4 jobs)\"",
+          "reason": "not applied to 4 of its 4 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"later\" on \"November archive: old month, slow decay (2 jobs)\"",
+          "reason": "not applied to 2 of its 2 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"do\" on \"Iași page: low click rate on 20,000 impressions (2 jobs)\"",
+          "reason": "not applied to 2 of its 2 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"do\" on \"Vrancea page: close to page one for 'cutremur vrancea' (2 jobs)\"",
+          "reason": "not applied to 2 of its 2 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"later\" on \"One quake page ranking for the generic search on a quake day (1 job)\"",
+          "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"do\" on \"Brăila page: low click rate (1 job)\"",
+          "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"later\" on \"Brașov: one quiet search with no clicks (1 job)\"",
+          "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"do\" on \"Constanța page: low click rate (1 job)\"",
+          "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+        }
+      ]
+    },
+    {
+      "name": "save-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "search-console",
+      "state": "ok"
+    }
+  ],
+  "covered": {
+    "urls": 2000,
+    "knownUrls": 5395
+  },
+  "leftOut": [
+    {
+      "what": "3,395 of 5,395 known URLs",
+      "reason": "past this run’s limit; they come in a later run"
+    },
+    {
+      "what": "3395 of 5395 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    },
+    {
+      "what": "34 decided jobs from the triage file",
+      "reason": "not added back: the issues list is at its cap of 500"
+    },
+    {
+      "what": "the verdict \"dismiss\" on \"Small quakes kept out of Google on purpose (467 jobs)\"",
+      "reason": "not applied to 4 of its 5 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"do\" on \"Home page: win more clicks for 'cutremur acum' searches (16 jobs)\"",
+      "reason": "not applied to 16 of its 16 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"do\" on \"Bucharest page: low click rate on 46,000 impressions (4 jobs)\"",
+      "reason": "not applied to 4 of its 4 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"later\" on \"November archive: old month, slow decay (2 jobs)\"",
+      "reason": "not applied to 2 of its 2 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"do\" on \"Iași page: low click rate on 20,000 impressions (2 jobs)\"",
+      "reason": "not applied to 2 of its 2 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"do\" on \"Vrancea page: close to page one for 'cutremur vrancea' (2 jobs)\"",
+      "reason": "not applied to 2 of its 2 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"later\" on \"One quake page ranking for the generic search on a quake day (1 job)\"",
+      "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"do\" on \"Brăila page: low click rate (1 job)\"",
+      "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"later\" on \"Brașov: one quiet search with no clicks (1 job)\"",
+      "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"do\" on \"Constanța page: low click rate (1 job)\"",
+      "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+    }
+  ],
+  "spendUsd": 0,
+  "spend": [],
+  "waiting": [],
+  "error": null,
+  "count": {
+    "in": 2000,
+    "filed": 0,
+    "skipped": 2000,
+    "known": 0
+  }
+}
