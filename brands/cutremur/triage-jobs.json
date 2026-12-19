@@ -6474,6 +6474,19 @@
     "checked_at": "2026-12-17T15:18:37.715Z"
   },
   {
+    "id": "f56aae94",
+    "kind": "weekly-audit:title_duplicate",
+    "subject": "https://cutremurromania.ro/cutremur/26-ianuarie-2014-ora-21-06-serbia-2",
+    "evidence": "medium, Cutremur de 4,1 în Serbia, 26 ianuarie 2014, ora 21:06; crawl of 2026-12-17",
+    "mark": "open",
+    "marked_at": null,
+    "note": null,
+    "first_found": "2026-12-17T16:55:06.311Z",
+    "last_found": "2026-12-17T16:55:06.311Z",
+    "seen": "found",
+    "checked_at": "2026-12-17T16:55:06.311Z"
+  },
+  {
     "id": "f6713f76",
     "kind": "quick-wins",
     "subject": "\"a fost cutremur acum 2 minute\" on https://cutremurromania.ro/",
