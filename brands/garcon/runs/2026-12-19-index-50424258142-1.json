@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "brand": "garcon",
+  "job": "index",
+  "scheduledFor": "2026-12-19",
+  "trigger": "schedule",
+  "dryRun": true,
+  "runId": "50424258142",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/50424258142",
+  "startedAt": "2026-12-19T01:25:00.403Z",
+  "finishedAt": "2026-12-19T01:25:32.794Z",
+  "status": "partial",
+  "steps": [
+    {
+      "name": "restore-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    },
+    {
+      "name": "install-plugins",
+      "state": "off",
+      "reason": "index reads no plug-in sources"
+    },
+    {
+      "name": "index",
+      "state": "partial",
+      "covered": {
+        "urls": 2000,
+        "knownUrls": 5956
+      },
+      "leftOut": [
+        {
+          "what": "3,956 of 5,956 known URLs",
+          "reason": "past this run’s limit; they come in a later run"
+        }
+      ]
+    },
+    {
+      "name": "findings",
+      "state": "partial",
+      "leftOut": [
+        {
+          "what": "3956 of 5956 known pages",
+          "reason": "not asked about this run (stopped by the limit)"
+        }
+      ]
+    },
+    {
+      "name": "verdicts",
+      "state": "partial",
+      "covered": {
+        "verdicts": 22,
+        "marked": 15,
+        "added_back": 471,
+        "pages": 0,
+        "groups": 9,
+        "grouped_pages": 1182,
+        "joined_dismissed": 0
+      },
+      "leftOut": [
+        {
+          "what": "18 decided jobs from the triage file",
+          "reason": "not added back: the issues list is at its cap of 500"
+        },
+        {
+          "what": "the verdict \"dismiss\" on \"Full 'all drinks with this ingredient' lists kept out of Google on purpose (151 jobs)\"",
+          "reason": "not applied to 15 of its 16 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"do\" on \"The cherry syrup page links to a cherry page that does not exist (2 jobs)\"",
+          "reason": "not applied to 2 of its 2 jobs: they are not in the issues list"
+        },
+        {
+          "what": "the verdict \"later\" on \"Shandygaff recipe: 10 views a month at position 11, no clicks (1 job)\"",
+          "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+        }
+      ]
+    },
+    {
+      "name": "save-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "search-console",
+      "state": "ok"
+    }
+  ],
+  "covered": {
+    "urls": 2000,
+    "knownUrls": 5956
+  },
+  "leftOut": [
+    {
+      "what": "3,956 of 5,956 known URLs",
+      "reason": "past this run’s limit; they come in a later run"
+    },
+    {
+      "what": "3956 of 5956 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    },
+    {
+      "what": "18 decided jobs from the triage file",
+      "reason": "not added back: the issues list is at its cap of 500"
+    },
+    {
+      "what": "the verdict \"dismiss\" on \"Full 'all drinks with this ingredient' lists kept out of Google on purpose (151 jobs)\"",
+      "reason": "not applied to 15 of its 16 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"do\" on \"The cherry syrup page links to a cherry page that does not exist (2 jobs)\"",
+      "reason": "not applied to 2 of its 2 jobs: they are not in the issues list"
+    },
+    {
+      "what": "the verdict \"later\" on \"Shandygaff recipe: 10 views a month at position 11, no clicks (1 job)\"",
+      "reason": "not applied to 1 of its 1 jobs: they are not in the issues list"
+    }
+  ],
+  "spendUsd": 0,
+  "spend": [],
+  "waiting": [],
+  "error": null,
+  "count": {
+    "in": 2000,
+    "filed": 1,
+    "skipped": 1999,
+    "known": 0
+  }
+}

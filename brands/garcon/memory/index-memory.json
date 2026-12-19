@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T01:31:59.094Z",
+ "updated_at": "2026-12-19T01:25:21.786Z",
  "pages": [
   {
    "url": "https://fixmeadrinkapp.com/",
@@ -19900,6 +19900,17 @@
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-17T01:20:01.881Z"
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/darlington-f648ee73-bcae-442a-a8dc-760fe67fcab0",
+   "label": "check",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-19T01:25:19.185Z",
+   "status": 429,
+   "redirects_to": null,
+   "in_sitemap": false,
+   "first_problem": "2026-12-19T01:25:19.185Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/dartagnan",
