@@ -6,7 +6,7 @@ key: garcon
 name: Garçon
 domain: fixmeadrinkapp.com
 country: USA
-mode: dry-run                 # new brands start in dry run
+mode: live                    # denis, 18 Dec: the loop's changes ship as one pull request on the site repo; a person merges
 paused: false
 
 runs:
@@ -28,6 +28,7 @@ secrets:
   posthog: POSTHOG_API_KEY
   ahrefs: AHREFS_API_KEY
   site_code: GARCON_SITE_DEPLOY_KEY   # read-only deploy key on nicolaide-dev/fix-me-a-drink-web
+  site_write: GARCON_SITE_WRITE_TOKEN # fine-grained token, nicolaide-dev/fix-me-a-drink-web only: Contents + Pull requests read and write (ours/ship)
 
 routes:
   default: code               # all Garçon pages ship by pull request
