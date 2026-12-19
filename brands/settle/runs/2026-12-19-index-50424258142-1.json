@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "brand": "settle",
+  "job": "index",
+  "scheduledFor": "2026-12-19",
+  "trigger": "schedule",
+  "dryRun": true,
+  "runId": "50424258142",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/50424258142",
+  "startedAt": "2026-12-19T01:19:52.063Z",
+  "finishedAt": "2026-12-19T01:20:09.908Z",
+  "status": "ok",
+  "steps": [
+    {
+      "name": "restore-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    },
+    {
+      "name": "install-plugins",
+      "state": "off",
+      "reason": "index reads no plug-in sources"
+    },
+    {
+      "name": "index",
+      "state": "ok",
+      "covered": {
+        "urls": 71,
+        "knownUrls": 71
+      }
+    },
+    {
+      "name": "findings",
+      "state": "ok"
+    },
+    {
+      "name": "verdicts",
+      "state": "ok",
+      "covered": {
+        "verdicts": 16,
+        "marked": 0,
+        "added_back": 0,
+        "pages": 0,
+        "groups": 0,
+        "grouped_pages": 0,
+        "joined_dismissed": 0
+      }
+    },
+    {
+      "name": "save-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "search-console",
+      "state": "ok"
+    }
+  ],
+  "covered": {
+    "urls": 71,
+    "knownUrls": 71
+  },
+  "leftOut": [],
+  "spendUsd": 0,
+  "spend": [],
+  "waiting": [],
+  "error": null,
+  "count": {
+    "in": 71,
+    "filed": 1,
+    "skipped": 70,
+    "known": 0
+  }
+}

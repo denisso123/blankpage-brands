@@ -1,0 +1,62 @@
+{
+  "check": "index",
+  "site": "sc-domain:settleyourgut.com",
+  "date": "2026-12-19",
+  "ran": true,
+  "complete": true,
+  "answered": 71,
+  "asked_now": 1,
+  "known": 71,
+  "left_out": [],
+  "count": {
+    "in": 71,
+    "filed": 1,
+    "skipped": 70,
+    "known": 0
+  },
+  "first": false,
+  "counts": {
+    "dropped": 0,
+    "new": 1,
+    "still_open": 0,
+    "fixed": 0
+  },
+  "issues": {
+    "added": 3,
+    "found_again": 0,
+    "closed": 0,
+    "not_checked": 0,
+    "held_back": 0,
+    "open_jobs": 3,
+    "forgotten": 0,
+    "groups": {
+      "groups": 0,
+      "pages": 0,
+      "created": [],
+      "joined": [],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [],
+  "new": [
+    {
+      "url": "https://settleyourgut.com/fiber/calculator/",
+      "label": "check",
+      "reason": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-19T01:20:09.046Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-19T01:20:09.046Z",
+      "state": "new"
+    }
+  ]
+}

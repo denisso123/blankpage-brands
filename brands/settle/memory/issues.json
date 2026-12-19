@@ -3,6 +3,45 @@
   "sites": {
     "sc-domain:settleyourgut.com": [
       {
+        "id": "6d75df89",
+        "kind": "index-unseen:discovered",
+        "subject": "https://settleyourgut.com/guides/soluble-vs-insoluble-fiber/",
+        "evidence": "Discovered - currently not indexed, asked 2026-12-14, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:20:09.879Z",
+        "last_found": "2026-12-19T01:20:09.879Z",
+        "seen": "found",
+        "checked_at": "2026-12-19T01:20:09.879Z"
+      },
+      {
+        "id": "fe153185",
+        "kind": "index-unseen:unknown",
+        "subject": "https://settleyourgut.com/fiber/calculator/",
+        "evidence": "URL is unknown to Google, asked 2026-12-19, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:20:09.879Z",
+        "last_found": "2026-12-19T01:20:09.879Z",
+        "seen": "found",
+        "checked_at": "2026-12-19T01:20:09.879Z"
+      },
+      {
+        "id": "adbad6ee",
+        "kind": "index-unseen:unknown",
+        "subject": "https://settleyourgut.com/legal/subscription-terms",
+        "evidence": "URL is unknown to Google, asked 2026-12-14, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:20:09.879Z",
+        "last_found": "2026-12-19T01:20:09.879Z",
+        "seen": "found",
+        "checked_at": "2026-12-19T01:20:09.879Z"
+      },
+      {
         "id": "866fa7b7",
         "kind": "quick-wins",
         "subject": "\"how much fiber in a bag of popcorn\" on https://settleyourgut.com/foods/popcorn/",

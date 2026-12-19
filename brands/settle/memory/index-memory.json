@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T01:20:09.577Z",
+ "updated_at": "2026-12-19T01:20:09.879Z",
  "pages": [
   {
    "url": "http://settleyourgut.com/legal/subscription-terms.html",
@@ -78,6 +78,17 @@
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": null
+  },
+  {
+   "url": "https://settleyourgut.com/fiber/calculator/",
+   "label": "check",
+   "reason": "URL is unknown to Google",
+   "verdict": "NEUTRAL",
+   "inspected_at": "2026-12-19T01:20:09.046Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": "2026-12-19T01:20:09.046Z"
   },
   {
    "url": "https://settleyourgut.com/fiber/insoluble-foods/",
