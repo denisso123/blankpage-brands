@@ -1,0 +1,147 @@
+{
+  "schema": "traffic-findings/1",
+  "brand": "cutremur",
+  "name": "Cutremur România",
+  "run_day": "2026-12-20",
+  "day": "2026-12-15",
+  "calendar": "America/Los_Angeles",
+  "windows": {
+    "day": {
+      "start": "2026-12-15",
+      "end": "2026-12-15"
+    },
+    "same_day_last_week": {
+      "start": "2026-12-08",
+      "end": "2026-12-08"
+    },
+    "last_7": {
+      "start": "2026-12-09",
+      "end": "2026-12-15"
+    },
+    "previous_7": {
+      "start": "2026-12-02",
+      "end": "2026-12-08"
+    }
+  },
+  "search_console": {
+    "state": "ok",
+    "property": "sc-domain:cutremurromania.ro",
+    "day": {
+      "clicks": 265,
+      "impressions": 11261
+    },
+    "same_day_last_week": {
+      "clicks": 133,
+      "impressions": 7220
+    },
+    "last_7": {
+      "clicks": 1411,
+      "impressions": 79106
+    },
+    "previous_7": {
+      "clicks": 1280,
+      "impressions": 56473
+    },
+    "change": {
+      "day_vs_same_day_last_week": {
+        "clicks": 99.2,
+        "impressions": 56
+      },
+      "last_7_vs_previous_7": {
+        "clicks": 10.2,
+        "impressions": 40.1
+      }
+    },
+    "spike_days": [
+      {
+        "date": "2026-12-02",
+        "why": "after"
+      },
+      {
+        "date": "2026-12-03",
+        "why": "after"
+      },
+      {
+        "date": "2026-12-04",
+        "why": "after"
+      },
+      {
+        "date": "2026-12-05",
+        "why": "after"
+      },
+      {
+        "date": "2026-12-11",
+        "why": "spike"
+      }
+    ]
+  },
+  "bing": {
+    "state": "ok",
+    "site": "https://cutremurromania.ro/",
+    "bing_last_day": "2026-12-17",
+    "day": {
+      "clicks": 12,
+      "impressions": 228
+    },
+    "same_day_last_week": {
+      "clicks": 8,
+      "impressions": 95
+    },
+    "last_7": {
+      "clicks": 48,
+      "impressions": 963
+    },
+    "previous_7": {
+      "clicks": 52,
+      "impressions": 791
+    }
+  },
+  "posthog": {
+    "state": "ok",
+    "project": 286971,
+    "unit": "events",
+    "events": [
+      {
+        "event": "alert_subscribed",
+        "day": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "same_day_last_week": {
+          "all": 2,
+          "from_organic_search": 1
+        },
+        "last_7": {
+          "all": 4,
+          "from_organic_search": 2
+        },
+        "previous_7": {
+          "all": 11,
+          "from_organic_search": 6
+        }
+      },
+      {
+        "event": "affiliate_click",
+        "day": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "same_day_last_week": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "last_7": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "previous_7": {
+          "all": 0,
+          "from_organic_search": 0
+        }
+      }
+    ],
+    "none_in_14_days": [
+      "affiliate_click"
+    ]
+  }
+}
