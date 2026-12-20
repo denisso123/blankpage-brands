@@ -1,0 +1,154 @@
+{
+  "check": "index",
+  "site": "sc-domain:fixmeadrinkapp.com",
+  "date": "2026-12-20",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 7,
+  "known": 5963,
+  "left_out": [
+    {
+      "what": "3963 of 5963 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 7,
+    "skipped": 1993,
+    "known": 0
+  },
+  "first": false,
+  "counts": {
+    "dropped": 0,
+    "new": 7,
+    "still_open": 0,
+    "fixed": 0
+  },
+  "issues": {
+    "added": 2,
+    "found_again": 11,
+    "closed": 0,
+    "not_checked": 0,
+    "held_back": 0,
+    "open_jobs": 13,
+    "forgotten": 0,
+    "groups": {
+      "groups": 10,
+      "pages": 1187,
+      "created": [
+        {
+          "subject": "https://fixmeadrinkapp.com/studies/*",
+          "mark": "open"
+        }
+      ],
+      "joined": [
+        {
+          "group": "https://fixmeadrinkapp.com/studies/*",
+          "pages": 5,
+          "examples": [
+            "/studies/bars-per-person-by-state",
+            "/studies/cocktail-price-tracker",
+            "/studies/holiday-cocktails-by-state"
+          ]
+        }
+      ],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [],
+  "new": [
+    {
+      "url": "https://fixmeadrinkapp.com/authors/garcon",
+      "label": "check",
+      "reason": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-20T01:20:11.319Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-20T01:20:11.319Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/studies",
+      "label": "check",
+      "reason": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-20T01:20:11.856Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-20T01:20:11.856Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/studies/bars-per-person-by-state",
+      "label": "check",
+      "reason": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-20T01:20:11.829Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-20T01:20:11.829Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/studies/cocktail-price-tracker",
+      "label": "check",
+      "reason": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-20T01:20:11.701Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-20T01:20:11.701Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/studies/holiday-cocktails-by-state",
+      "label": "check",
+      "reason": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-20T01:20:11.838Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-20T01:20:11.838Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/studies/mocktails-by-state",
+      "label": "check",
+      "reason": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-20T01:20:12.056Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-20T01:20:12.056Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/studies/new-years-toast-by-state",
+      "label": "check",
+      "reason": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-20T01:20:11.938Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-20T01:20:11.938Z",
+      "state": "new"
+    }
+  ]
+}

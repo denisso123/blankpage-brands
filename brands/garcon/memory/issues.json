@@ -11,9 +11,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "a73cda11",
@@ -24,9 +24,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "06a2dbdd",
@@ -37,9 +37,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "c9418644",
@@ -50,9 +50,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "3893d57d",
@@ -63,9 +63,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "e6ab6aaa",
@@ -76,9 +76,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "ac36bb38",
@@ -89,9 +89,22 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-20T01:20:12.270Z"
+      },
+      {
+        "id": "d33f5c7d",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/authors/garcon",
+        "evidence": "URL is unknown to Google, asked 2026-12-20, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
+        "seen": "found",
+        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "5b1c6672",
@@ -102,9 +115,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "686f178f",
@@ -115,9 +128,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "672fc284",
@@ -128,9 +141,35 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-20T01:20:12.270Z"
+      },
+      {
+        "id": "ca42648b",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/studies",
+        "evidence": "URL is unknown to Google, asked 2026-12-20, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
+        "seen": "found",
+        "checked_at": "2026-12-20T01:20:12.270Z"
+      },
+      {
+        "id": "94793372",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/studies/*",
+        "evidence": "5 pages, such as /studies/bars-per-person-by-state, /studies/cocktail-price-tracker, /studies/holiday-cocktails-by-state",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
+        "seen": "found",
+        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "e35c6c93",
@@ -144,6 +183,32 @@
         "last_found": "2026-12-17T16:20:15.434Z",
         "seen": "found",
         "checked_at": "2026-12-19T01:25:21.786Z"
+      },
+      {
+        "id": "2740fb9e",
+        "kind": "weekly-audit:broken_internal_link",
+        "subject": "https://fixmeadrinkapp.com/ingredients/cherry",
+        "evidence": "high, 404; linked from /ingredients/cherry-syrup; crawl of 2026-12-17",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-17T12:17:32.898Z",
+        "seen": "found",
+        "checked_at": "2026-12-17T12:17:32.898Z"
+      },
+      {
+        "id": "16f77494",
+        "kind": "weekly-audit:client_error",
+        "subject": "https://fixmeadrinkapp.com/ingredients/cherry",
+        "evidence": "high, 404; linked from /ingredients/cherry-syrup; crawl of 2026-12-17",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-17T12:17:32.898Z",
+        "seen": "found",
+        "checked_at": "2026-12-17T12:17:32.898Z"
       },
       {
         "id": "f48ddaad",
@@ -378,6 +443,19 @@
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
         "checked_at": "2026-12-17T16:20:15.434Z"
+      },
+      {
+        "id": "56489433",
+        "kind": "striking-distance",
+        "subject": "\"shandygaff drink\" on https://fixmeadrinkapp.com/recipes/shandygaff",
+        "evidence": "position 11.1, 10 impressions, 0 clicks, CTR 0%",
+        "mark": "dismissed",
+        "marked_at": "2026-12-20T01:20:13.258Z",
+        "note": "later until 2027-03-20",
+        "first_found": "2026-12-17T15:16:25.030Z",
+        "last_found": "2026-12-17T15:16:25.030Z",
+        "seen": "found",
+        "checked_at": "2026-12-17T15:16:25.030Z"
       },
       {
         "id": "9202a3ad",

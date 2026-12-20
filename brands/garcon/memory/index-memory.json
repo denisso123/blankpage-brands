@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T01:25:21.786Z",
+ "updated_at": "2026-12-20T01:20:12.270Z",
  "pages": [
   {
    "url": "https://fixmeadrinkapp.com/",
@@ -12,6 +12,17 @@
    "redirects_to": null,
    "in_sitemap": false,
    "first_problem": null
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/authors/garcon",
+   "label": "check",
+   "reason": "URL is unknown to Google",
+   "verdict": "NEUTRAL",
+   "inspected_at": "2026-12-20T01:20:11.319Z",
+   "status": 429,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": "2026-12-20T01:20:11.319Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/blog",
@@ -65517,6 +65528,72 @@
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-14T07:06:32.860Z"
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/studies",
+   "label": "check",
+   "reason": "URL is unknown to Google",
+   "verdict": "NEUTRAL",
+   "inspected_at": "2026-12-20T01:20:11.856Z",
+   "status": 429,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": "2026-12-20T01:20:11.856Z"
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/studies/bars-per-person-by-state",
+   "label": "check",
+   "reason": "URL is unknown to Google",
+   "verdict": "NEUTRAL",
+   "inspected_at": "2026-12-20T01:20:11.829Z",
+   "status": 429,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": "2026-12-20T01:20:11.829Z"
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/studies/cocktail-price-tracker",
+   "label": "check",
+   "reason": "URL is unknown to Google",
+   "verdict": "NEUTRAL",
+   "inspected_at": "2026-12-20T01:20:11.701Z",
+   "status": 429,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": "2026-12-20T01:20:11.701Z"
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/studies/holiday-cocktails-by-state",
+   "label": "check",
+   "reason": "URL is unknown to Google",
+   "verdict": "NEUTRAL",
+   "inspected_at": "2026-12-20T01:20:11.838Z",
+   "status": 429,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": "2026-12-20T01:20:11.838Z"
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/studies/mocktails-by-state",
+   "label": "check",
+   "reason": "URL is unknown to Google",
+   "verdict": "NEUTRAL",
+   "inspected_at": "2026-12-20T01:20:12.056Z",
+   "status": 429,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": "2026-12-20T01:20:12.056Z"
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/studies/new-years-toast-by-state",
+   "label": "check",
+   "reason": "URL is unknown to Google",
+   "verdict": "NEUTRAL",
+   "inspected_at": "2026-12-20T01:20:11.938Z",
+   "status": 429,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": "2026-12-20T01:20:11.938Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/support",
