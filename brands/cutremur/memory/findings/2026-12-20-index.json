@@ -1,0 +1,54 @@
+{
+  "check": "index",
+  "site": "sc-domain:cutremurromania.ro",
+  "date": "2026-12-20",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 1,
+  "known": 5395,
+  "left_out": [
+    {
+      "what": "3395 of 5395 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 1,
+    "skipped": 1999,
+    "known": 0
+  },
+  "first": false,
+  "counts": {
+    "dropped": 0,
+    "new": 0,
+    "still_open": 0,
+    "fixed": 0
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 6,
+    "closed": 0,
+    "not_checked": 0,
+    "held_back": 0,
+    "open_jobs": 6,
+    "forgotten": 1,
+    "groups": {
+      "groups": 4,
+      "pages": 19,
+      "created": [],
+      "joined": [],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [],
+  "new": []
+}

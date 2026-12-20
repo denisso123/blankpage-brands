@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T01:22:07.924Z",
+ "updated_at": "2026-12-20T01:21:18.721Z",
  "pages": [
   {
    "url": "http://cutremurromania.ro/",
@@ -22580,6 +22580,17 @@
    "reason": "Submitted and indexed",
    "verdict": "PASS",
    "inspected_at": "2026-12-14T15:57:30.751Z",
+   "status": 200,
+   "redirects_to": null,
+   "in_sitemap": true,
+   "first_problem": null
+  },
+  {
+   "url": "https://cutremurromania.ro/cutremur/19-decembrie-2026-ora-08-13-vaslui",
+   "label": "indexed",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-20T01:20:51.943Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
