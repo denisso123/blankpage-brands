@@ -10,7 +10,7 @@ mode: live                    # denis, 18 Dec: the loop's changes ship as one pu
 paused: false
 
 runs:
-  loop: false                 # thinker dry runs by hand first; on the clock once denis finds them useful
+  loop: true                  # denis, 21 Dec: on the clock (Mondays, one brand at a time after the report)
   ai-monthly: false           # needs a DataForSEO login (not set up yet)
 
 sources:
