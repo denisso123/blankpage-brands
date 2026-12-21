@@ -9,7 +9,7 @@ mode: live                    # denis, 18 Dec: the loop's changes ship as one pu
 paused: false
 
 runs:
-  loop: false                 # thinker dry runs by hand first
+  loop: true                  # denis, 21 Dec: on the clock (Mondays, one brand at a time after the report)
   ai-weekly: false            # paid; Romanian AI questions need denis's yes first
   ai-monthly: false           # paid
 

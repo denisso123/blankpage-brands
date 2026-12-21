@@ -10,7 +10,7 @@ mode: live                    # denis, 18 Dec: the loop's changes ship as a PR (
 paused: false
 
 runs:
-  loop: false                 # thinker stays off until denis turns it on
+  loop: true                  # denis, 21 Dec: on the clock (Mondays, one brand at a time after the report)
   ai-weekly: false            # paid check (DataForSEO); off until denis turns it on
   ai-monthly: false           # paid check (DataForSEO); off until denis turns it on
 
