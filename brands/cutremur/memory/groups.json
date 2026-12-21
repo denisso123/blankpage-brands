@@ -11,30 +11,30 @@
     "35d156d7": {
      "kind": "weekly-audit:title_duplicate",
      "subject": "https://cutremurromania.ro/cutremur/23-iunie-2014-ora-00-42-timis",
-     "evidence": "medium, Cutremur de 3,2 în Timiș, 23 iunie 2014, ora 00:42; crawl of 2026-12-17",
+     "evidence": "medium, Cutremur de 3,2 în Timiș, 23 iunie 2014, ora 00:42; crawl of 2026-12-21",
      "first_seen": "2026-12-17T12:57:17.044Z",
-     "last_seen": "2026-12-17T16:55:06.311Z"
+     "last_seen": "2026-12-21T01:45:08.185Z"
     },
     "ce4418f4": {
      "kind": "weekly-audit:title_duplicate",
      "subject": "https://cutremurromania.ro/cutremur/23-iunie-2014-ora-00-42-timis-2",
-     "evidence": "medium, Cutremur de 3,2 în Timiș, 23 iunie 2014, ora 00:42; crawl of 2026-12-17",
+     "evidence": "medium, Cutremur de 3,2 în Timiș, 23 iunie 2014, ora 00:42; crawl of 2026-12-21",
      "first_seen": "2026-12-17T12:57:17.044Z",
-     "last_seen": "2026-12-17T16:55:06.311Z"
+     "last_seen": "2026-12-21T01:45:08.185Z"
     },
     "74a17277": {
      "kind": "weekly-audit:title_duplicate",
      "subject": "https://cutremurromania.ro/cutremur/26-ianuarie-2014-ora-21-06-serbia",
-     "evidence": "medium, Cutremur de 4,1 în Serbia, 26 ianuarie 2014, ora 21:06; crawl of 2026-12-17",
+     "evidence": "medium, Cutremur de 4,1 în Serbia, 26 ianuarie 2014, ora 21:06; crawl of 2026-12-21",
      "first_seen": "2026-12-17T12:57:17.044Z",
-     "last_seen": "2026-12-17T16:55:06.311Z"
+     "last_seen": "2026-12-21T01:45:08.185Z"
     },
     "f56aae94": {
      "kind": "weekly-audit:title_duplicate",
      "subject": "https://cutremurromania.ro/cutremur/26-ianuarie-2014-ora-21-06-serbia-2",
-     "evidence": "medium, Cutremur de 4,1 în Serbia, 26 ianuarie 2014, ora 21:06; crawl of 2026-12-17",
+     "evidence": "medium, Cutremur de 4,1 în Serbia, 26 ianuarie 2014, ora 21:06; crawl of 2026-12-21",
      "first_seen": "2026-12-17T16:55:06.311Z",
-     "last_seen": "2026-12-17T16:55:06.311Z"
+     "last_seen": "2026-12-21T01:45:08.185Z"
     }
    }
   },
