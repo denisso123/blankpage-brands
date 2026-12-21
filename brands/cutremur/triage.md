@@ -16,8 +16,8 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 - Pages: 1, such as /cutremur/26-ianuarie-2014-ora-21-06-serbia-2
 - Evidence: /cutremur/26-ianuarie-2014-ora-21-06-serbia-2: medium, Cutremur de 4,1 în Serbia, 26 ianuarie 2014, ora 21:06; crawl of 2026-12-17
 - Thinker: dismiss. Reason: this is not a fault on one page. The catalogue holds two separate entries for a magnitude 4,1 quake in Serbia at 21:06 on 26 January 2014. The site gives the second one the address ending in "-2" (the code adds a number when an address is taken, in `lib/quake/ingest.ts`). Both pages return 200, both are indexed by Google, and each has its own canonical address. Each page has 0 clicks and 0
-- Verdict: 
-- Reason: 
+- Verdict: dismiss
+- Reason: Two separate real quakes in the catalogue, not a duplicate page: keep both pages, do not merge (denis, 21 Dec)
 - Key: jobs:f56aae94
 - Jobs: f56aae94
 
