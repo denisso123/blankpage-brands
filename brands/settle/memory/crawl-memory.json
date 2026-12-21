@@ -1,8 +1,8 @@
 {
  "version": 1,
- "crawled_at": "2026-12-17T13:55:19.446Z",
+ "crawled_at": "2026-12-21T01:24:22.507Z",
  "complete": true,
- "pages": 73,
+ "pages": 74,
  "findings": [
   {
    "rule": "noindex",
@@ -14,7 +14,6 @@
  ],
  "low_counts": {
   "image_oversized_candidate": 7,
-  "slow_response": 2,
   "title_too_short": 3,
   "canonical_missing": 2,
   "llms_txt_missing": 1,

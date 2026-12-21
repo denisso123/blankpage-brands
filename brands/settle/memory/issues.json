@@ -91,7 +91,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "0f5cbe55",
@@ -104,7 +104,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "58da680d",
@@ -117,7 +117,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "7b14ed6c",
@@ -130,7 +130,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "36db2457",
@@ -143,7 +143,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "fb8a46be",
@@ -156,7 +156,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "0bd62787",
@@ -169,7 +169,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "8582875c",
@@ -182,7 +182,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "b4c85e77",
@@ -195,7 +195,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "53f6042f",
@@ -208,7 +208,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "3625d76a",
@@ -221,7 +221,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "c5d8ec26",
@@ -234,7 +234,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "56bcb5a1",
@@ -247,7 +247,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "ff572950",
@@ -260,7 +260,7 @@
         "first_found": "2026-12-14T16:02:38.005Z",
         "last_found": "2026-12-14T16:02:38.005Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "286dd48c",
@@ -292,14 +292,14 @@
         "id": "fdeaced1",
         "kind": "weekly-audit:noindex",
         "subject": "https://settleyourgut.com/authors/",
-        "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
+        "evidence": "medium, Meta robots noindex; crawl of 2026-12-21",
         "mark": "dismissed",
         "marked_at": "2026-12-17T13:54:29.182Z",
         "note": "later until 2027-03-17: To do (owner denis, who TBD): create a second author profile in Payload. The page lifts its own noindex once it is published, so nothing else is needed. Later, not do, so this line does not hold the loop on unblock.",
         "first_found": "2026-12-14T16:02:38.005Z",
-        "last_found": "2026-12-17T13:55:19.566Z",
+        "last_found": "2026-12-21T01:24:22.613Z",
         "seen": "found",
-        "checked_at": "2026-12-17T13:55:19.566Z"
+        "checked_at": "2026-12-21T01:24:22.613Z"
       },
       {
         "id": "546dd4a5",
