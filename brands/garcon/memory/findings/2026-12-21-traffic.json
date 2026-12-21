@@ -1,0 +1,107 @@
+{
+  "schema": "traffic-findings/1",
+  "brand": "garcon",
+  "name": "Garçon",
+  "run_day": "2026-12-21",
+  "day": "2026-12-16",
+  "calendar": "America/Los_Angeles",
+  "windows": {
+    "day": {
+      "start": "2026-12-16",
+      "end": "2026-12-16"
+    },
+    "same_day_last_week": {
+      "start": "2026-12-09",
+      "end": "2026-12-09"
+    },
+    "last_7": {
+      "start": "2026-12-10",
+      "end": "2026-12-16"
+    },
+    "previous_7": {
+      "start": "2026-12-03",
+      "end": "2026-12-09"
+    }
+  },
+  "search_console": {
+    "state": "ok",
+    "property": "sc-domain:fixmeadrinkapp.com",
+    "day": {
+      "clicks": 0,
+      "impressions": 15
+    },
+    "same_day_last_week": {
+      "clicks": 0,
+      "impressions": 49
+    },
+    "last_7": {
+      "clicks": 0,
+      "impressions": 191
+    },
+    "previous_7": {
+      "clicks": 0,
+      "impressions": 305
+    },
+    "change": {
+      "day_vs_same_day_last_week": {
+        "clicks": null,
+        "impressions": -69.4
+      },
+      "last_7_vs_previous_7": {
+        "clicks": null,
+        "impressions": -37.4
+      }
+    },
+    "spike_days": []
+  },
+  "bing": {
+    "state": "ok",
+    "site": "https://fixmeadrinkapp.com/",
+    "bing_last_day": "2026-12-19",
+    "day": {
+      "clicks": 1,
+      "impressions": 68
+    },
+    "same_day_last_week": {
+      "clicks": 0,
+      "impressions": 59
+    },
+    "last_7": {
+      "clicks": 5,
+      "impressions": 400
+    },
+    "previous_7": {
+      "clicks": 9,
+      "impressions": 458
+    }
+  },
+  "posthog": {
+    "state": "ok",
+    "project": 270067,
+    "unit": "events",
+    "events": [
+      {
+        "event": "app_store_click",
+        "day": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "same_day_last_week": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "last_7": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "previous_7": {
+          "all": 0,
+          "from_organic_search": 0
+        }
+      }
+    ],
+    "none_in_14_days": [
+      "app_store_click"
+    ]
+  }
+}
