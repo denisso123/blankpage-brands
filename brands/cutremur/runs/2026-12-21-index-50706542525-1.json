@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "brand": "cutremur",
+  "job": "index",
+  "scheduledFor": "2026-12-21",
+  "trigger": "schedule",
+  "dryRun": true,
+  "runId": "50706542525",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/50706542525",
+  "startedAt": "2026-12-21T01:19:48.338Z",
+  "finishedAt": "2026-12-21T01:21:19.775Z",
+  "status": "partial",
+  "steps": [
+    {
+      "name": "restore-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    },
+    {
+      "name": "install-plugins",
+      "state": "off",
+      "reason": "index reads no plug-in sources"
+    },
+    {
+      "name": "index",
+      "state": "partial",
+      "covered": {
+        "urls": 2000,
+        "knownUrls": 5394
+      },
+      "leftOut": [
+        {
+          "what": "3,394 of 5,394 known URLs",
+          "reason": "past this run’s limit; they come in a later run"
+        }
+      ]
+    },
+    {
+      "name": "findings",
+      "state": "partial",
+      "leftOut": [
+        {
+          "what": "3394 of 5394 known pages",
+          "reason": "not asked about this run (stopped by the limit)"
+        }
+      ]
+    },
+    {
+      "name": "verdicts",
+      "state": "ok",
+      "covered": {
+        "verdicts": 25,
+        "marked": 0,
+        "added_back": 0,
+        "pages": 1,
+        "groups": 4,
+        "grouped_pages": 19,
+        "joined_dismissed": 0
+      }
+    },
+    {
+      "name": "save-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "search-console",
+      "state": "ok"
+    }
+  ],
+  "covered": {
+    "urls": 2000,
+    "knownUrls": 5394
+  },
+  "leftOut": [
+    {
+      "what": "3,394 of 5,394 known URLs",
+      "reason": "past this run’s limit; they come in a later run"
+    },
+    {
+      "what": "3394 of 5394 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "spendUsd": 0,
+  "spend": [],
+  "waiting": [],
+  "error": null,
+  "count": {
+    "in": 2000,
+    "filed": 0,
+    "skipped": 2000,
+    "known": 0
+  }
+}
