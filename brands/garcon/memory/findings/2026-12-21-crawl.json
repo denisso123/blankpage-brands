@@ -1,0 +1,79 @@
+{
+  "check": "crawl",
+  "site": "sc-domain:fixmeadrinkapp.com",
+  "date": "2026-12-21",
+  "ran": true,
+  "complete": false,
+  "first": false,
+  "pages": 6753,
+  "left_out": [
+    {
+      "what": "parts of the crawl",
+      "reason": "Left 242 query-string variants unqueued after 5 variants of the same path, so tracking parameters do not fill the crawl."
+    }
+  ],
+  "count": {
+    "in": 8904,
+    "filed": 1,
+    "skipped": 8891,
+    "known": 12
+  },
+  "counts": {
+    "new": 1,
+    "still_open": 12,
+    "fixed": 0,
+    "not_checked": 14,
+    "capped": 0
+  },
+  "ignored": {},
+  "on_purpose": {
+    "noindexed_twins": 1356,
+    "by_design": {
+      "/ingredients/*/cocktails*": {
+        "count": 741,
+        "reason": "the ingredient drink lists and their later pages are noindex, follow on purpose (October redesign spec, site PR"
+      }
+    }
+  },
+  "issues": {
+    "added": 1,
+    "found_again": 4,
+    "closed": 2,
+    "not_checked": 3,
+    "held_back": 0,
+    "open_jobs": 8,
+    "forgotten": 0,
+    "groups": {
+      "groups": 10,
+      "pages": 716,
+      "created": [],
+      "joined": [],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [
+        {
+          "subject": "https://fixmeadrinkapp.com/ingredients/*/*?page"
+        },
+        {
+          "subject": "https://fixmeadrinkapp.com/ingredients/*/*"
+        }
+      ],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "new": [
+    {
+      "rule": "sitemap_lastmod_invalid",
+      "url": "https://fixmeadrinkapp.com/sitemap.xml",
+      "severity": "medium",
+      "evidence": "Of 5667 lastmod values read, 6 in the future.",
+      "first_seen": "2026-12-21T01:52:18.575Z",
+      "state": "new"
+    }
+  ],
+  "fixed": []
+}

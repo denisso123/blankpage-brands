@@ -133,69 +133,30 @@
         "checked_at": "2026-12-21T01:21:57.762Z"
       },
       {
-        "id": "e35c6c93",
-        "kind": "weekly-audit:broken_internal_link",
-        "subject": "https://fixmeadrinkapp.com/blog/*",
-        "evidence": "12 pages, such as /blog/best-bitters-for-an-old-fashioned, /blog/best-bitters-for-an-old-fashioned, /blog/easy-vodka-cocktails",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-17T16:20:15.434Z",
-        "last_found": "2026-12-17T16:20:15.434Z",
-        "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
-      },
-      {
-        "id": "2740fb9e",
-        "kind": "weekly-audit:broken_internal_link",
-        "subject": "https://fixmeadrinkapp.com/ingredients/cherry",
-        "evidence": "high, 404; linked from /ingredients/cherry-syrup; crawl of 2026-12-17",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-17T12:17:32.898Z",
-        "seen": "found",
-        "checked_at": "2026-12-17T12:17:32.898Z"
-      },
-      {
-        "id": "16f77494",
-        "kind": "weekly-audit:client_error",
-        "subject": "https://fixmeadrinkapp.com/ingredients/cherry",
-        "evidence": "high, 404; linked from /ingredients/cherry-syrup; crawl of 2026-12-17",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-14T08:15:29.359Z",
-        "last_found": "2026-12-17T12:17:32.898Z",
-        "seen": "found",
-        "checked_at": "2026-12-17T12:17:32.898Z"
-      },
-      {
         "id": "f48ddaad",
         "kind": "weekly-audit:noindex",
         "subject": "https://fixmeadrinkapp.com/collections?page=2",
-        "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
+        "evidence": "medium, Meta robots noindex; crawl of 2026-12-21",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-17T16:20:15.434Z",
-        "last_found": "2026-12-17T16:20:15.434Z",
+        "last_found": "2026-12-21T01:52:23.175Z",
         "seen": "found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "f38dd91a",
         "kind": "weekly-audit:noindex",
         "subject": "https://fixmeadrinkapp.com/collections?page=3",
-        "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
+        "evidence": "medium, Meta robots noindex; crawl of 2026-12-21",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-17T16:20:15.434Z",
-        "last_found": "2026-12-17T16:20:15.434Z",
+        "last_found": "2026-12-21T01:52:23.175Z",
         "seen": "found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "dd75cef7",
@@ -206,9 +167,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-17T16:20:15.434Z",
-        "last_found": "2026-12-17T16:20:15.434Z",
+        "last_found": "2026-12-21T01:52:23.175Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "12db1048",
@@ -219,9 +180,22 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-17T16:20:15.434Z",
-        "last_found": "2026-12-17T16:20:15.434Z",
+        "last_found": "2026-12-21T01:52:23.175Z",
         "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.786Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
+      },
+      {
+        "id": "ce3e562a",
+        "kind": "weekly-audit:sitemap_lastmod_invalid",
+        "subject": "https://fixmeadrinkapp.com/sitemap.xml",
+        "evidence": "medium, Of 5667 lastmod values read, 6 in the future.; crawl of 2026-12-21",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-21T01:52:23.175Z",
+        "last_found": "2026-12-21T01:52:23.175Z",
+        "seen": "found",
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "d33f5c7d",
@@ -263,6 +237,45 @@
         "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
+        "id": "e35c6c93",
+        "kind": "weekly-audit:broken_internal_link",
+        "subject": "https://fixmeadrinkapp.com/blog/*",
+        "evidence": "12 pages, such as /blog/best-bitters-for-an-old-fashioned, /blog/best-bitters-for-an-old-fashioned, /blog/easy-vodka-cocktails",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-17T16:20:15.434Z",
+        "last_found": "2026-12-17T16:20:15.434Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-19T01:25:21.786Z"
+      },
+      {
+        "id": "2740fb9e",
+        "kind": "weekly-audit:broken_internal_link",
+        "subject": "https://fixmeadrinkapp.com/ingredients/cherry",
+        "evidence": "high, 404; linked from /ingredients/cherry-syrup; crawl of 2026-12-17",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-17T12:17:32.898Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-17T12:17:32.898Z"
+      },
+      {
+        "id": "16f77494",
+        "kind": "weekly-audit:client_error",
+        "subject": "https://fixmeadrinkapp.com/ingredients/cherry",
+        "evidence": "high, 404; linked from /ingredients/cherry-syrup; crawl of 2026-12-17",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-14T08:15:29.359Z",
+        "last_found": "2026-12-17T12:17:32.898Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-17T12:17:32.898Z"
+      },
+      {
         "id": "06281de3",
         "kind": "weekly-audit:noindex",
         "subject": "https://fixmeadrinkapp.com/ingredients/orgeat/cocktails?page=2",
@@ -273,7 +286,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "05281c50",
@@ -286,7 +299,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "0a28242f",
@@ -299,7 +312,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "099d581e",
@@ -312,7 +325,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "0a9d59b1",
@@ -325,7 +338,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "05555c8d",
@@ -338,7 +351,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "04555afa",
@@ -351,7 +364,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "01280cb6",
@@ -364,7 +377,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "02280e49",
@@ -377,7 +390,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "03280fdc",
@@ -390,7 +403,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "0428116f",
@@ -403,7 +416,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "0ae21980",
@@ -416,7 +429,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "053b0dbd",
@@ -429,7 +442,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "043b0c2a",
@@ -442,7 +455,7 @@
         "first_found": "2026-12-17T14:39:55.673Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-17T16:20:15.434Z"
+        "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
         "id": "56489433",
@@ -456,32 +469,6 @@
         "last_found": "2026-12-17T15:16:25.030Z",
         "seen": "found",
         "checked_at": "2026-12-17T15:16:25.030Z"
-      },
-      {
-        "id": "9202a3ad",
-        "kind": "weekly-audit:noindex",
-        "subject": "https://fixmeadrinkapp.com/ingredients/*/*",
-        "evidence": "136 pages, such as /ingredients/absinthe/cocktails, /ingredients/agave-syrup/cocktails, /ingredients/allspice-dram/cocktails",
-        "mark": "dismissed",
-        "marked_at": "2026-12-19T01:25:22.649Z",
-        "note": "Noindex on purpose: the October redesign spec (site PR #52) makes these card-grid lists noindex, follow; each recipe has its own indexed page (denis, 17 Dec)",
-        "first_found": "2026-12-17T12:17:32.898Z",
-        "last_found": "2026-12-17T14:39:55.673Z",
-        "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.869Z"
-      },
-      {
-        "id": "901f149d",
-        "kind": "weekly-audit:noindex",
-        "subject": "https://fixmeadrinkapp.com/ingredients/*/*?page",
-        "evidence": "335 pages, such as /ingredients/absinthe/cocktails?page=12, /ingredients/absinthe/cocktails?page=2, /ingredients/absinthe/cocktails?page=3",
-        "mark": "dismissed",
-        "marked_at": "2026-12-19T01:25:22.649Z",
-        "note": "Noindex on purpose: the October redesign spec (site PR #52) makes these card-grid lists noindex, follow; each recipe has its own indexed page (denis, 17 Dec)",
-        "first_found": "2026-12-17T12:17:32.898Z",
-        "last_found": "2026-12-17T14:39:55.673Z",
-        "seen": "found",
-        "checked_at": "2026-12-19T01:25:21.869Z"
       },
       {
         "id": "6db1cb88",
@@ -651,6 +638,32 @@
         "last_found": null,
         "seen": "not-checked",
         "checked_at": null
+      },
+      {
+        "id": "9202a3ad",
+        "kind": "weekly-audit:noindex",
+        "subject": "https://fixmeadrinkapp.com/ingredients/*/*",
+        "evidence": "0 pages",
+        "mark": "dismissed",
+        "marked_at": "2026-12-19T01:25:22.649Z",
+        "note": "Noindex on purpose: the October redesign spec (site PR #52) makes these card-grid lists noindex, follow; each recipe has its own indexed page (denis, 17 Dec)",
+        "first_found": "2026-12-17T12:17:32.898Z",
+        "last_found": "2026-12-17T14:39:55.673Z",
+        "seen": "not-found",
+        "checked_at": "2026-12-21T01:52:24.314Z"
+      },
+      {
+        "id": "901f149d",
+        "kind": "weekly-audit:noindex",
+        "subject": "https://fixmeadrinkapp.com/ingredients/*/*?page",
+        "evidence": "0 pages",
+        "mark": "dismissed",
+        "marked_at": "2026-12-19T01:25:22.649Z",
+        "note": "Noindex on purpose: the October redesign spec (site PR #52) makes these card-grid lists noindex, follow; each recipe has its own indexed page (denis, 17 Dec)",
+        "first_found": "2026-12-17T12:17:32.898Z",
+        "last_found": "2026-12-17T14:39:55.673Z",
+        "seen": "not-found",
+        "checked_at": "2026-12-21T01:52:24.314Z"
       }
     ]
   }
