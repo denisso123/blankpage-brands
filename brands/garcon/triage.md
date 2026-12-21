@@ -1,6 +1,6 @@
 # Triage: garcon
 
-Last written by a loop run (run 50107855084) on 2026-12-17. Give each line under "To decide" a verdict and merge this pull request; the next night's run applies it.
+Last written by a loop run (run 50771686051) on 2026-12-21. Give each line under "To decide" a verdict and merge this pull request; the next night's run applies it.
 
 - **do**: the loop works it, in its own order, up to 5 lines a run.
 - **dismiss**: never suggested again. Reason needed.
@@ -10,16 +10,16 @@ Leave a line blank to decide it later. Lines under "Decided" are the record: cha
 
 ## To decide
 
-### 1. Dismiss: page 2 and later of the recipes, spirit and collections lists are noindex on purpose (12 jobs) (12 jobs)
+### 1. Dismiss: /support is a help page and does not need to be in Google (1 job)
 
 - Step: unblock
-- Pages: 5, such as /recipes?page=2, /recipes?page=276, /recipes?page=3
-- Evidence: /recipes?page=5: medium, Meta robots noindex; crawl of 2026-12-17 / /recipes?page=4: medium, Meta robots noindex; crawl of 2026-12-17 / /recipes?page=276: medium, Meta robots noindex; crawl of 2026-12-17
-- Thinker: dismiss. Reason: the site's code marks pages 2 and up of these lists "noindex, follow" and canonical to themselves. The comments in the code say so for the recipes hub (site/app/recipes/page.tsx), the spirit lists such as /recipes/tequila-and-mezcal-cocktails (recipes/_base-spirit/base-spirit-page.tsx) and the collections list (site/app/collections/page.tsx). Live check on 17 Dec 2026: ?page=2 of /recipes,
+- Pages: 1, such as /support
+- Evidence: /support: Crawled - currently not indexed, asked 2026-12-14, in the sitemap
+- Thinker: dismiss. /support (Garçon app support and FAQ) answers 200, is set to index and is in the sitemap. Google crawled it on 2026-08-15 and left it out. Search Console shows 0 impressions. It is a help page for people who already have the app. It does not target any search in the business context, and it is not one of the tracked searches. Recommendation: dismiss, with the reason "support page for existing user
 - Verdict: 
 - Reason: 
-- Key: jobs:8b9b60ee,8c9b6281,8d4305f2,8d9b6414,8e9b65a7,abc7003e,acc701d1,adc70364,aec704f7,e14a3883,f38dd91a,f48ddaad
-- Jobs: 8b9b60ee, 8c9b6281, 8d4305f2, 8d9b6414, 8e9b65a7, abc7003e, acc701d1, adc70364, aec704f7, e14a3883, f38dd91a, f48ddaad
+- Key: jobs:3893d57d
+- Jobs: 3893d57d
 
 ## Decided
 

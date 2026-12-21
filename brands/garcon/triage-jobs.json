@@ -1846,6 +1846,19 @@
     "checked_at": "2026-12-17T14:39:55.673Z"
   },
   {
+    "id": "3893d57d",
+    "kind": "index-unseen:crawled",
+    "subject": "https://fixmeadrinkapp.com/support",
+    "evidence": "Crawled - currently not indexed, asked 2026-12-14, in the sitemap",
+    "mark": "open",
+    "marked_at": null,
+    "note": null,
+    "first_found": "2026-12-19T01:25:21.786Z",
+    "last_found": "2026-12-21T01:21:57.762Z",
+    "seen": "found",
+    "checked_at": "2026-12-21T01:21:57.762Z"
+  },
+  {
     "id": "38cdbb35",
     "kind": "weekly-audit:noindex",
     "subject": "https://fixmeadrinkapp.com/ingredients/amaro-montenegro/cocktails?page=3",
@@ -4030,19 +4043,6 @@
     "checked_at": "2026-12-17T14:39:55.673Z"
   },
   {
-    "id": "8b9b60ee",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/recipes?page=5",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
-  },
-  {
     "id": "8bce5365",
     "kind": "weekly-audit:noindex",
     "subject": "https://fixmeadrinkapp.com/ingredients/mezcal/cocktails?page=4",
@@ -4067,19 +4067,6 @@
     "last_found": "2026-12-17T14:39:55.673Z",
     "seen": "found",
     "checked_at": "2026-12-17T14:39:55.673Z"
-  },
-  {
-    "id": "8c9b6281",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/recipes?page=4",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
   },
   {
     "id": "8ce33302",
@@ -4119,32 +4106,6 @@
     "last_found": "2026-12-17T14:39:55.673Z",
     "seen": "found",
     "checked_at": "2026-12-17T14:39:55.673Z"
-  },
-  {
-    "id": "8d4305f2",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/recipes?page=276",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
-  },
-  {
-    "id": "8d9b6414",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/recipes?page=3",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
   },
   {
     "id": "8de33495",
@@ -4210,19 +4171,6 @@
     "last_found": "2026-12-17T14:39:55.673Z",
     "seen": "found",
     "checked_at": "2026-12-17T14:39:55.673Z"
-  },
-  {
-    "id": "8e9b65a7",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/recipes?page=2",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
   },
   {
     "id": "8f149249",
@@ -4953,19 +4901,6 @@
     "checked_at": "2026-12-17T14:39:55.673Z"
   },
   {
-    "id": "abc7003e",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/recipes/tequila-and-mezcal-cocktails?page=4",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
-  },
-  {
     "id": "abe5db8e",
     "kind": "weekly-audit:noindex",
     "subject": "https://fixmeadrinkapp.com/ingredients/orange-bitters/cocktails",
@@ -4992,19 +4927,6 @@
     "checked_at": "2026-12-17T14:39:55.673Z"
   },
   {
-    "id": "acc701d1",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/recipes/tequila-and-mezcal-cocktails?page=5",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
-  },
-  {
     "id": "ada00cde",
     "kind": "weekly-audit:noindex",
     "subject": "https://fixmeadrinkapp.com/ingredients/celery-syrup/cocktails",
@@ -5018,19 +4940,6 @@
     "checked_at": "2026-12-17T14:39:55.673Z"
   },
   {
-    "id": "adc70364",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/recipes/tequila-and-mezcal-cocktails?page=2",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
-  },
-  {
     "id": "ade43f03",
     "kind": "weekly-audit:noindex",
     "subject": "https://fixmeadrinkapp.com/ingredients/irish-cream/cocktails?page=4",
@@ -5042,19 +4951,6 @@
     "last_found": "2026-12-17T14:39:55.673Z",
     "seen": "found",
     "checked_at": "2026-12-17T14:39:55.673Z"
-  },
-  {
-    "id": "aec704f7",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/recipes/tequila-and-mezcal-cocktails?page=3",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
   },
   {
     "id": "b1245f82",
@@ -6110,19 +6006,6 @@
     "checked_at": "2026-12-17T14:39:55.673Z"
   },
   {
-    "id": "e14a3883",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/recipes/tequila-and-mezcal-cocktails?page=25",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
-  },
-  {
     "id": "e1e70a57",
     "kind": "weekly-audit:noindex",
     "subject": "https://fixmeadrinkapp.com/ingredients/aperol/cocktails",
@@ -6797,31 +6680,5 @@
     "last_found": "2026-12-17T14:39:55.673Z",
     "seen": "found",
     "checked_at": "2026-12-17T14:39:55.673Z"
-  },
-  {
-    "id": "f38dd91a",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/collections?page=3",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
-  },
-  {
-    "id": "f48ddaad",
-    "kind": "weekly-audit:noindex",
-    "subject": "https://fixmeadrinkapp.com/collections?page=2",
-    "evidence": "medium, Meta robots noindex; crawl of 2026-12-17",
-    "mark": "open",
-    "marked_at": null,
-    "note": null,
-    "first_found": "2026-12-17T16:20:15.434Z",
-    "last_found": "2026-12-17T16:20:15.434Z",
-    "seen": "found",
-    "checked_at": "2026-12-17T16:20:15.434Z"
   }
 ]
