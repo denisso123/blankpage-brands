@@ -11,9 +11,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-21T01:21:57.762Z",
         "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
+        "checked_at": "2026-12-21T01:21:57.762Z"
       },
       {
         "id": "a73cda11",
@@ -24,9 +24,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-21T01:21:57.762Z",
         "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
+        "checked_at": "2026-12-21T01:21:57.762Z"
       },
       {
         "id": "06a2dbdd",
@@ -37,9 +37,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-21T01:21:57.762Z",
         "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
+        "checked_at": "2026-12-21T01:21:57.762Z"
       },
       {
         "id": "c9418644",
@@ -50,9 +50,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-21T01:21:57.762Z",
         "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
+        "checked_at": "2026-12-21T01:21:57.762Z"
       },
       {
         "id": "3893d57d",
@@ -63,9 +63,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-21T01:21:57.762Z",
         "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
+        "checked_at": "2026-12-21T01:21:57.762Z"
       },
       {
         "id": "e6ab6aaa",
@@ -76,9 +76,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-21T01:21:57.762Z",
         "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
+        "checked_at": "2026-12-21T01:21:57.762Z"
       },
       {
         "id": "ac36bb38",
@@ -89,22 +89,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-21T01:21:57.762Z",
         "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
-      },
-      {
-        "id": "d33f5c7d",
-        "kind": "index-unseen:unknown",
-        "subject": "https://fixmeadrinkapp.com/authors/garcon",
-        "evidence": "URL is unknown to Google, asked 2026-12-20, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-20T01:20:12.270Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
-        "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
+        "checked_at": "2026-12-21T01:21:57.762Z"
       },
       {
         "id": "5b1c6672",
@@ -115,9 +102,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-21T01:21:57.762Z",
         "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
+        "checked_at": "2026-12-21T01:21:57.762Z"
       },
       {
         "id": "686f178f",
@@ -128,9 +115,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-21T01:21:57.762Z",
         "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
+        "checked_at": "2026-12-21T01:21:57.762Z"
       },
       {
         "id": "672fc284",
@@ -141,35 +128,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-21T01:21:57.762Z",
         "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
-      },
-      {
-        "id": "ca42648b",
-        "kind": "index-unseen:unknown",
-        "subject": "https://fixmeadrinkapp.com/studies",
-        "evidence": "URL is unknown to Google, asked 2026-12-20, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-20T01:20:12.270Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
-        "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
-      },
-      {
-        "id": "94793372",
-        "kind": "index-unseen:unknown",
-        "subject": "https://fixmeadrinkapp.com/studies/*",
-        "evidence": "5 pages, such as /studies/bars-per-person-by-state, /studies/cocktail-price-tracker, /studies/holiday-cocktails-by-state",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-20T01:20:12.270Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
-        "seen": "found",
-        "checked_at": "2026-12-20T01:20:12.270Z"
+        "checked_at": "2026-12-21T01:21:57.762Z"
       },
       {
         "id": "e35c6c93",
@@ -261,6 +222,45 @@
         "last_found": "2026-12-17T16:20:15.434Z",
         "seen": "found",
         "checked_at": "2026-12-19T01:25:21.786Z"
+      },
+      {
+        "id": "d33f5c7d",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/authors/garcon",
+        "evidence": "URL is unknown to Google, asked 2026-12-20, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-20T01:20:12.270Z"
+      },
+      {
+        "id": "ca42648b",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/studies",
+        "evidence": "URL is unknown to Google, asked 2026-12-20, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-20T01:20:12.270Z"
+      },
+      {
+        "id": "94793372",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/studies/*",
+        "evidence": "5 pages, such as /studies/bars-per-person-by-state, /studies/cocktail-price-tracker, /studies/holiday-cocktails-by-state",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-20T01:20:12.270Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "06281de3",

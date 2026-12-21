@@ -1,0 +1,283 @@
+{
+  "check": "index",
+  "site": "sc-domain:fixmeadrinkapp.com",
+  "date": "2026-12-21",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 274,
+  "known": 5963,
+  "left_out": [
+    {
+      "what": "3963 of 5963 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 0,
+    "skipped": 1726,
+    "known": 274
+  },
+  "first": false,
+  "counts": {
+    "dropped": 0,
+    "new": 19,
+    "still_open": 1,
+    "fixed": 36
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 10,
+    "closed": 0,
+    "not_checked": 3,
+    "held_back": 0,
+    "open_jobs": 13,
+    "forgotten": 0,
+    "groups": {
+      "groups": 10,
+      "pages": 1187,
+      "created": [],
+      "joined": [],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [],
+  "new": [
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/constantine",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.779Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.779Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/death-flip",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.822Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.822Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/el-viajero",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.665Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.665Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/golden-fizz-no2",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.918Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.918Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/honey-rum-grog",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.921Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.921Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/lorraine",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.770Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.770Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/monte-and-tonic",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.910Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.910Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/moolata",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.804Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.804Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/old-mill",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.643Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.643Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/peppered-mary",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.728Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.728Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/ruggine",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:45.704Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:45.704Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/sid-and-nancy",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.821Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.821Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/slow-comfortable-screw-against-a-cold-hard-wall-with-a-kiss",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:46.955Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:46.955Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/southern-tea",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.854Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.854Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/special-brew-martini",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.893Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.893Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/the-lone-ranger",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:42.916Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:42.916Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/the-vervet",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.783Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.783Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/turkish-coffee-cocktail",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.808Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.808Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/watermelon-cooler",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-21T01:21:48.661Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-21T01:21:48.661Z",
+      "state": "new"
+    }
+  ]
+}
