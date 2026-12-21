@@ -515,6 +515,519 @@
             ],
             "conversions": []
           }
+        },
+        {
+          "week": "2026-12-14",
+          "saved_at": "2026-12-21T01:54:23.157Z",
+          "end_date": "2026-12-16",
+          "definition": {
+            "brand_regex": "(?i)(cutremurromania\\.ro)",
+            "category_regex": "(?i)(cutremur|seism|richter|replic|bulina|ro.?alert|rucsac|kit de urgen|asigurar)",
+            "pages": [
+              {
+                "path": "/alerta-cutremur",
+                "prefix": false
+              },
+              {
+                "path": "/ghid/kit-de-urgenta",
+                "prefix": false
+              },
+              {
+                "path": "/ghid/asigurare-facultativa-locuinta",
+                "prefix": false
+              },
+              {
+                "path": "/ghid/asigurare-pad",
+                "prefix": false
+              }
+            ],
+            "searches": [
+              "cutremur romania",
+              "cutremur acum",
+              "cutremur azi",
+              "a fost cutremur acum 2 minute",
+              "ultimul cutremur in romania",
+              "cutremur bucuresti",
+              "cutremur vrancea",
+              "harta risc seismic bucuresti",
+              "cutremurul din 1977",
+              "ce sa faci in caz de cutremur",
+              "asigurare locuinta cutremur",
+              "alerta cutremur"
+            ],
+            "questions": [
+              "Unde văd ultimul cutremur din România?",
+              "A fost cutremur acum în România?",
+              "Unde găsesc o hartă cu cutremurele din România în timp real?",
+              "Cum aflu imediat când e un cutremur în România?",
+              "Există o aplicație sau un site care trimite alerte de cutremur în România?",
+              "Care e cel mai bun site pentru cutremurele din România?",
+              "Unde găsesc lista cutremurelor din România de anul acesta?",
+              "Unde văd toate cutremurele din Vrancea?",
+              "Unde văd cutremurele resimțite în București?",
+              "Cum verific dacă blocul meu are risc seismic în București?",
+              "Unde găsesc harta clădirilor cu risc seismic din București?",
+              "Ce înseamnă bulina roșie pe un bloc?",
+              "Ce trebuie să faci în caz de cutremur?",
+              "Ce pui în rucsacul de urgență pentru cutremur?",
+              "Este obligatorie asigurarea PAD?",
+              "Merită o asigurare facultativă a locuinței pentru cutremur?",
+              "Ce s-a întâmplat la cutremurul din 4 martie 1977?",
+              "Care a fost cel mai mare cutremur din România?",
+              "De ce sunt atâtea cutremure în Vrancea?",
+              "Ce înseamnă magnitudinea pe scara Richter?",
+              "Se poate prezice un cutremur?",
+              "Trimite RO-Alert mesaje înainte de cutremur?",
+              "Cum funcționează avertizarea timpurie de cutremur a INFP?",
+              "Cum pun ultimul cutremur pe site-ul meu?",
+              "Care e o alternativă la cutremur.live?"
+            ],
+            "competitors": [
+              {
+                "domain": "cutremur.live",
+                "brand": [
+                  "Cutremur Live"
+                ]
+              },
+              {
+                "domain": "infp.ro",
+                "brand": [
+                  "INFP"
+                ]
+              },
+              {
+                "domain": "cutremur.net",
+                "brand": [
+                  "Cutremur.net"
+                ]
+              },
+              {
+                "domain": "emsc-csem.org",
+                "brand": [
+                  "EMSC (LastQuake app"
+                ]
+              }
+            ],
+            "conversions": {}
+          },
+          "snapshot": {
+            "periods": [
+              {
+                "days": 28,
+                "startDate": "2026-11-19",
+                "endDate": "2026-12-16",
+                "totals": {
+                  "all": {
+                    "clicks": 5701,
+                    "impressions": 295919,
+                    "ctr": 1.93,
+                    "position": 6.72
+                  },
+                  "brand": {
+                    "clicks": 0,
+                    "impressions": 0,
+                    "ctr": 0,
+                    "position": null
+                  },
+                  "non_brand": {
+                    "clicks": 4617,
+                    "impressions": 258149,
+                    "ctr": 1.79,
+                    "position": 6.85
+                  },
+                  "category": {
+                    "clicks": 4578,
+                    "impressions": 255833,
+                    "ctr": 1.79,
+                    "position": 6.84
+                  },
+                  "google_brand": {
+                    "clicks": 342,
+                    "impressions": 40451,
+                    "ctr": 0.85,
+                    "position": 8.11
+                  },
+                  "google_non_brand": {
+                    "clicks": 5359,
+                    "impressions": 255468,
+                    "ctr": 2.1,
+                    "position": 6.5
+                  }
+                }
+              },
+              {
+                "days": 90,
+                "startDate": "2026-09-18",
+                "endDate": "2026-12-16",
+                "totals": {
+                  "all": {
+                    "clicks": 48356,
+                    "impressions": 1635439,
+                    "ctr": 2.96,
+                    "position": 6.93
+                  },
+                  "brand": {
+                    "clicks": 0,
+                    "impressions": 0,
+                    "ctr": 0,
+                    "position": null
+                  },
+                  "non_brand": {
+                    "clicks": 41158,
+                    "impressions": 1435729,
+                    "ctr": 2.87,
+                    "position": 7.08
+                  },
+                  "category": {
+                    "clicks": 40728,
+                    "impressions": 1424244,
+                    "ctr": 2.86,
+                    "position": 7.09
+                  },
+                  "google_brand": {
+                    "clicks": 4614,
+                    "impressions": 163050,
+                    "ctr": 2.83,
+                    "position": 8.21
+                  },
+                  "google_non_brand": {
+                    "clicks": 43742,
+                    "impressions": 1472389,
+                    "ctr": 2.97,
+                    "position": 6.79
+                  }
+                }
+              }
+            ],
+            "weeks": [
+              {
+                "week": "2026-09-14",
+                "all": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 0
+                }
+              },
+              {
+                "week": "2026-09-21",
+                "all": {
+                  "clicks": 0,
+                  "impressions": 42
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 0,
+                  "impressions": 39
+                }
+              },
+              {
+                "week": "2026-09-28",
+                "all": {
+                  "clicks": 51,
+                  "impressions": 4124
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 31,
+                  "impressions": 3187
+                }
+              },
+              {
+                "week": "2026-10-05",
+                "all": {
+                  "clicks": 80,
+                  "impressions": 4083
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 47,
+                  "impressions": 3090
+                }
+              },
+              {
+                "week": "2026-10-12",
+                "all": {
+                  "clicks": 105,
+                  "impressions": 5815
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 79,
+                  "impressions": 4697
+                }
+              },
+              {
+                "week": "2026-10-19",
+                "all": {
+                  "clicks": 3695,
+                  "impressions": 147691
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 3059,
+                  "impressions": 130679
+                }
+              },
+              {
+                "week": "2026-10-26",
+                "all": {
+                  "clicks": 398,
+                  "impressions": 22240
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 313,
+                  "impressions": 19401
+                }
+              },
+              {
+                "week": "2026-11-02",
+                "all": {
+                  "clicks": 365,
+                  "impressions": 19076
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 248,
+                  "impressions": 16040
+                }
+              },
+              {
+                "week": "2026-11-09",
+                "all": {
+                  "clicks": 340,
+                  "impressions": 18319
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 213,
+                  "impressions": 14898
+                }
+              },
+              {
+                "week": "2026-11-16",
+                "all": {
+                  "clicks": 38900,
+                  "impressions": 1187934
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 33073,
+                  "impressions": 1035158
+                }
+              },
+              {
+                "week": "2026-11-23",
+                "all": {
+                  "clicks": 1202,
+                  "impressions": 64815
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 974,
+                  "impressions": 56585
+                }
+              },
+              {
+                "week": "2026-11-30",
+                "all": {
+                  "clicks": 1376,
+                  "impressions": 59915
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 1175,
+                  "impressions": 52768
+                }
+              },
+              {
+                "week": "2026-12-07",
+                "all": {
+                  "clicks": 1319,
+                  "impressions": 75968
+                },
+                "brand": {
+                  "clicks": 0,
+                  "impressions": 0
+                },
+                "category": {
+                  "clicks": 1079,
+                  "impressions": 65534
+                }
+              }
+            ],
+            "pages_host": "cutremurromania.ro",
+            "pages": [
+              {
+                "page": "/alerta-cutremur",
+                "url": "https://cutremurromania.ro/alerta-cutremur",
+                "urls": 4,
+                "index": "Submitted and indexed",
+                "clicks": 7,
+                "impressions": 243,
+                "ctr": 2.88,
+                "position": 8.93
+              },
+              {
+                "page": "/ghid/kit-de-urgenta",
+                "url": "https://cutremurromania.ro/ghid/kit-de-urgenta",
+                "urls": 5,
+                "index": "Submitted and indexed",
+                "clicks": 2,
+                "impressions": 91,
+                "ctr": 2.2,
+                "position": 15.03
+              },
+              {
+                "page": "/ghid/asigurare-facultativa-locuinta",
+                "url": "https://cutremurromania.ro/ghid/asigurare-facultativa-locuinta",
+                "urls": 1,
+                "index": "Submitted and indexed",
+                "clicks": 0,
+                "impressions": 198,
+                "ctr": 0,
+                "position": 74.35
+              },
+              {
+                "page": "/ghid/asigurare-pad",
+                "url": "https://cutremurromania.ro/ghid/asigurare-pad",
+                "urls": 1,
+                "index": "Submitted and indexed",
+                "clicks": 0,
+                "impressions": 178,
+                "ctr": 0,
+                "position": 63.39
+              }
+            ],
+            "pages_capped": false,
+            "searches": [
+              {
+                "query": "cutremur romania",
+                "clicks": 334,
+                "impressions": 40424,
+                "ctr": 0.83,
+                "position": 8.12
+              },
+              {
+                "query": "cutremur acum",
+                "clicks": 262,
+                "impressions": 9029,
+                "ctr": 2.9,
+                "position": 5.39
+              },
+              {
+                "query": "cutremur azi",
+                "clicks": 276,
+                "impressions": 27741,
+                "ctr": 0.99,
+                "position": 7.48
+              },
+              {
+                "query": "a fost cutremur acum 2 minute",
+                "clicks": 775,
+                "impressions": 18130,
+                "ctr": 4.27,
+                "position": 3.58
+              },
+              {
+                "query": "ultimul cutremur in romania",
+                "clicks": 44,
+                "impressions": 1726,
+                "ctr": 2.55,
+                "position": 5.98
+              },
+              {
+                "query": "cutremur bucuresti",
+                "clicks": 26,
+                "impressions": 7597,
+                "ctr": 0.34,
+                "position": 9.03
+              },
+              {
+                "query": "cutremur vrancea",
+                "clicks": 2,
+                "impressions": 655,
+                "ctr": 0.31,
+                "position": 9.54
+              },
+              {
+                "query": "harta risc seismic bucuresti",
+                "clicks": 0,
+                "impressions": 3,
+                "ctr": 0,
+                "position": 30.33
+              },
+              {
+                "query": "cutremurul din 1977",
+                "clicks": 0,
+                "impressions": 20,
+                "ctr": 0,
+                "position": 12.9
+              },
+              {
+                "query": "ce sa faci in caz de cutremur",
+                "clicks": 0,
+                "impressions": 6,
+                "ctr": 0,
+                "position": 57.17
+              },
+              {
+                "query": "asigurare locuinta cutremur",
+                "clicks": 0,
+                "impressions": 11,
+                "ctr": 0,
+                "position": 62
+              },
+              {
+                "query": "alerta cutremur",
+                "clicks": 6,
+                "impressions": 110,
+                "ctr": 5.45,
+                "position": 6.57
+              }
+            ],
+            "conversions": []
+          }
         }
       ],
       "runs": []
