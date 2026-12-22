@@ -1,0 +1,49 @@
+{
+  "check": "index",
+  "site": "sc-domain:settleyourgut.com",
+  "date": "2026-12-22",
+  "ran": true,
+  "complete": true,
+  "answered": 70,
+  "asked_now": 69,
+  "known": 70,
+  "left_out": [],
+  "count": {
+    "in": 70,
+    "filed": 0,
+    "skipped": 1,
+    "known": 69
+  },
+  "first": false,
+  "counts": {
+    "dropped": 0,
+    "new": 0,
+    "still_open": 1,
+    "fixed": 1
+  },
+  "issues": {
+    "added": 1,
+    "found_again": 1,
+    "closed": 2,
+    "not_checked": 0,
+    "held_back": 0,
+    "open_jobs": 2,
+    "forgotten": 0,
+    "groups": {
+      "groups": 0,
+      "pages": 0,
+      "created": [],
+      "joined": [],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [],
+  "new": []
+}
