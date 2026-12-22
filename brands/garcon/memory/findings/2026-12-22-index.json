@@ -1,0 +1,108 @@
+{
+  "check": "index",
+  "site": "sc-domain:fixmeadrinkapp.com",
+  "date": "2026-12-22",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 1733,
+  "known": 5962,
+  "left_out": [
+    {
+      "what": "3962 of 5962 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 0,
+    "skipped": 264,
+    "known": 1736
+  },
+  "first": false,
+  "counts": {
+    "dropped": 2,
+    "new": 0,
+    "still_open": 691,
+    "fixed": 4
+  },
+  "issues": {
+    "added": 2,
+    "found_again": 10,
+    "closed": 0,
+    "not_checked": 3,
+    "held_back": 0,
+    "open_jobs": 15,
+    "forgotten": 0,
+    "groups": {
+      "groups": 10,
+      "pages": 796,
+      "created": [],
+      "joined": [
+        {
+          "group": "https://fixmeadrinkapp.com/recipes/*",
+          "pages": 83,
+          "examples": [
+            "/recipes/alternatini",
+            "/recipes/aperol-spritz",
+            "/recipes/around-the-world-with-a-negroni"
+          ]
+        },
+        {
+          "group": "https://fixmeadrinkapp.com/recipes/*",
+          "pages": 2,
+          "examples": [
+            "/recipes/hummingbird",
+            "/recipes/visionario"
+          ]
+        },
+        {
+          "group": "https://fixmeadrinkapp.com/recipes/*",
+          "pages": 7,
+          "examples": [
+            "/recipes/angel-face",
+            "/recipes/dons-special-daiquiri",
+            "/recipes/horses-neck"
+          ]
+        }
+      ],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/cape-codder",
+      "label": "check",
+      "reason": "URL is unknown to Google",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-22T01:28:49.663Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-22T01:28:49.663Z",
+      "first_problem": "2026-12-22T01:28:49.663Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/harvest-sour",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-22T01:21:50.505Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-22T01:21:50.505Z",
+      "first_problem": "2026-12-22T01:21:50.505Z",
+      "state": "dropped"
+    }
+  ],
+  "new": []
+}
