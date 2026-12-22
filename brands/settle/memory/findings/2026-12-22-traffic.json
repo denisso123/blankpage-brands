@@ -1,0 +1,105 @@
+{
+  "schema": "traffic-findings/1",
+  "brand": "settle",
+  "name": "Settle",
+  "run_day": "2026-12-22",
+  "day": "2026-12-17",
+  "calendar": "America/Los_Angeles",
+  "windows": {
+    "day": {
+      "start": "2026-12-17",
+      "end": "2026-12-17"
+    },
+    "same_day_last_week": {
+      "start": "2026-12-10",
+      "end": "2026-12-10"
+    },
+    "last_7": {
+      "start": "2026-12-11",
+      "end": "2026-12-17"
+    },
+    "previous_7": {
+      "start": "2026-12-04",
+      "end": "2026-12-10"
+    }
+  },
+  "search_console": {
+    "state": "ok",
+    "property": "sc-domain:settleyourgut.com",
+    "day": {
+      "clicks": 0,
+      "impressions": 170
+    },
+    "same_day_last_week": {
+      "clicks": 0,
+      "impressions": 462
+    },
+    "last_7": {
+      "clicks": 1,
+      "impressions": 1975
+    },
+    "previous_7": {
+      "clicks": 3,
+      "impressions": 4042
+    },
+    "change": {
+      "day_vs_same_day_last_week": {
+        "clicks": null,
+        "impressions": -63.2
+      },
+      "last_7_vs_previous_7": {
+        "clicks": -66.7,
+        "impressions": -51.1
+      }
+    },
+    "spike_days": []
+  },
+  "bing": {
+    "state": "ok",
+    "site": "https://settleyourgut.com/",
+    "bing_last_day": "2026-12-20",
+    "day": {
+      "clicks": 1,
+      "impressions": 212
+    },
+    "same_day_last_week": {
+      "clicks": 1,
+      "impressions": 245
+    },
+    "last_7": {
+      "clicks": 5,
+      "impressions": 1382
+    },
+    "previous_7": {
+      "clicks": 7,
+      "impressions": 1522
+    }
+  },
+  "posthog": {
+    "state": "ok",
+    "project": 283510,
+    "unit": "events",
+    "events": [
+      {
+        "event": "app_handoff_clicked",
+        "day": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "same_day_last_week": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "last_7": {
+          "all": 1,
+          "from_organic_search": 1
+        },
+        "previous_7": {
+          "all": 0,
+          "from_organic_search": 0
+        }
+      }
+    ],
+    "none_in_14_days": []
+  }
+}
