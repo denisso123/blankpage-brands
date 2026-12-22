@@ -1,0 +1,129 @@
+{
+  "check": "index",
+  "site": "sc-domain:cutremurromania.ro",
+  "date": "2026-12-22",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 1995,
+  "known": 5395,
+  "left_out": [
+    {
+      "what": "3395 of 5395 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 1,
+    "skipped": 5,
+    "known": 1994
+  },
+  "first": false,
+  "counts": {
+    "dropped": 4,
+    "new": 0,
+    "still_open": 2,
+    "fixed": 15
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 3,
+    "closed": 4,
+    "not_checked": 0,
+    "held_back": 0,
+    "open_jobs": 3,
+    "forgotten": 0,
+    "groups": {
+      "groups": 5,
+      "pages": 10,
+      "created": [
+        {
+          "subject": "https://cutremurromania.ro/cutremur/*",
+          "mark": "open"
+        }
+      ],
+      "joined": [
+        {
+          "group": "https://cutremurromania.ro/cutremur/*",
+          "pages": 4,
+          "examples": [
+            "/cutremur/15-februarie-2023-ora-23-28-gorj",
+            "/cutremur/30-ianuarie-2019-ora-18-56-buzau",
+            "/cutremur/7-martie-2005-ora-08-52-buzau"
+          ]
+        }
+      ],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [
+        {
+          "subject": "https://cutremurromania.ro/arhiva/*/*"
+        },
+        {
+          "subject": "https://cutremurromania.ro/arhiva/*/*"
+        }
+      ],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [
+    {
+      "url": "https://cutremurromania.ro/cutremur/15-februarie-2023-ora-23-28-gorj",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-22T01:29:33.933Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-22T01:29:33.933Z",
+      "first_problem": "2026-12-22T01:29:33.933Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/30-ianuarie-2019-ora-18-56-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-22T01:31:00.152Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-22T01:31:00.152Z",
+      "first_problem": "2026-12-22T01:31:00.152Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/7-martie-2005-ora-08-52-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-22T01:23:56.821Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-22T01:23:56.821Z",
+      "first_problem": "2026-12-22T01:23:56.821Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/9-mai-2023-ora-00-33-gorj",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-22T01:28:53.684Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-22T01:28:53.684Z",
+      "first_problem": "2026-12-22T01:28:53.684Z",
+      "state": "dropped"
+    }
+  ],
+  "new": []
+}

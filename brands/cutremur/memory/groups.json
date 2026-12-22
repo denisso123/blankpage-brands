@@ -44,29 +44,7 @@
    "key": "unseen:discovered:/arhiva/*/*",
    "verdict_pages": null,
    "more": 0,
-   "members": {
-    "efcb32a4": {
-     "kind": "index-unseen:discovered",
-     "subject": "https://cutremurromania.ro/arhiva/2007/februarie",
-     "evidence": "Discovered - currently not indexed, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
-    },
-    "e551689e": {
-     "kind": "index-unseen:discovered",
-     "subject": "https://cutremurromania.ro/arhiva/2021/august",
-     "evidence": "Discovered - currently not indexed, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
-    },
-    "7c62115e": {
-     "kind": "index-unseen:discovered",
-     "subject": "https://cutremurromania.ro/arhiva/2026/ianuarie",
-     "evidence": "Discovered - currently not indexed, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
-    }
-   }
+   "members": {}
   },
   "07830b58": {
    "kind": "index-unseen:unknown",
@@ -74,29 +52,7 @@
    "key": "unseen:unknown:/arhiva/*/*",
    "verdict_pages": null,
    "more": 0,
-   "members": {
-    "b4ccb492": {
-     "kind": "index-unseen:unknown",
-     "subject": "https://cutremurromania.ro/arhiva/2020/septembrie",
-     "evidence": "URL is unknown to Google, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
-    },
-    "e521862c": {
-     "kind": "index-unseen:unknown",
-     "subject": "https://cutremurromania.ro/arhiva/2026/decembrie",
-     "evidence": "URL is unknown to Google, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
-    },
-    "263fc63e": {
-     "kind": "index-unseen:unknown",
-     "subject": "https://cutremurromania.ro/arhiva/2026/iunie",
-     "evidence": "URL is unknown to Google, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
-    }
-   }
+   "members": {}
   },
   "359afcff": {
    "kind": "index-unseen:crawled",
@@ -105,20 +61,6 @@
    "verdict_pages": null,
    "more": 0,
    "members": {
-    "21cd1e00": {
-     "kind": "index-unseen:crawled",
-     "subject": "https://cutremurromania.ro/cutremur/1-august-2021-ora-20-57-vaslui",
-     "evidence": "Crawled - currently not indexed, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
-    },
-    "78d78508": {
-     "kind": "index-unseen:crawled",
-     "subject": "https://cutremurromania.ro/cutremur/1-decembrie-2010-ora-14-28-vrancea",
-     "evidence": "Crawled - currently not indexed, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
-    },
     "3ab0c719": {
      "kind": "index-unseen:crawled",
      "subject": "https://cutremurromania.ro/cutremur/17-februarie-2023-ora-21-01-gorj",
@@ -126,47 +68,49 @@
      "first_seen": "2026-12-19T01:22:07.924Z",
      "last_seen": "2026-12-20T01:21:18.721Z"
     },
-    "d8a2d90f": {
-     "kind": "index-unseen:crawled",
-     "subject": "https://cutremurromania.ro/cutremur/24-mai-2023-ora-09-09-vrancea",
-     "evidence": "Crawled - currently not indexed, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
-    },
-    "9a68edbd": {
-     "kind": "index-unseen:crawled",
-     "subject": "https://cutremurromania.ro/cutremur/25-februarie-2024-ora-08-13-bihor",
-     "evidence": "Crawled - currently not indexed, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
-    },
-    "86fcc49b": {
-     "kind": "index-unseen:crawled",
-     "subject": "https://cutremurromania.ro/cutremur/29-august-2023-ora-22-50-vrancea",
-     "evidence": "Crawled - currently not indexed, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
-    },
     "61e16f2b": {
      "kind": "index-unseen:crawled",
      "subject": "https://cutremurromania.ro/cutremur/3-august-2026-ora-23-47-vrancea",
-     "evidence": "Crawled - currently not indexed, asked 2026-12-14, in the sitemap",
+     "evidence": "Crawled - currently not indexed, asked 2026-12-22, in the sitemap",
      "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
+     "last_seen": "2026-12-22T01:32:26.405Z"
+    }
+   }
+  },
+  "d977782e": {
+   "kind": "index-drop",
+   "subject": "https://cutremurromania.ro/cutremur/*",
+   "key": "index:/cutremur/*",
+   "verdict_pages": null,
+   "more": 0,
+   "members": {
+    "965f8c5d": {
+     "kind": "index-drop",
+     "subject": "https://cutremurromania.ro/cutremur/15-februarie-2023-ora-23-28-gorj",
+     "evidence": "dropped out 2026-12-22, Crawled - currently not indexed",
+     "first_seen": "2026-12-22T01:32:26.405Z",
+     "last_seen": "2026-12-22T01:32:26.405Z"
     },
-    "7dd9a3dd": {
-     "kind": "index-unseen:crawled",
-     "subject": "https://cutremurromania.ro/cutremur/4-noiembrie-2024-ora-01-21-vrancea",
-     "evidence": "Crawled - currently not indexed, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
+    "617d9022": {
+     "kind": "index-drop",
+     "subject": "https://cutremurromania.ro/cutremur/30-ianuarie-2019-ora-18-56-buzau",
+     "evidence": "dropped out 2026-12-22, Crawled - currently not indexed",
+     "first_seen": "2026-12-22T01:32:26.405Z",
+     "last_seen": "2026-12-22T01:32:26.405Z"
     },
-    "0baf2f53": {
-     "kind": "index-unseen:crawled",
-     "subject": "https://cutremurromania.ro/cutremur/8-martie-2025-ora-01-21-buzau",
-     "evidence": "Crawled - currently not indexed, asked 2026-12-14, in the sitemap",
-     "first_seen": "2026-12-19T01:22:07.924Z",
-     "last_seen": "2026-12-21T01:21:19.692Z"
+    "dded6bbe": {
+     "kind": "index-drop",
+     "subject": "https://cutremurromania.ro/cutremur/7-martie-2005-ora-08-52-buzau",
+     "evidence": "dropped out 2026-12-22, Crawled - currently not indexed",
+     "first_seen": "2026-12-22T01:32:26.405Z",
+     "last_seen": "2026-12-22T01:32:26.405Z"
+    },
+    "a80786f7": {
+     "kind": "index-drop",
+     "subject": "https://cutremurromania.ro/cutremur/9-mai-2023-ora-00-33-gorj",
+     "evidence": "dropped out 2026-12-22, Crawled - currently not indexed",
+     "first_seen": "2026-12-22T01:32:26.405Z",
+     "last_seen": "2026-12-22T01:32:26.405Z"
     }
    }
   }
