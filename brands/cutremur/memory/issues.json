@@ -133,43 +133,17 @@
         "checked_at": "2026-12-21T01:54:24.208Z"
       },
       {
-        "id": "d977782e",
-        "kind": "index-drop",
-        "subject": "https://cutremurromania.ro/cutremur/*",
-        "evidence": "4 pages, such as /cutremur/15-februarie-2023-ora-23-28-gorj, /cutremur/30-ianuarie-2019-ora-18-56-buzau, /cutremur/7-martie-2005-ora-08-52-buzau",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-22T01:32:26.405Z",
-        "last_found": "2026-12-22T01:32:26.405Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:32:26.405Z"
-      },
-      {
         "id": "359afcff",
         "kind": "index-unseen:crawled",
         "subject": "https://cutremurromania.ro/cutremur/*",
-        "evidence": "2 pages, such as /cutremur/17-februarie-2023-ora-21-01-gorj, /cutremur/3-august-2026-ora-23-47-vrancea",
+        "evidence": "23 pages, such as /cutremur/11-iulie-2012-ora-14-45-buzau, /cutremur/13-martie-2015-ora-06-39-buzau, /cutremur/15-noiembrie-2018-ora-19-38-vrancea",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:22:07.924Z",
-        "last_found": "2026-12-22T01:32:26.405Z",
+        "last_found": "2026-12-23T01:21:13.613Z",
         "seen": "found",
-        "checked_at": "2026-12-22T01:32:26.405Z"
-      },
-      {
-        "id": "2482847f",
-        "kind": "index-unseen:discovered",
-        "subject": "https://cutremurromania.ro/cutremur/28-septembrie-2026-ora-06-48-vrancea",
-        "evidence": "Discovered - currently not indexed, asked 2026-12-22, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:22:07.924Z",
-        "last_found": "2026-12-22T01:32:26.405Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:32:26.405Z"
+        "checked_at": "2026-12-23T01:21:13.613Z"
       },
       {
         "id": "b253f72e",
@@ -621,6 +595,58 @@
         "checked_at": "2026-12-17T15:18:37.715Z"
       },
       {
+        "id": "d977782e",
+        "kind": "index-drop",
+        "subject": "https://cutremurromania.ro/cutremur/*",
+        "evidence": "4 pages, such as /cutremur/15-februarie-2023-ora-23-28-gorj, /cutremur/30-ianuarie-2019-ora-18-56-buzau, /cutremur/7-martie-2005-ora-08-52-buzau",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-22T01:32:26.405Z",
+        "last_found": "2026-12-22T01:32:26.405Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:32:26.405Z"
+      },
+      {
+        "id": "2482847f",
+        "kind": "index-unseen:discovered",
+        "subject": "https://cutremurromania.ro/cutremur/28-septembrie-2026-ora-06-48-vrancea",
+        "evidence": "Discovered - currently not indexed, asked 2026-12-22, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:22:07.924Z",
+        "last_found": "2026-12-22T01:32:26.405Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:32:26.405Z"
+      },
+      {
+        "id": "656dbeb9",
+        "kind": "index-unseen:discovered",
+        "subject": "https://cutremurromania.ro/judet/dambovita",
+        "evidence": "Discovered - currently not indexed, asked 2026-12-14, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:22:07.924Z",
+        "last_found": "2026-12-21T01:21:19.692Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:32:26.405Z"
+      },
+      {
+        "id": "9756c444",
+        "kind": "index-unseen:discovered",
+        "subject": "https://cutremurromania.ro/judet/valcea",
+        "evidence": "Discovered - currently not indexed, asked 2026-12-14, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:22:07.924Z",
+        "last_found": "2026-12-21T01:21:19.692Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:32:26.405Z"
+      },
+      {
         "id": "f6713f76",
         "kind": "quick-wins",
         "subject": "\"a fost cutremur acum 2 minute\" on https://cutremurromania.ro/",
@@ -657,33 +683,7 @@
         "first_found": "2026-12-19T01:22:07.924Z",
         "last_found": "2026-12-21T01:21:19.692Z",
         "seen": "not-found",
-        "checked_at": "2026-12-22T01:32:26.478Z"
-      },
-      {
-        "id": "656dbeb9",
-        "kind": "index-unseen:discovered",
-        "subject": "https://cutremurromania.ro/judet/dambovita",
-        "evidence": "Discovered - currently not indexed, asked 2026-12-14, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:22:07.924Z",
-        "last_found": "2026-12-21T01:21:19.692Z",
-        "seen": "not-found",
-        "checked_at": "2026-12-22T01:32:26.405Z"
-      },
-      {
-        "id": "9756c444",
-        "kind": "index-unseen:discovered",
-        "subject": "https://cutremurromania.ro/judet/valcea",
-        "evidence": "Discovered - currently not indexed, asked 2026-12-14, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:22:07.924Z",
-        "last_found": "2026-12-21T01:21:19.692Z",
-        "seen": "not-found",
-        "checked_at": "2026-12-22T01:32:26.405Z"
+        "checked_at": "2026-12-23T01:21:13.681Z"
       },
       {
         "id": "07830b58",
@@ -696,7 +696,7 @@
         "first_found": "2026-12-19T01:22:07.924Z",
         "last_found": "2026-12-21T01:21:19.692Z",
         "seen": "not-found",
-        "checked_at": "2026-12-22T01:32:26.478Z"
+        "checked_at": "2026-12-23T01:21:13.681Z"
       },
       {
         "id": "306edb6a",

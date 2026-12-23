@@ -1,0 +1,64 @@
+{
+  "check": "index",
+  "site": "sc-domain:cutremurromania.ro",
+  "date": "2026-12-23",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 1,
+  "known": 5394,
+  "left_out": [
+    {
+      "what": "3394 of 5394 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 0,
+    "skipped": 1967,
+    "known": 33
+  },
+  "first": false,
+  "counts": {
+    "dropped": 0,
+    "new": 0,
+    "still_open": 0,
+    "fixed": 0
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 1,
+    "closed": 0,
+    "not_checked": 4,
+    "held_back": 0,
+    "open_jobs": 5,
+    "forgotten": 0,
+    "groups": {
+      "groups": 5,
+      "pages": 31,
+      "created": [],
+      "joined": [
+        {
+          "group": "https://cutremurromania.ro/cutremur/*",
+          "pages": 21,
+          "examples": [
+            "/cutremur/11-iulie-2012-ora-14-45-buzau",
+            "/cutremur/13-martie-2015-ora-06-39-buzau",
+            "/cutremur/15-noiembrie-2018-ora-19-38-vrancea"
+          ]
+        }
+      ],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [],
+  "new": []
+}
