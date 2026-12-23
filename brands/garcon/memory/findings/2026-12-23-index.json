@@ -1,0 +1,206 @@
+{
+  "check": "index",
+  "site": "sc-domain:fixmeadrinkapp.com",
+  "date": "2026-12-23",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 9,
+  "known": 5961,
+  "left_out": [
+    {
+      "what": "3961 of 5961 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 0,
+    "skipped": 1973,
+    "known": 27
+  },
+  "first": false,
+  "counts": {
+    "dropped": 0,
+    "new": 11,
+    "still_open": 9,
+    "fixed": 0
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 2,
+    "closed": 0,
+    "not_checked": 13,
+    "held_back": 0,
+    "open_jobs": 15,
+    "forgotten": 0,
+    "groups": {
+      "groups": 10,
+      "pages": 1483,
+      "created": [],
+      "joined": [
+        {
+          "group": "https://fixmeadrinkapp.com/recipes/*",
+          "pages": 682,
+          "examples": [
+            "/recipes/20th-century-cocktail",
+            "/recipes/a-rose-by-any-other-name",
+            "/recipes/abc-cocktail"
+          ]
+        },
+        {
+          "group": "https://fixmeadrinkapp.com/recipes/*",
+          "pages": 5,
+          "examples": [
+            "/recipes/brandy-blazer",
+            "/recipes/eye-candy",
+            "/recipes/fall-forward"
+          ]
+        }
+      ],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [],
+  "new": [
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/black-widow",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-17T01:24:18.168Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:24:18.168Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/columbus-daiquiri",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-17T01:23:38.462Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:23:38.462Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/darb",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-17T01:25:55.121Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:25:55.121Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/fizzy-colada",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-17T01:24:32.045Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:24:32.045Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/golden-ivy",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-17T01:28:47.065Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:28:47.065Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/killer-punch",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-17T01:24:39.379Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:24:39.379Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/lioness",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-17T01:31:18.149Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:31:18.149Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/mad-monk-milkshake",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-17T01:28:58.856Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:28:58.856Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/passbour-cooler",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-17T01:26:22.042Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:26:22.042Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/red-light",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-17T01:30:26.816Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:30:26.816Z",
+      "state": "new"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/sparkling-perry",
+      "label": "check",
+      "reason": "Submitted and indexed",
+      "verdict": "PASS",
+      "inspected_at": "2026-12-17T01:27:50.475Z",
+      "status": 429,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-17T01:27:50.475Z",
+      "state": "new"
+    }
+  ]
+}

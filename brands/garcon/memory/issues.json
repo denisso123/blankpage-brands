@@ -3,160 +3,30 @@
   "sites": {
     "sc-domain:fixmeadrinkapp.com": [
       {
-        "id": "fbc9b006",
-        "kind": "index-drop",
-        "subject": "https://fixmeadrinkapp.com/recipes/cape-codder",
-        "evidence": "dropped out 2026-12-22, URL is unknown to Google",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-22T01:30:06.408Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "16f28d82",
-        "kind": "index-drop",
-        "subject": "https://fixmeadrinkapp.com/recipes/harvest-sour",
-        "evidence": "dropped out 2026-12-22, Crawled - currently not indexed",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-22T01:30:06.408Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "2d3eb42f",
-        "kind": "index-unseen:crawled",
-        "subject": "https://fixmeadrinkapp.com/collections/by-ingredient",
-        "evidence": "Crawled - currently not indexed, asked 2026-12-22, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "a73cda11",
-        "kind": "index-unseen:crawled",
-        "subject": "https://fixmeadrinkapp.com/collections/by-spirit",
-        "evidence": "Crawled - currently not indexed, asked 2026-12-22, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "06a2dbdd",
-        "kind": "index-unseen:crawled",
-        "subject": "https://fixmeadrinkapp.com/ingredients/a-z",
-        "evidence": "Crawled - currently not indexed, asked 2026-12-22, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
         "id": "c9418644",
         "kind": "index-unseen:crawled",
         "subject": "https://fixmeadrinkapp.com/recipes/*",
-        "evidence": "8 pages, such as /recipes/a-z, /recipes/barnum-was-right, /recipes/bourbon-smash",
+        "evidence": "13 pages, such as /recipes/a-z, /recipes/barnum-was-right, /recipes/bourbon-smash",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
+        "last_found": "2026-12-23T01:19:59.839Z",
         "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "3893d57d",
-        "kind": "index-unseen:crawled",
-        "subject": "https://fixmeadrinkapp.com/support",
-        "evidence": "Crawled - currently not indexed, asked 2026-12-22, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "e6ab6aaa",
-        "kind": "index-unseen:discovered",
-        "subject": "https://fixmeadrinkapp.com/privacy-policy/chrome-extension",
-        "evidence": "Discovered - currently not indexed, asked 2026-12-22, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "ac36bb38",
-        "kind": "index-unseen:discovered",
-        "subject": "https://fixmeadrinkapp.com/recipes/*",
-        "evidence": "20 pages, such as /recipes/angel-face, /recipes/aviation, /recipes/bellini",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "5b1c6672",
-        "kind": "index-unseen:unknown",
-        "subject": "https://fixmeadrinkapp.com/glossary",
-        "evidence": "URL is unknown to Google, asked 2026-12-22, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "686f178f",
-        "kind": "index-unseen:unknown",
-        "subject": "https://fixmeadrinkapp.com/ingredients/*",
-        "evidence": "4 pages, such as /ingredients/garnishes, /ingredients/liqueurs-and-aperitifs, /ingredients/mixers-and-juices",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
+        "checked_at": "2026-12-23T01:19:59.839Z"
       },
       {
         "id": "672fc284",
         "kind": "index-unseen:unknown",
         "subject": "https://fixmeadrinkapp.com/recipes/*",
-        "evidence": "737 pages, such as /recipes/25th-hour, /recipes/absinthe-gimlet, /recipes/absinthe-spider-highball",
+        "evidence": "1419 pages, such as /recipes/20th-century-cocktail, /recipes/25th-hour, /recipes/a-rose-by-any-other-name",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
+        "last_found": "2026-12-23T01:19:59.839Z",
         "seen": "found",
-        "checked_at": "2026-12-22T01:30:06.408Z"
+        "checked_at": "2026-12-23T01:19:59.839Z"
       },
       {
         "id": "f48ddaad",
@@ -224,6 +94,110 @@
         "checked_at": "2026-12-21T01:52:23.175Z"
       },
       {
+        "id": "fbc9b006",
+        "kind": "index-drop",
+        "subject": "https://fixmeadrinkapp.com/recipes/cape-codder",
+        "evidence": "dropped out 2026-12-22, URL is unknown to Google",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-22T01:30:06.408Z",
+        "last_found": "2026-12-22T01:30:06.408Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:30:06.408Z"
+      },
+      {
+        "id": "16f28d82",
+        "kind": "index-drop",
+        "subject": "https://fixmeadrinkapp.com/recipes/harvest-sour",
+        "evidence": "dropped out 2026-12-22, Crawled - currently not indexed",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-22T01:30:06.408Z",
+        "last_found": "2026-12-22T01:30:06.408Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:30:06.408Z"
+      },
+      {
+        "id": "2d3eb42f",
+        "kind": "index-unseen:crawled",
+        "subject": "https://fixmeadrinkapp.com/collections/by-ingredient",
+        "evidence": "Crawled - currently not indexed, asked 2026-12-22, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-22T01:30:06.408Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:30:06.408Z"
+      },
+      {
+        "id": "a73cda11",
+        "kind": "index-unseen:crawled",
+        "subject": "https://fixmeadrinkapp.com/collections/by-spirit",
+        "evidence": "Crawled - currently not indexed, asked 2026-12-22, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-22T01:30:06.408Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:30:06.408Z"
+      },
+      {
+        "id": "06a2dbdd",
+        "kind": "index-unseen:crawled",
+        "subject": "https://fixmeadrinkapp.com/ingredients/a-z",
+        "evidence": "Crawled - currently not indexed, asked 2026-12-22, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-22T01:30:06.408Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:30:06.408Z"
+      },
+      {
+        "id": "3893d57d",
+        "kind": "index-unseen:crawled",
+        "subject": "https://fixmeadrinkapp.com/support",
+        "evidence": "Crawled - currently not indexed, asked 2026-12-22, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-22T01:30:06.408Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:30:06.408Z"
+      },
+      {
+        "id": "e6ab6aaa",
+        "kind": "index-unseen:discovered",
+        "subject": "https://fixmeadrinkapp.com/privacy-policy/chrome-extension",
+        "evidence": "Discovered - currently not indexed, asked 2026-12-22, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-22T01:30:06.408Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:30:06.408Z"
+      },
+      {
+        "id": "ac36bb38",
+        "kind": "index-unseen:discovered",
+        "subject": "https://fixmeadrinkapp.com/recipes/*",
+        "evidence": "20 pages, such as /recipes/angel-face, /recipes/aviation, /recipes/bellini",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-22T01:30:06.408Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:30:06.408Z"
+      },
+      {
         "id": "d33f5c7d",
         "kind": "index-unseen:unknown",
         "subject": "https://fixmeadrinkapp.com/authors/garcon",
@@ -235,6 +209,32 @@
         "last_found": "2026-12-20T01:20:12.270Z",
         "seen": "not-checked",
         "checked_at": "2026-12-20T01:20:12.270Z"
+      },
+      {
+        "id": "5b1c6672",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/glossary",
+        "evidence": "URL is unknown to Google, asked 2026-12-22, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-22T01:30:06.408Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:30:06.408Z"
+      },
+      {
+        "id": "686f178f",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/ingredients/*",
+        "evidence": "4 pages, such as /ingredients/garnishes, /ingredients/liqueurs-and-aperitifs, /ingredients/mixers-and-juices",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-22T01:30:06.408Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-22T01:30:06.408Z"
       },
       {
         "id": "ca42648b",
@@ -676,7 +676,7 @@
         "first_found": "2026-12-17T12:17:32.898Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-22T01:30:06.518Z"
+        "checked_at": "2026-12-23T01:19:59.931Z"
       },
       {
         "id": "901f149d",
@@ -689,7 +689,7 @@
         "first_found": "2026-12-17T12:17:32.898Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-22T01:30:06.518Z"
+        "checked_at": "2026-12-23T01:19:59.931Z"
       }
     ]
   }

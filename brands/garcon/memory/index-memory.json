@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T01:30:06.408Z",
+ "updated_at": "2026-12-23T01:19:59.839Z",
  "pages": [
   {
    "url": "https://fixmeadrinkapp.com/",
@@ -2636,7 +2636,7 @@
    "label": "fix",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-15T08:54:03.692Z",
+   "inspected_at": "2026-12-23T01:19:50.085Z",
    "status": 404,
    "redirects_to": null,
    "in_sitemap": false,
@@ -3120,7 +3120,7 @@
    "label": "fix",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-15T08:54:03.892Z",
+   "inspected_at": "2026-12-23T01:19:50.024Z",
    "status": 404,
    "redirects_to": null,
    "in_sitemap": false,
@@ -6585,7 +6585,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-15T08:54:04.386Z",
+   "inspected_at": "2026-12-23T01:19:49.972Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -7443,8 +7443,8 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-17T01:25:05.578Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:25:05.579Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-17T01:25:05.578Z"
@@ -11598,14 +11598,14 @@
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/black-widow",
-   "label": "indexed",
+   "label": "check",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-17T01:24:18.167Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:24:18.168Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
-   "first_problem": null
+   "first_problem": "2026-12-17T01:24:18.168Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/black-widows-bite",
@@ -15188,7 +15188,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-15T08:54:05.260Z",
+   "inspected_at": "2026-12-23T01:19:50.038Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -15518,7 +15518,7 @@
    "label": "expected",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-15T08:54:05.446Z",
+   "inspected_at": "2026-12-23T01:19:50.031Z",
    "status": 308,
    "redirects_to": "https://fixmeadrinkapp.com/recipes/cazador",
    "in_sitemap": false,
@@ -17946,14 +17946,14 @@
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/columbus-daiquiri",
-   "label": "indexed",
+   "label": "check",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-17T01:23:38.461Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:23:38.462Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
-   "first_problem": null
+   "first_problem": "2026-12-17T01:23:38.462Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/combustible-edison",
@@ -19849,14 +19849,14 @@
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/darb",
-   "label": "indexed",
+   "label": "check",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-17T01:25:55.120Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:25:55.121Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
-   "first_problem": null
+   "first_problem": "2026-12-17T01:25:55.121Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/dark-and-smoky",
@@ -22580,8 +22580,8 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-17T01:29:36.893Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:29:36.894Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-17T01:29:36.893Z"
@@ -24689,14 +24689,14 @@
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/fizzy-colada",
-   "label": "indexed",
+   "label": "check",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-17T01:24:32.044Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:24:32.045Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
-   "first_problem": null
+   "first_problem": "2026-12-17T01:24:32.045Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/fizzy-fresh",
@@ -25044,7 +25044,7 @@
    "label": "expected",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-15T08:54:09.537Z",
+   "inspected_at": "2026-12-23T01:19:50.034Z",
    "status": 308,
    "redirects_to": "https://fixmeadrinkapp.com/recipes/flutter",
    "in_sitemap": false,
@@ -28176,14 +28176,14 @@
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/golden-ivy",
-   "label": "indexed",
+   "label": "check",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-17T01:28:47.064Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:28:47.065Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
-   "first_problem": null
+   "first_problem": "2026-12-17T01:28:47.065Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/golden-mac",
@@ -28685,7 +28685,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-15T08:54:09.706Z",
+   "inspected_at": "2026-12-23T01:19:50.036Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -34326,14 +34326,14 @@
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/killer-punch",
-   "label": "indexed",
+   "label": "check",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-17T01:24:39.378Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:24:39.379Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
-   "first_problem": null
+   "first_problem": "2026-12-17T01:24:39.379Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/killer-queen",
@@ -36375,7 +36375,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-15T08:54:10.744Z",
+   "inspected_at": "2026-12-23T01:19:50.054Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -36449,14 +36449,14 @@
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/lioness",
-   "label": "indexed",
+   "label": "check",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-17T01:31:18.148Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:31:18.149Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
-   "first_problem": null
+   "first_problem": "2026-12-17T01:31:18.149Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/lions-tail",
@@ -37527,14 +37527,14 @@
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/mad-monk-milkshake",
-   "label": "indexed",
+   "label": "check",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-17T01:28:58.855Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:28:58.856Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
-   "first_problem": null
+   "first_problem": "2026-12-17T01:28:58.856Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/madame-lily",
@@ -45238,14 +45238,14 @@
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/passbour-cooler",
-   "label": "indexed",
+   "label": "check",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-17T01:26:22.041Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:26:22.042Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
-   "first_problem": null
+   "first_problem": "2026-12-17T01:26:22.042Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/passepartout",
@@ -47364,8 +47364,8 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-17T01:27:29.298Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:27:29.299Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-17T01:27:29.298Z"
@@ -49781,14 +49781,14 @@
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/red-light",
-   "label": "indexed",
+   "label": "check",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-17T01:30:26.815Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:30:26.816Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
-   "first_problem": null
+   "first_problem": "2026-12-17T01:30:26.816Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/red-manhattan",
@@ -52149,7 +52149,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-15T08:53:59.909Z",
+   "inspected_at": "2026-12-23T01:19:50.103Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
@@ -52919,8 +52919,8 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-17T01:28:11.032Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:28:11.033Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-17T01:28:11.032Z"
@@ -53491,8 +53491,8 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-17T01:28:58.838Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:28:58.839Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-17T01:28:58.838Z"
@@ -55281,14 +55281,14 @@
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/sparkling-perry",
-   "label": "indexed",
+   "label": "check",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-17T01:27:50.474Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:27:50.475Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
-   "first_problem": null
+   "first_problem": "2026-12-17T01:27:50.475Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/special",
@@ -55691,8 +55691,8 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-17T01:25:16.876Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:25:16.877Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-17T01:25:16.876Z"
@@ -58452,8 +58452,8 @@
    "label": "check",
    "reason": "URL is unknown to Google",
    "verdict": "NEUTRAL",
-   "inspected_at": "2026-12-17T01:30:48.563Z",
-   "status": 200,
+   "inspected_at": "2026-12-17T01:30:48.564Z",
+   "status": 429,
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": "2026-12-17T01:30:48.563Z"
