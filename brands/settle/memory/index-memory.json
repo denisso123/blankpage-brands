@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T01:20:20.548Z",
+ "updated_at": "2026-12-23T01:20:05.698Z",
  "pages": [
   {
    "url": "http://settleyourgut.com/legal/subscription-terms.html",
@@ -73,7 +73,7 @@
    "label": "indexed",
    "reason": "Submitted and indexed",
    "verdict": "PASS",
-   "inspected_at": "2026-12-22T01:20:18.609Z",
+   "inspected_at": "2026-12-22T01:20:18.610Z",
    "status": 200,
    "redirects_to": null,
    "in_sitemap": true,
