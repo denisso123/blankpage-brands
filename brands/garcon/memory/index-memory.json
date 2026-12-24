@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T01:19:59.839Z",
+ "updated_at": "2026-12-24T01:20:05.590Z",
  "pages": [
   {
    "url": "https://fixmeadrinkapp.com/",
@@ -15501,6 +15501,17 @@
    "redirects_to": null,
    "in_sitemap": true,
    "first_problem": null
+  },
+  {
+   "url": "https://fixmeadrinkapp.com/recipes/causeway-e8eac10d-6022-4bab-831b-bcdc2ade125c",
+   "label": "check",
+   "reason": "Submitted and indexed",
+   "verdict": "PASS",
+   "inspected_at": "2026-12-24T01:20:00.524Z",
+   "status": 429,
+   "redirects_to": null,
+   "in_sitemap": false,
+   "first_problem": "2026-12-24T01:20:00.524Z"
   },
   {
    "url": "https://fixmeadrinkapp.com/recipes/cazador",
