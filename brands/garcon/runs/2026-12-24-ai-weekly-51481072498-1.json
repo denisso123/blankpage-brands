@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "brand": "garcon",
+  "job": "ai-weekly",
+  "scheduledFor": "2026-12-24",
+  "trigger": "schedule",
+  "dryRun": true,
+  "runId": "51481072498",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/51481072498",
+  "startedAt": "2026-12-24T01:25:15.897Z",
+  "finishedAt": "2026-12-24T01:28:32.147Z",
+  "status": "partial",
+  "steps": [
+    {
+      "name": "restore-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    },
+    {
+      "name": "budget",
+      "state": "ok",
+      "covered": {
+        "questions": 30
+      }
+    },
+    {
+      "name": "ai-answers",
+      "state": "partial",
+      "covered": {
+        "questions": 30,
+        "answers": 116
+      },
+      "leftOut": [
+        {
+          "what": "4 AI answers",
+          "reason": "the engine could not give one"
+        }
+      ]
+    },
+    {
+      "name": "compare",
+      "state": "ok",
+      "covered": {
+        "checks": 2
+      }
+    },
+    {
+      "name": "save-memory",
+      "state": "ok",
+      "covered": {
+        "memoryFiles": 3
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "dataforseo",
+      "state": "ok"
+    }
+  ],
+  "covered": {
+    "questions": 30,
+    "answers": 116
+  },
+  "leftOut": [
+    {
+      "what": "4 AI answers",
+      "reason": "the engine could not give one"
+    }
+  ],
+  "spendUsd": 0.324,
+  "spend": [
+    {
+      "source": "dataforseo",
+      "usd": 0.324
+    }
+  ],
+  "waiting": [],
+  "error": null
+}
