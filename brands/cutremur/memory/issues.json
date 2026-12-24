@@ -136,14 +136,27 @@
         "id": "359afcff",
         "kind": "index-unseen:crawled",
         "subject": "https://cutremurromania.ro/cutremur/*",
-        "evidence": "23 pages, such as /cutremur/11-iulie-2012-ora-14-45-buzau, /cutremur/13-martie-2015-ora-06-39-buzau, /cutremur/15-noiembrie-2018-ora-19-38-vrancea",
+        "evidence": "22 pages, such as /cutremur/11-iulie-2012-ora-14-45-buzau, /cutremur/13-martie-2015-ora-06-39-buzau, /cutremur/15-noiembrie-2018-ora-19-38-vrancea",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:22:07.924Z",
-        "last_found": "2026-12-23T01:21:13.613Z",
+        "last_found": "2026-12-24T01:21:44.185Z",
         "seen": "found",
-        "checked_at": "2026-12-23T01:21:13.613Z"
+        "checked_at": "2026-12-24T01:21:44.185Z"
+      },
+      {
+        "id": "e6773730",
+        "kind": "index-unseen:discovered",
+        "subject": "https://cutremurromania.ro/cutremur/23-decembrie-2026-ora-12-30-valcea",
+        "evidence": "Discovered - currently not indexed, asked 2026-12-24, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-24T01:21:44.185Z",
+        "last_found": "2026-12-24T01:21:44.185Z",
+        "seen": "found",
+        "checked_at": "2026-12-24T01:21:44.185Z"
       },
       {
         "id": "b253f72e",
@@ -683,7 +696,7 @@
         "first_found": "2026-12-19T01:22:07.924Z",
         "last_found": "2026-12-21T01:21:19.692Z",
         "seen": "not-found",
-        "checked_at": "2026-12-23T01:21:13.681Z"
+        "checked_at": "2026-12-24T01:21:44.274Z"
       },
       {
         "id": "07830b58",
@@ -696,7 +709,7 @@
         "first_found": "2026-12-19T01:22:07.924Z",
         "last_found": "2026-12-21T01:21:19.692Z",
         "seen": "not-found",
-        "checked_at": "2026-12-23T01:21:13.681Z"
+        "checked_at": "2026-12-24T01:21:44.274Z"
       },
       {
         "id": "306edb6a",

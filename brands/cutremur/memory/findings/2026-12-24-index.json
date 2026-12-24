@@ -1,0 +1,67 @@
+{
+  "check": "index",
+  "site": "sc-domain:cutremurromania.ro",
+  "date": "2026-12-24",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 68,
+  "known": 5396,
+  "left_out": [
+    {
+      "what": "3396 of 5396 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 2,
+    "skipped": 1932,
+    "known": 66
+  },
+  "first": false,
+  "counts": {
+    "dropped": 0,
+    "new": 1,
+    "still_open": 0,
+    "fixed": 1
+  },
+  "issues": {
+    "added": 1,
+    "found_again": 1,
+    "closed": 0,
+    "not_checked": 4,
+    "held_back": 0,
+    "open_jobs": 6,
+    "forgotten": 0,
+    "groups": {
+      "groups": 5,
+      "pages": 30,
+      "created": [],
+      "joined": [],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [],
+  "new": [
+    {
+      "url": "https://cutremurromania.ro/cutremur/23-decembrie-2026-ora-12-30-valcea",
+      "label": "check",
+      "reason": "Discovered - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-24T01:20:08.023Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "first_problem": "2026-12-24T01:20:08.023Z",
+      "state": "new"
+    }
+  ]
+}
