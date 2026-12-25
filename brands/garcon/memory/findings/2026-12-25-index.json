@@ -1,0 +1,113 @@
+{
+  "check": "index",
+  "site": "sc-domain:fixmeadrinkapp.com",
+  "date": "2026-12-25",
+  "ran": true,
+  "complete": false,
+  "answered": 1999,
+  "asked_now": 1991,
+  "known": 5963,
+  "left_out": [
+    {
+      "what": "1 pages",
+      "reason": "URL Inspection failed"
+    },
+    {
+      "what": "3963 of 5963 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 1999,
+    "filed": 1,
+    "skipped": 8,
+    "known": 1990
+  },
+  "first": false,
+  "counts": {
+    "dropped": 3,
+    "new": 0,
+    "still_open": 765,
+    "fixed": 16
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 3,
+    "closed": 0,
+    "not_checked": 11,
+    "held_back": 0,
+    "open_jobs": 14,
+    "forgotten": 0,
+    "groups": {
+      "groups": 11,
+      "pages": 1484,
+      "created": [
+        {
+          "subject": "https://fixmeadrinkapp.com/recipes/*",
+          "mark": "open"
+        }
+      ],
+      "joined": [
+        {
+          "group": "https://fixmeadrinkapp.com/recipes/*",
+          "pages": 5,
+          "examples": [
+            "/recipes/cape-codder",
+            "/recipes/harvest-sour",
+            "/recipes/adelante"
+          ]
+        }
+      ],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 2,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/adelante",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-25T01:21:03.509Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-25T01:21:03.509Z",
+      "first_problem": "2026-12-25T01:21:03.509Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/brunswick",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-25T01:27:53.287Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-25T01:27:53.287Z",
+      "first_problem": "2026-12-25T01:27:53.287Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://fixmeadrinkapp.com/recipes/flying-grasshopper",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-25T01:22:46.616Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-25T01:22:46.616Z",
+      "first_problem": "2026-12-25T01:22:46.616Z",
+      "state": "dropped"
+    }
+  ],
+  "new": []
+}

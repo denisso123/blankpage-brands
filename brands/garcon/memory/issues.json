@@ -3,17 +3,30 @@
   "sites": {
     "sc-domain:fixmeadrinkapp.com": [
       {
+        "id": "f3b01f6b",
+        "kind": "index-drop",
+        "subject": "https://fixmeadrinkapp.com/recipes/*",
+        "evidence": "5 pages, such as /recipes/adelante, /recipes/brunswick, /recipes/cape-codder",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-22T01:30:06.408Z",
+        "last_found": "2026-12-25T01:31:03.220Z",
+        "seen": "found",
+        "checked_at": "2026-12-25T01:31:03.220Z"
+      },
+      {
         "id": "c9418644",
         "kind": "index-unseen:crawled",
         "subject": "https://fixmeadrinkapp.com/recipes/*",
-        "evidence": "13 pages, such as /recipes/a-z, /recipes/barnum-was-right, /recipes/bourbon-smash",
+        "evidence": "8 pages, such as /recipes/a-z, /recipes/barnum-was-right, /recipes/bourbon-smash",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-24T01:20:05.590Z",
+        "last_found": "2026-12-25T01:31:03.220Z",
         "seen": "found",
-        "checked_at": "2026-12-24T01:20:05.590Z"
+        "checked_at": "2026-12-25T01:31:03.220Z"
       },
       {
         "id": "672fc284",
@@ -24,9 +37,9 @@
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-24T01:20:05.590Z",
+        "last_found": "2026-12-25T01:31:03.220Z",
         "seen": "found",
-        "checked_at": "2026-12-24T01:20:05.590Z"
+        "checked_at": "2026-12-25T01:31:03.220Z"
       },
       {
         "id": "f48ddaad",
@@ -92,32 +105,6 @@
         "last_found": "2026-12-21T01:52:23.175Z",
         "seen": "found",
         "checked_at": "2026-12-21T01:52:23.175Z"
-      },
-      {
-        "id": "fbc9b006",
-        "kind": "index-drop",
-        "subject": "https://fixmeadrinkapp.com/recipes/cape-codder",
-        "evidence": "dropped out 2026-12-22, URL is unknown to Google",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-22T01:30:06.408Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "not-checked",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "16f28d82",
-        "kind": "index-drop",
-        "subject": "https://fixmeadrinkapp.com/recipes/harvest-sour",
-        "evidence": "dropped out 2026-12-22, Crawled - currently not indexed",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-22T01:30:06.408Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "not-checked",
-        "checked_at": "2026-12-22T01:30:06.408Z"
       },
       {
         "id": "2d3eb42f",
@@ -676,7 +663,7 @@
         "first_found": "2026-12-17T12:17:32.898Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-24T01:20:05.737Z"
+        "checked_at": "2026-12-25T01:31:03.322Z"
       },
       {
         "id": "901f149d",
@@ -689,7 +676,7 @@
         "first_found": "2026-12-17T12:17:32.898Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-24T01:20:05.737Z"
+        "checked_at": "2026-12-25T01:31:03.322Z"
       }
     ]
   }
