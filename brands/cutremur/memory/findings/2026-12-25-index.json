@@ -1,0 +1,76 @@
+{
+  "check": "index",
+  "site": "sc-domain:cutremurromania.ro",
+  "date": "2026-12-25",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 1942,
+  "known": 5395,
+  "left_out": [
+    {
+      "what": "3395 of 5395 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 0,
+    "skipped": 57,
+    "known": 1943
+  },
+  "first": false,
+  "counts": {
+    "dropped": 1,
+    "new": 0,
+    "still_open": 6,
+    "fixed": 14
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 2,
+    "closed": 0,
+    "not_checked": 4,
+    "held_back": 0,
+    "open_jobs": 6,
+    "forgotten": 0,
+    "groups": {
+      "groups": 5,
+      "pages": 17,
+      "created": [],
+      "joined": [
+        {
+          "group": "https://cutremurromania.ro/cutremur/*",
+          "pages": 1,
+          "examples": [
+            "/cutremur/29-august-2014-ora-16-46-vrancea"
+          ]
+        }
+      ],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [
+    {
+      "url": "https://cutremurromania.ro/cutremur/29-august-2014-ora-16-46-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-25T01:27:24.016Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-25T01:27:24.016Z",
+      "first_problem": "2026-12-25T01:27:24.016Z",
+      "state": "dropped"
+    }
+  ],
+  "new": []
+}
