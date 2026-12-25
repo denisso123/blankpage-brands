@@ -1,0 +1,105 @@
+{
+  "schema": "traffic-findings/1",
+  "brand": "settle",
+  "name": "Settle",
+  "run_day": "2026-12-25",
+  "day": "2026-12-20",
+  "calendar": "America/Los_Angeles",
+  "windows": {
+    "day": {
+      "start": "2026-12-20",
+      "end": "2026-12-20"
+    },
+    "same_day_last_week": {
+      "start": "2026-12-13",
+      "end": "2026-12-13"
+    },
+    "last_7": {
+      "start": "2026-12-14",
+      "end": "2026-12-20"
+    },
+    "previous_7": {
+      "start": "2026-12-07",
+      "end": "2026-12-13"
+    }
+  },
+  "search_console": {
+    "state": "ok",
+    "property": "sc-domain:settleyourgut.com",
+    "day": {
+      "clicks": 0,
+      "impressions": 340
+    },
+    "same_day_last_week": {
+      "clicks": 0,
+      "impressions": 328
+    },
+    "last_7": {
+      "clicks": 0,
+      "impressions": 1961
+    },
+    "previous_7": {
+      "clicks": 2,
+      "impressions": 3339
+    },
+    "change": {
+      "day_vs_same_day_last_week": {
+        "clicks": null,
+        "impressions": 3.7
+      },
+      "last_7_vs_previous_7": {
+        "clicks": -100,
+        "impressions": -41.3
+      }
+    },
+    "spike_days": []
+  },
+  "bing": {
+    "state": "ok",
+    "site": "https://settleyourgut.com/",
+    "bing_last_day": "2026-12-23",
+    "day": {
+      "clicks": 0,
+      "impressions": 145
+    },
+    "same_day_last_week": {
+      "clicks": 1,
+      "impressions": 136
+    },
+    "last_7": {
+      "clicks": 5,
+      "impressions": 1397
+    },
+    "previous_7": {
+      "clicks": 6,
+      "impressions": 1501
+    }
+  },
+  "posthog": {
+    "state": "ok",
+    "project": 283510,
+    "unit": "events",
+    "events": [
+      {
+        "event": "app_handoff_clicked",
+        "day": {
+          "all": 1,
+          "from_organic_search": 0
+        },
+        "same_day_last_week": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "last_7": {
+          "all": 2,
+          "from_organic_search": 1
+        },
+        "previous_7": {
+          "all": 0,
+          "from_organic_search": 0
+        }
+      }
+    ],
+    "none_in_14_days": []
+  }
+}
