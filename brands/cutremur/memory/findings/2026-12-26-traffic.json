@@ -1,0 +1,139 @@
+{
+  "schema": "traffic-findings/1",
+  "brand": "cutremur",
+  "name": "Cutremur România",
+  "run_day": "2026-12-26",
+  "day": "2026-12-21",
+  "calendar": "America/Los_Angeles",
+  "windows": {
+    "day": {
+      "start": "2026-12-21",
+      "end": "2026-12-21"
+    },
+    "same_day_last_week": {
+      "start": "2026-12-14",
+      "end": "2026-12-14"
+    },
+    "last_7": {
+      "start": "2026-12-15",
+      "end": "2026-12-21"
+    },
+    "previous_7": {
+      "start": "2026-12-08",
+      "end": "2026-12-14"
+    }
+  },
+  "search_console": {
+    "state": "ok",
+    "property": "sc-domain:cutremurromania.ro",
+    "day": {
+      "clicks": 113,
+      "impressions": 4756
+    },
+    "same_day_last_week": {
+      "clicks": 145,
+      "impressions": 7926
+    },
+    "last_7": {
+      "clicks": 2847,
+      "impressions": 128301
+    },
+    "previous_7": {
+      "clicks": 1279,
+      "impressions": 75065
+    },
+    "change": {
+      "day_vs_same_day_last_week": {
+        "clicks": -22.1,
+        "impressions": -40
+      },
+      "last_7_vs_previous_7": {
+        "clicks": 122.6,
+        "impressions": 70.9
+      }
+    },
+    "spike_days": [
+      {
+        "date": "2026-12-11",
+        "why": "spike"
+      },
+      {
+        "date": "2026-12-18",
+        "why": "spike"
+      },
+      {
+        "date": "2026-12-19",
+        "why": "after"
+      }
+    ]
+  },
+  "bing": {
+    "state": "ok",
+    "site": "https://cutremurromania.ro/",
+    "bing_last_day": "2026-12-24",
+    "day": {
+      "clicks": 1,
+      "impressions": 59
+    },
+    "same_day_last_week": {
+      "clicks": 4,
+      "impressions": 126
+    },
+    "last_7": {
+      "clicks": 76,
+      "impressions": 1116
+    },
+    "previous_7": {
+      "clicks": 44,
+      "impressions": 830
+    }
+  },
+  "posthog": {
+    "state": "ok",
+    "project": 286971,
+    "unit": "events",
+    "events": [
+      {
+        "event": "alert_subscribed",
+        "day": {
+          "all": 1,
+          "from_organic_search": 1
+        },
+        "same_day_last_week": {
+          "all": 1,
+          "from_organic_search": 0
+        },
+        "last_7": {
+          "all": 11,
+          "from_organic_search": 7
+        },
+        "previous_7": {
+          "all": 6,
+          "from_organic_search": 3
+        }
+      },
+      {
+        "event": "affiliate_click",
+        "day": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "same_day_last_week": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "last_7": {
+          "all": 0,
+          "from_organic_search": 0
+        },
+        "previous_7": {
+          "all": 0,
+          "from_organic_search": 0
+        }
+      }
+    ],
+    "none_in_14_days": [
+      "affiliate_click"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "brand": "cutremur",
+  "job": "traffic",
+  "scheduledFor": "2026-12-26",
+  "trigger": "schedule",
+  "dryRun": true,
+  "runId": "51876442744",
+  "runAttempt": 1,
+  "runUrl": "https://github.com/denisso123/seo-engine/actions/runs/51876442744",
+  "startedAt": "2026-12-26T01:33:09.722Z",
+  "finishedAt": "2026-12-26T01:33:12.576Z",
+  "status": "ok",
+  "steps": [
+    {
+      "name": "google-traffic",
+      "state": "ok",
+      "covered": {
+        "days": 14
+      }
+    },
+    {
+      "name": "bing-traffic",
+      "state": "ok"
+    },
+    {
+      "name": "posthog-traffic",
+      "state": "ok",
+      "covered": {
+        "events": 2
+      }
+    },
+    {
+      "name": "write-traffic",
+      "state": "ok"
+    }
+  ],
+  "sources": [
+    {
+      "name": "search-console",
+      "state": "ok"
+    },
+    {
+      "name": "bing",
+      "state": "ok"
+    },
+    {
+      "name": "posthog",
+      "state": "ok"
+    }
+  ],
+  "covered": {},
+  "leftOut": [],
+  "spendUsd": 0,
+  "spend": [],
+  "waiting": [],
+  "error": null
+}
