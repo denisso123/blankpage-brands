@@ -1,0 +1,178 @@
+{
+  "check": "index",
+  "site": "sc-domain:cutremurromania.ro",
+  "date": "2026-12-26",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 1395,
+  "known": 5400,
+  "left_out": [
+    {
+      "what": "3400 of 5400 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 5,
+    "skipped": 598,
+    "known": 1397
+  },
+  "first": false,
+  "counts": {
+    "dropped": 7,
+    "new": 0,
+    "still_open": 3,
+    "fixed": 14
+  },
+  "issues": {
+    "added": 0,
+    "found_again": 3,
+    "closed": 0,
+    "not_checked": 2,
+    "held_back": 0,
+    "open_jobs": 5,
+    "forgotten": 0,
+    "groups": {
+      "groups": 6,
+      "pages": 29,
+      "created": [
+        {
+          "subject": "https://cutremurromania.ro/cutremur/*",
+          "mark": "open"
+        }
+      ],
+      "joined": [
+        {
+          "group": "https://cutremurromania.ro/cutremur/*",
+          "pages": 3,
+          "examples": [
+            "/cutremur/23-decembrie-2026-ora-12-30-valcea",
+            "/cutremur/28-septembrie-2026-ora-06-48-vrancea",
+            "/cutremur/1-mai-2005-ora-00-46-buzau"
+          ]
+        },
+        {
+          "group": "https://cutremurromania.ro/cutremur/*",
+          "pages": 7,
+          "examples": [
+            "/cutremur/1-iulie-2005-ora-05-49-buzau",
+            "/cutremur/13-septembrie-2001-ora-22-58-buzau",
+            "/cutremur/14-februarie-2007-ora-08-56-buzau"
+          ]
+        },
+        {
+          "group": "https://cutremurromania.ro/cutremur/*",
+          "pages": 2,
+          "examples": [
+            "/cutremur/23-aprilie-2009-ora-14-56-buzau",
+            "/cutremur/3-septembrie-2006-ora-05-12-vrancea"
+          ]
+        }
+      ],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 2,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [
+    {
+      "url": "https://cutremurromania.ro/cutremur/1-iulie-2005-ora-05-49-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-26T01:26:01.378Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-26T01:26:01.378Z",
+      "first_problem": "2026-12-26T01:26:01.378Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/13-septembrie-2001-ora-22-58-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-26T01:27:56.779Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-26T01:27:56.779Z",
+      "first_problem": "2026-12-26T01:27:56.779Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/14-februarie-2007-ora-08-56-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-26T01:24:40.279Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-26T01:24:40.279Z",
+      "first_problem": "2026-12-26T01:24:40.279Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/16-septembrie-2005-ora-21-59-vrancea",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-26T01:25:45.893Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-26T01:25:45.893Z",
+      "first_problem": "2026-12-26T01:25:45.893Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/21-februarie-2009-ora-03-17-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-26T01:22:46.245Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-26T01:22:46.245Z",
+      "first_problem": "2026-12-26T01:22:46.245Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/27-februarie-2005-ora-07-43-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-26T01:26:22.131Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-26T01:26:22.131Z",
+      "first_problem": "2026-12-26T01:26:22.131Z",
+      "state": "dropped"
+    },
+    {
+      "url": "https://cutremurromania.ro/cutremur/29-decembrie-2001-ora-10-58-buzau",
+      "label": "check",
+      "reason": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "inspected_at": "2026-12-26T01:20:25.501Z",
+      "status": 200,
+      "redirects_to": null,
+      "in_sitemap": true,
+      "dropped_at": "2026-12-26T01:20:25.501Z",
+      "first_problem": "2026-12-26T01:20:25.501Z",
+      "state": "dropped"
+    }
+  ],
+  "new": []
+}

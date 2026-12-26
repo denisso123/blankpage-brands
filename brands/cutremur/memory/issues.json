@@ -136,27 +136,40 @@
         "id": "d977782e",
         "kind": "index-drop",
         "subject": "https://cutremurromania.ro/cutremur/*",
-        "evidence": "5 pages, such as /cutremur/15-februarie-2023-ora-23-28-gorj, /cutremur/29-august-2014-ora-16-46-vrancea, /cutremur/30-ianuarie-2019-ora-18-56-buzau",
+        "evidence": "12 pages, such as /cutremur/1-iulie-2005-ora-05-49-buzau, /cutremur/13-septembrie-2001-ora-22-58-buzau, /cutremur/14-februarie-2007-ora-08-56-buzau",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-22T01:32:26.405Z",
-        "last_found": "2026-12-25T01:31:04.623Z",
+        "last_found": "2026-12-26T01:28:52.180Z",
         "seen": "found",
-        "checked_at": "2026-12-25T01:31:04.623Z"
+        "checked_at": "2026-12-26T01:28:52.180Z"
       },
       {
         "id": "359afcff",
         "kind": "index-unseen:crawled",
         "subject": "https://cutremurromania.ro/cutremur/*",
-        "evidence": "8 pages, such as /cutremur/17-februarie-2023-ora-21-01-gorj, /cutremur/17-ianuarie-2018-ora-21-01-vrancea, /cutremur/18-septembrie-2015-ora-08-54-vrancea",
+        "evidence": "10 pages, such as /cutremur/17-februarie-2023-ora-21-01-gorj, /cutremur/17-ianuarie-2018-ora-21-01-vrancea, /cutremur/18-septembrie-2015-ora-08-54-vrancea",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:22:07.924Z",
-        "last_found": "2026-12-25T01:31:04.623Z",
+        "last_found": "2026-12-26T01:28:52.180Z",
         "seen": "found",
-        "checked_at": "2026-12-25T01:31:04.623Z"
+        "checked_at": "2026-12-26T01:28:52.180Z"
+      },
+      {
+        "id": "6b8183c3",
+        "kind": "index-unseen:discovered",
+        "subject": "https://cutremurromania.ro/cutremur/*",
+        "evidence": "3 pages, such as /cutremur/1-mai-2005-ora-00-46-buzau, /cutremur/23-decembrie-2026-ora-12-30-valcea, /cutremur/28-septembrie-2026-ora-06-48-vrancea",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:22:07.924Z",
+        "last_found": "2026-12-26T01:28:52.180Z",
+        "seen": "found",
+        "checked_at": "2026-12-26T01:28:52.180Z"
       },
       {
         "id": "b253f72e",
@@ -608,32 +621,6 @@
         "checked_at": "2026-12-17T15:18:37.715Z"
       },
       {
-        "id": "e6773730",
-        "kind": "index-unseen:discovered",
-        "subject": "https://cutremurromania.ro/cutremur/23-decembrie-2026-ora-12-30-valcea",
-        "evidence": "Discovered - currently not indexed, asked 2026-12-24, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-24T01:21:44.185Z",
-        "last_found": "2026-12-24T01:21:44.185Z",
-        "seen": "not-checked",
-        "checked_at": "2026-12-24T01:21:44.185Z"
-      },
-      {
-        "id": "2482847f",
-        "kind": "index-unseen:discovered",
-        "subject": "https://cutremurromania.ro/cutremur/28-septembrie-2026-ora-06-48-vrancea",
-        "evidence": "Discovered - currently not indexed, asked 2026-12-22, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:22:07.924Z",
-        "last_found": "2026-12-22T01:32:26.405Z",
-        "seen": "not-checked",
-        "checked_at": "2026-12-22T01:32:26.405Z"
-      },
-      {
         "id": "656dbeb9",
         "kind": "index-unseen:discovered",
         "subject": "https://cutremurromania.ro/judet/dambovita",
@@ -696,7 +683,7 @@
         "first_found": "2026-12-19T01:22:07.924Z",
         "last_found": "2026-12-21T01:21:19.692Z",
         "seen": "not-found",
-        "checked_at": "2026-12-25T01:31:04.716Z"
+        "checked_at": "2026-12-26T01:28:52.269Z"
       },
       {
         "id": "07830b58",
@@ -709,7 +696,7 @@
         "first_found": "2026-12-19T01:22:07.924Z",
         "last_found": "2026-12-21T01:21:19.692Z",
         "seen": "not-found",
-        "checked_at": "2026-12-25T01:31:04.716Z"
+        "checked_at": "2026-12-26T01:28:52.269Z"
       },
       {
         "id": "306edb6a",
