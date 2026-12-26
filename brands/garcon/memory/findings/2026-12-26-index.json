@@ -1,0 +1,121 @@
+{
+  "check": "index",
+  "site": "sc-domain:fixmeadrinkapp.com",
+  "date": "2026-12-26",
+  "ran": true,
+  "complete": false,
+  "answered": 2000,
+  "asked_now": 1950,
+  "known": 5964,
+  "left_out": [
+    {
+      "what": "3964 of 5964 known pages",
+      "reason": "not asked about this run (stopped by the limit)"
+    }
+  ],
+  "count": {
+    "in": 2000,
+    "filed": 1,
+    "skipped": 50,
+    "known": 1949
+  },
+  "first": false,
+  "counts": {
+    "dropped": 0,
+    "new": 0,
+    "still_open": 817,
+    "fixed": 9
+  },
+  "issues": {
+    "added": 3,
+    "found_again": 9,
+    "closed": 0,
+    "not_checked": 8,
+    "held_back": 0,
+    "open_jobs": 20,
+    "forgotten": 0,
+    "groups": {
+      "groups": 14,
+      "pages": 2295,
+      "created": [
+        {
+          "subject": "https://fixmeadrinkapp.com/collections/*",
+          "mark": "open"
+        },
+        {
+          "subject": "https://fixmeadrinkapp.com/free-tools/*",
+          "mark": "open"
+        },
+        {
+          "subject": "https://fixmeadrinkapp.com/glossary/*",
+          "mark": "open"
+        }
+      ],
+      "joined": [
+        {
+          "group": "https://fixmeadrinkapp.com/collections/*",
+          "pages": 4,
+          "examples": [
+            "/collections/fruity-cocktails",
+            "/collections/pink-cocktails",
+            "/collections/spring-cocktails-you-can-actually-make-at-home"
+          ]
+        },
+        {
+          "group": "https://fixmeadrinkapp.com/free-tools/*",
+          "pages": 6,
+          "examples": [
+            "/free-tools/bartender-cheat-sheet",
+            "/free-tools/catering-food-calculator",
+            "/free-tools/cocktail-by-ingredients"
+          ]
+        },
+        {
+          "group": "https://fixmeadrinkapp.com/glossary/*",
+          "pages": 88,
+          "examples": [
+            "/glossary/abv",
+            "/glossary/aperitif",
+            "/glossary/batch"
+          ]
+        },
+        {
+          "group": "https://fixmeadrinkapp.com/ingredients/*",
+          "pages": 73,
+          "examples": [
+            "/ingredients/agave-syrup",
+            "/ingredients/amer-picon",
+            "/ingredients/apple-schnapps"
+          ]
+        },
+        {
+          "group": "https://fixmeadrinkapp.com/recipes/*",
+          "pages": 638,
+          "examples": [
+            "/recipes/1910",
+            "/recipes/19th-century",
+            "/recipes/5050-margarita"
+          ]
+        },
+        {
+          "group": "https://fixmeadrinkapp.com/recipes/*",
+          "pages": 2,
+          "examples": [
+            "/recipes/guillotine",
+            "/recipes/humble-brag"
+          ]
+        }
+      ],
+      "joined_dismissed": [],
+      "kept_out": [],
+      "reopened": [],
+      "closed": [],
+      "folded": 0,
+      "traffic_checked": false,
+      "capped": 0
+    },
+    "written": true
+  },
+  "dropped": [],
+  "new": []
+}

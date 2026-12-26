@@ -3,43 +3,160 @@
   "sites": {
     "sc-domain:fixmeadrinkapp.com": [
       {
-        "id": "f3b01f6b",
-        "kind": "index-drop",
-        "subject": "https://fixmeadrinkapp.com/recipes/*",
-        "evidence": "5 pages, such as /recipes/adelante, /recipes/brunswick, /recipes/cape-codder",
+        "id": "f79d6fcb",
+        "kind": "index-unseen:crawled",
+        "subject": "https://fixmeadrinkapp.com/free-tools/liquor-bottle-size-yield-calculator",
+        "evidence": "Crawled - currently not indexed, asked 2026-12-26, in the sitemap",
         "mark": "open",
         "marked_at": null,
         "note": null,
-        "first_found": "2026-12-22T01:30:06.408Z",
-        "last_found": "2026-12-25T01:31:03.220Z",
+        "first_found": "2026-12-26T01:31:22.531Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
         "seen": "found",
-        "checked_at": "2026-12-25T01:31:03.220Z"
+        "checked_at": "2026-12-26T01:31:22.531Z"
       },
       {
         "id": "c9418644",
         "kind": "index-unseen:crawled",
         "subject": "https://fixmeadrinkapp.com/recipes/*",
-        "evidence": "8 pages, such as /recipes/a-z, /recipes/barnum-was-right, /recipes/bourbon-smash",
+        "evidence": "10 pages, such as /recipes/a-z, /recipes/barnum-was-right, /recipes/bourbon-smash",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-25T01:31:03.220Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
         "seen": "found",
-        "checked_at": "2026-12-25T01:31:03.220Z"
+        "checked_at": "2026-12-26T01:31:22.531Z"
+      },
+      {
+        "id": "d33f5c7d",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/authors/garcon",
+        "evidence": "URL is unknown to Google, asked 2026-12-20, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
+        "seen": "found",
+        "checked_at": "2026-12-26T01:31:22.531Z"
+      },
+      {
+        "id": "a7e1ac3e",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/blog/how-long-is-cocktail-hour-at-a-wedding-timing-bar-guide",
+        "evidence": "URL is unknown to Google, asked 2026-12-26, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-26T01:31:22.531Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
+        "seen": "found",
+        "checked_at": "2026-12-26T01:31:22.531Z"
+      },
+      {
+        "id": "9f30db8a",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/blog/what-is-vermouth-a-simple-guide-to-the-aromatized-wine",
+        "evidence": "URL is unknown to Google, asked 2026-12-26, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-26T01:31:22.531Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
+        "seen": "found",
+        "checked_at": "2026-12-26T01:31:22.531Z"
+      },
+      {
+        "id": "a11ec07e",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/collections/*",
+        "evidence": "4 pages, such as /collections/fruity-cocktails, /collections/pink-cocktails, /collections/spring-cocktails-you-can-actually-make-at-home",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-26T01:31:22.531Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
+        "seen": "found",
+        "checked_at": "2026-12-26T01:31:22.531Z"
+      },
+      {
+        "id": "e9c170cf",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/free-tools/*",
+        "evidence": "6 pages, such as /free-tools/bartender-cheat-sheet, /free-tools/catering-food-calculator, /free-tools/cocktail-by-ingredients",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-26T01:31:22.531Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
+        "seen": "found",
+        "checked_at": "2026-12-26T01:31:22.531Z"
+      },
+      {
+        "id": "68282537",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/glossary/*",
+        "evidence": "88 pages, such as /glossary/abv, /glossary/aperitif, /glossary/batch",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-26T01:31:22.531Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
+        "seen": "found",
+        "checked_at": "2026-12-26T01:31:22.531Z"
+      },
+      {
+        "id": "686f178f",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/ingredients/*",
+        "evidence": "77 pages, such as /ingredients/agave-syrup, /ingredients/amer-picon, /ingredients/apple-schnapps",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-19T01:25:21.786Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
+        "seen": "found",
+        "checked_at": "2026-12-26T01:31:22.531Z"
       },
       {
         "id": "672fc284",
         "kind": "index-unseen:unknown",
         "subject": "https://fixmeadrinkapp.com/recipes/*",
-        "evidence": "1420 pages, such as /recipes/20th-century-cocktail, /recipes/25th-hour, /recipes/a-rose-by-any-other-name",
+        "evidence": "2058 pages, such as /recipes/1910, /recipes/19th-century, /recipes/20th-century-cocktail",
         "mark": "open",
         "marked_at": null,
         "note": null,
         "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-25T01:31:03.220Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
         "seen": "found",
-        "checked_at": "2026-12-25T01:31:03.220Z"
+        "checked_at": "2026-12-26T01:31:22.531Z"
+      },
+      {
+        "id": "ca42648b",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/studies",
+        "evidence": "URL is unknown to Google, asked 2026-12-20, in the sitemap",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
+        "seen": "found",
+        "checked_at": "2026-12-26T01:31:22.531Z"
+      },
+      {
+        "id": "94793372",
+        "kind": "index-unseen:unknown",
+        "subject": "https://fixmeadrinkapp.com/studies/*",
+        "evidence": "5 pages, such as /studies/bars-per-person-by-state, /studies/cocktail-price-tracker, /studies/holiday-cocktails-by-state",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-20T01:20:12.270Z",
+        "last_found": "2026-12-26T01:31:22.531Z",
+        "seen": "found",
+        "checked_at": "2026-12-26T01:31:22.531Z"
       },
       {
         "id": "f48ddaad",
@@ -105,6 +222,19 @@
         "last_found": "2026-12-21T01:52:23.175Z",
         "seen": "found",
         "checked_at": "2026-12-21T01:52:23.175Z"
+      },
+      {
+        "id": "f3b01f6b",
+        "kind": "index-drop",
+        "subject": "https://fixmeadrinkapp.com/recipes/*",
+        "evidence": "5 pages, such as /recipes/adelante, /recipes/brunswick, /recipes/cape-codder",
+        "mark": "open",
+        "marked_at": null,
+        "note": null,
+        "first_found": "2026-12-22T01:30:06.408Z",
+        "last_found": "2026-12-25T01:31:03.220Z",
+        "seen": "not-checked",
+        "checked_at": "2026-12-25T01:31:03.220Z"
       },
       {
         "id": "2d3eb42f",
@@ -185,19 +315,6 @@
         "checked_at": "2026-12-22T01:30:06.408Z"
       },
       {
-        "id": "d33f5c7d",
-        "kind": "index-unseen:unknown",
-        "subject": "https://fixmeadrinkapp.com/authors/garcon",
-        "evidence": "URL is unknown to Google, asked 2026-12-20, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-20T01:20:12.270Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
-        "seen": "not-checked",
-        "checked_at": "2026-12-20T01:20:12.270Z"
-      },
-      {
         "id": "5b1c6672",
         "kind": "index-unseen:unknown",
         "subject": "https://fixmeadrinkapp.com/glossary",
@@ -209,45 +326,6 @@
         "last_found": "2026-12-22T01:30:06.408Z",
         "seen": "not-checked",
         "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "686f178f",
-        "kind": "index-unseen:unknown",
-        "subject": "https://fixmeadrinkapp.com/ingredients/*",
-        "evidence": "4 pages, such as /ingredients/garnishes, /ingredients/liqueurs-and-aperitifs, /ingredients/mixers-and-juices",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-19T01:25:21.786Z",
-        "last_found": "2026-12-22T01:30:06.408Z",
-        "seen": "not-checked",
-        "checked_at": "2026-12-22T01:30:06.408Z"
-      },
-      {
-        "id": "ca42648b",
-        "kind": "index-unseen:unknown",
-        "subject": "https://fixmeadrinkapp.com/studies",
-        "evidence": "URL is unknown to Google, asked 2026-12-20, in the sitemap",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-20T01:20:12.270Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
-        "seen": "not-checked",
-        "checked_at": "2026-12-20T01:20:12.270Z"
-      },
-      {
-        "id": "94793372",
-        "kind": "index-unseen:unknown",
-        "subject": "https://fixmeadrinkapp.com/studies/*",
-        "evidence": "5 pages, such as /studies/bars-per-person-by-state, /studies/cocktail-price-tracker, /studies/holiday-cocktails-by-state",
-        "mark": "open",
-        "marked_at": null,
-        "note": null,
-        "first_found": "2026-12-20T01:20:12.270Z",
-        "last_found": "2026-12-20T01:20:12.270Z",
-        "seen": "not-checked",
-        "checked_at": "2026-12-20T01:20:12.270Z"
       },
       {
         "id": "e35c6c93",
@@ -663,7 +741,7 @@
         "first_found": "2026-12-17T12:17:32.898Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-25T01:31:03.322Z"
+        "checked_at": "2026-12-26T01:31:22.621Z"
       },
       {
         "id": "901f149d",
@@ -676,7 +754,7 @@
         "first_found": "2026-12-17T12:17:32.898Z",
         "last_found": "2026-12-17T14:39:55.673Z",
         "seen": "not-found",
-        "checked_at": "2026-12-25T01:31:03.322Z"
+        "checked_at": "2026-12-26T01:31:22.621Z"
       }
     ]
   }
